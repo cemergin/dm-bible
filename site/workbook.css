@@ -105,7 +105,10 @@ a.card:hover { background: var(--raised); border-color: var(--accent); }
 .loop input[type=number] { width: 6.1rem; }
 .editable-grid { overflow-x: auto; }
 .drum-lane { display: grid; grid-template-columns: minmax(6rem, 9.5rem) max-content; gap: .5rem; align-items: center; margin-block: .45rem; }
-.drum-lane strong { font-size: .85rem; font-weight: 600; }
+.drum-channel { position: sticky; left: 0; background: var(--panel); z-index: 1; display: flex; flex-wrap: wrap; gap: .25rem; }
+.drum-channel strong { flex-basis: 100%; font-size: .85rem; font-weight: 600; }
+.drum-channel .button { min-height: 1.6rem; padding: .12rem .35rem; font-size: .74rem; }
+.drum-lane[data-silent] .drum-steps { opacity: .65; }
 .drum-steps { display: flex; }
 .drum-step { width: calc(var(--step-width) - .2rem); margin-inline-end: .2rem; min-height: 2rem; padding: .2rem; border: 1px solid var(--line); border-radius: .2rem; background: var(--paper); color: var(--muted); font: .76rem var(--mono); }
 .drum-step.group-start { border-inline-start: 2px solid var(--accent); }

@@ -28,14 +28,16 @@
       loading = undefined;
     }
     if (!playing) return;
-    const { timer, output, limiter, player } = playing;
+    const { timer, lanes, output, limiter, player } = playing;
     clearInterval(timer);
+    for (const lane of lanes) lane.output.disconnect();
     output.disconnect();
     limiter.disconnect();
     player.grid.querySelectorAll("[data-playing]").forEach(cell => cell.removeAttribute("data-playing"));
     player.stop.disabled = true;
     player.status.textContent = "";
     playing = undefined;
+    player.a.disabled = player.b.disabled = false;
   }
 
   function fromBeatForge(pattern) {
@@ -71,16 +73,19 @@
     }
   }
 
-  function schedule(lane, player, output, start, now, horizon) {
+  function schedule(lane, session, now, horizon) {
+    const { start, queued, player } = session;
     if (start + lane.next * lane.tick < now - lane.tick) {
       lane.next = Math.ceil((now - start) / lane.tick);
     }
-    const { track, tick } = lane;
+    const { index, tick, output } = lane;
+    const subdivisions = lane.track.subdivisions;
     const model = player.model;
     while (start + lane.next * tick < horizon) {
+      const track = queued && lane.next >= queued.cycle * subdivisions ? queued.tracks[index] : lane.track;
       const step = lane.next % track.hits.length;
       const hit = track.hits[step];
-      if (hit && lane.enabled) {
+      if (hit) {
         const atMainRate = track.subdivisions === model.mainSteps;
         const swing = atMainRate && lane.next % 2 ? ((model.swing ?? 0.5) - 0.5) * 2 : 0;
         const groove = atMainRate && model.groove?.length ? model.groove[step % model.groove.length] : 0;
@@ -111,7 +116,8 @@
     }
   }
 
-  async function play(player, solo) {
+  async function play(player) {
+    if (playing?.player === player || loading === player) return;
     stop();
     const token = revision;
     try {
@@ -130,27 +136,34 @@
       const limiter = audio.createDynamicsCompressor();
       limiter.threshold.value = -10;
       output.connect(limiter).connect(audio.destination);
-      const selected = Number(player.select.value);
-      const lanes = model.tracks.map((track, index) => ({
-        track, config: voiceConfig(model.kit || "909", track.id), sample: buffers[index],
-        tick: secondsPerCycle / track.subdivisions, next: 0, active: -1,
-        cells: player.cells[index], enabled: !solo || index === selected,
-      }));
-      const start = audio.currentTime + 0.08;
+      const lanes = model.tracks.map((track, index) => {
+        const channel = audio.createGain();
+        channel.connect(output);
+        return {
+          index, track, output: channel,
+          config: voiceConfig(model.kit || "909", track.id), sample: buffers[index],
+          tick: secondsPerCycle / track.subdivisions, next: 0, active: -1,
+          cells: player.rows[index].cells,
+        };
+      });
+      const session = {
+        player, lanes, output, limiter, start: audio.currentTime + 0.08, secondsPerCycle,
+      };
       function tick() {
         const now = audio.currentTime;
-        for (const lane of lanes) schedule(lane, player, output, start, now, now + lookahead);
-        playhead(lanes, start, now);
+        if (session.queued && now >= session.start + session.queued.cycle * secondsPerCycle) {
+          const { take, tracks } = session.queued;
+          session.queued = undefined;
+          applyTake(player, take, tracks);
+          updateMix(player);
+        }
+        for (const lane of lanes) schedule(lane, session, now, now + lookahead);
+        playhead(lanes, session.start, now);
       }
-      playing = { player, output, limiter, timer: window.setInterval(tick, 25) };
+      playing = session;
+      updateMix(player, true);
+      session.timer = window.setInterval(tick, 25);
       player.stop.disabled = false;
-      const count = lanes.filter(lane => lane.enabled && lane.sample).length;
-      const active = lanes.filter(lane => lane.enabled).length;
-      const kitStatus = player.kit.value
-        ? (count ? ` · ${count} sample ${count === 1 ? "voice" : "voices"}${count < active ? ", plus BeatForge" : ""}`
-          : " · no matching samples, using BeatForge")
-        : "";
-      player.status.textContent = (solo ? `Playing ${model.tracks[selected].label}` : "Playing all voices") + kitStatus;
       tick();
     } catch (error) {
       if (token !== revision) return;
@@ -167,21 +180,74 @@
     button.title = hitNames[hit];
   }
 
+  function updateMix(player, initial = false) {
+    const soloing = player.rows.some(row => row.soloed);
+    const session = playing?.player === player ? playing : null;
+    let audible = 0;
+    let sampled = 0;
+    player.rows.forEach((row, index) => {
+      const active = !row.muted && (!soloing || row.soloed);
+      row.mute.setAttribute("aria-pressed", String(row.muted));
+      row.solo.setAttribute("aria-pressed", String(row.soloed));
+      row.element.toggleAttribute("data-silent", !active);
+      const lane = session?.lanes[index];
+      if (!lane) return;
+      if (initial) lane.output.gain.value = Number(active);
+      else lane.output.gain.setTargetAtTime(Number(active), audio.currentTime, 0.004);
+      if (active) {
+        audible++;
+        if (lane.sample) sampled++;
+      }
+    });
+    if (!session) return;
+    const mix = audible === player.rows.length ? "All voices"
+      : audible === 1 ? "1 audible voice" : `${audible} audible voices`;
+    let message = `Playing ${player.preset.variation ? player.take + " · " : ""}${mix}`;
+    if (player.kit.value && audible) {
+      message += sampled
+        ? ` · ${sampled} sample ${sampled === 1 ? "voice" : "voices"}${sampled < audible ? ", plus BeatForge" : ""}`
+        : " · BeatForge voices";
+    }
+    if (session.queued) message += ` · ${session.queued.take} queued`;
+    player.status.textContent = message;
+  }
+
+  function channelButton(action, label) {
+    const button = document.createElement("button");
+    button.type = "button";
+    button.className = "button";
+    button.textContent = action;
+    button.setAttribute("aria-label", `${action} ${label}`);
+    return button;
+  }
+
   function renderGrid(player) {
     const model = player.model;
     player.grid.replaceChildren();
-    player.select.replaceChildren(...model.tracks.map((track, index) => new Option(track.label, index)));
     const finestSubdivision = Math.max(model.mainSteps, ...model.tracks.map(track => track.subdivisions));
-    player.cells = model.tracks.map((track, index) => {
+    player.rows = model.tracks.map((track, index) => {
       const row = document.createElement("div");
       row.className = "drum-lane";
       const label = document.createElement("strong");
       label.textContent = track.label;
-      row.append(label);
+      const header = document.createElement("div");
+      header.className = "drum-channel";
+      const mute = channelButton("Mute", track.label);
+      const solo = channelButton("Solo", track.label);
+      const channel = { element: row, mute, solo, muted: false, soloed: false, cells: [] };
+      mute.addEventListener("click", () => {
+        channel.muted = !channel.muted;
+        updateMix(player);
+      });
+      solo.addEventListener("click", () => {
+        channel.soloed = !channel.soloed;
+        updateMix(player);
+      });
+      header.append(label, mute, solo);
+      row.append(header);
       const steps = document.createElement("div");
       steps.className = "drum-steps";
       steps.style.setProperty("--step-width", `${34 * finestSubdivision / track.subdivisions}px`);
-      const buttons = [];
       const splits = new Set();
       let cursor = 0;
       for (const count of model.group || []) {
@@ -199,28 +265,66 @@
         if (steadyGrid && splits.has(step)) button.classList.add("group-start");
         updateCell(button, track, step);
         steps.append(button);
-        buttons.push(button);
+        channel.cells.push(button);
       }
       row.append(steps);
       player.grid.append(row);
-      return buttons;
+      return channel;
     });
+    updateMix(player);
   }
 
-  function load(player, preset, take = "A") {
+  function tracksForTake(preset, take) {
+    const tracks = structuredClone(preset.tracks);
+    if (take === "B") {
+      for (const track of tracks) Object.assign(track, structuredClone(preset.variation[track.id]));
+    }
+    return tracks;
+  }
+
+  function showTake(player, take) {
+    player.take = take;
+    player.a.disabled = player.b.disabled = false;
+    player.a.setAttribute("aria-pressed", String(take === "A"));
+    player.b.setAttribute("aria-pressed", String(take === "B"));
+  }
+
+  function applyTake(player, take, tracks = tracksForTake(player.preset, take)) {
+    player.model.tracks.forEach((track, index) => {
+      track.hits = tracks[index].hits;
+      track.timing = tracks[index].timing;
+      player.rows[index].cells.forEach((button, step) => updateCell(button, track, step));
+    });
+    showTake(player, take);
+  }
+
+  function selectTake(player, take) {
+    if (take === player.take) return;
+    const session = playing?.player === player ? playing : null;
+    if (!session) {
+      applyTake(player, take);
+      return;
+    }
+    const cycle = Math.max(
+      1,
+      Math.ceil((audio.currentTime - session.start) / session.secondsPerCycle),
+      ...session.lanes.map(lane => Math.ceil(lane.next / lane.track.subdivisions)),
+    );
+    session.queued = { take, cycle, tracks: tracksForTake(player.preset, take) };
+    player.a.disabled = player.b.disabled = true;
+    updateMix(player);
+  }
+
+  function load(player, preset) {
     stop();
     if (!player.preset && samples.packs.some(pack => pack.id === preset.sampleKit)) {
       player.kit.value = preset.sampleKit;
     }
     player.preset = preset;
     player.model = structuredClone(preset);
-    if (take === "B") {
-      for (const track of player.model.tracks) Object.assign(track, structuredClone(preset.variation[track.id] || {}));
-    }
     player.tempo.value = player.model.tempo;
     player.a.hidden = player.b.hidden = !preset.variation;
-    player.a.setAttribute("aria-pressed", String(take === "A"));
-    player.b.setAttribute("aria-pressed", String(take === "B"));
+    showTake(player, "A");
     player.heading.textContent = player.model.label || (preset.variation ? "Configured practice groove" : "Practice loop");
     player.prompt.textContent = preset.prompt || "";
     player.group.textContent = player.model.group?.length
@@ -265,13 +369,11 @@
         <button type="button" class="button" data-a>Load A</button>
         <button type="button" class="button" data-b>Load B</button>
         <label>Quarter-note BPM <input type="number" min="8" max="500" step="any"></label>
-        <button type="button" class="button accent" data-full>Play all voices</button>
+        <button type="button" class="button accent" data-play>Play</button>
         <button type="button" class="button" data-stop disabled>Stop</button>
       </div>
       <div class="loop-controls">
         <label>Sound kit <select data-sound-kit></select></label>
-        <label>Voice <select data-voice></select></label>
-        <button type="button" class="button" data-solo>Play selected voice</button>
         <button type="button" class="button" data-restore>Reset edits</button>
       </div>
       <p class="muted" data-group></p>
@@ -280,7 +382,7 @@
     const player = {
       heading: panel.querySelector("[data-heading]"), prompt: panel.querySelector("[data-prompt]"),
       group: panel.querySelector("[data-group]"), grid: panel.querySelector(".editable-grid"),
-      select: panel.querySelector("[data-voice]"), status: panel.querySelector("[data-loop-message]"),
+      status: panel.querySelector("[data-loop-message]"),
       tempo: panel.querySelector("input"), stop: panel.querySelector("[data-stop]"),
       a: panel.querySelector("[data-a]"), b: panel.querySelector("[data-b]"),
       kit: panel.querySelector("[data-sound-kit]"),
@@ -289,19 +391,20 @@
     player.kit.append(new Option("BeatForge synth", ""), ...samples.packs.map(pack => new Option(pack.name, pack.id)));
     player.kit.addEventListener("change", stop);
     load(player, preset || fromBeatForge(patterns.find(row => row.id === "karsilama")));
-    panel.querySelector("[data-full]").addEventListener("click", () => play(player, false));
-    panel.querySelector("[data-solo]").addEventListener("click", () => play(player, true));
+    panel.querySelector("[data-play]").addEventListener("click", () => play(player));
     player.stop.addEventListener("click", stop);
     const disclosure = panel.closest("details");
     disclosure?.addEventListener("toggle", () => {
       if (!disclosure.open && (playing?.player === player || loading === player)) stop();
     });
     player.tempo.addEventListener("change", stop);
-    player.a.addEventListener("click", () => load(player, player.preset, "A"));
-    player.b.addEventListener("click", () => load(player, player.preset, "B"));
-    panel.querySelector("[data-restore]").addEventListener("click", () => load(
-      player, player.preset, player.b.getAttribute("aria-pressed") === "true" ? "B" : "A",
-    ));
+    player.a.addEventListener("click", () => selectTake(player, "A"));
+    player.b.addEventListener("click", () => selectTake(player, "B"));
+    panel.querySelector("[data-restore]").addEventListener("click", () => {
+      stop();
+      player.tempo.value = player.preset.tempo;
+      applyTake(player, player.take);
+    });
     player.grid.addEventListener("click", event => {
       const button = event.target.closest("[data-step]");
       if (!button) return;
