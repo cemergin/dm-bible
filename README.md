@@ -1,6 +1,6 @@
 # DM Bible
 
-A private drum-machine workbook for Digitakt II, Syntakt, and Ableton Move, with 16 lessons and [80 groove labs](labs/README.md). Each lesson pairs a BeatForge rhythm tradition with a classic recording studied by Captain Pikant, then gives you an original practice grid, three hardware routes, a listening check, and a variation to write.
+A private drum-machine workbook for Digitakt II, Syntakt, and Ableton Move, with 20 lessons and [90 groove labs](labs/README.md). Each lesson pairs a BeatForge rhythm tradition with a classic recording studied by Captain Pikant, then gives you an original practice grid, three hardware routes, a listening check, and a variation to write.
 
 ## Open the local workbook
 
@@ -65,3 +65,12 @@ Read the [curriculum and volume assignments](CURRICULUM.md) for the complete rou
 16. [Respond live and come back together](lessons/16-live-response.md)
 
 [21 classic groove labs](labs/volume-4.md)
+
+### Volume 5 · Global club, microtiming, and polymeter
+
+17. [Ride the 3+3+2 tresillo across global club music](lessons/17-tresillo-and-dembow.md)
+18. [Feel Dilla time and unquantized microtiming](lessons/18-dilla-time-and-microtiming.md)
+19. [Build evolving grooves with polymeter and Euclidean cycles](lessons/19-polymeter-and-euclidean-cycles.md)
+20. [Open up space with 2-step, broken beat, and half-time tension](lessons/20-two-step-and-half-time.md)
+
+[10 classic groove labs](labs/volume-5.md)

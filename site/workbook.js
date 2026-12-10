@@ -7,10 +7,17 @@ let state = { last: "", practiced: [] };
 let storageAvailable = true;
 
 try {
-  const saved = JSON.parse(localStorage.getItem(stateKey) || "null");
-  if (saved && Array.isArray(saved.practiced)) state = saved;
-} catch {
-  storageAvailable = false;
+  const raw = localStorage.getItem(stateKey);
+  if (raw) {
+    const saved = JSON.parse(raw);
+    if (saved && Array.isArray(saved.practiced)) state = saved;
+  }
+} catch (error) {
+  if (error instanceof SyntaxError) {
+    try { localStorage.removeItem(stateKey); } catch { storageAvailable = false; }
+  } else {
+    storageAvailable = false;
+  }
 }
 
 function save() {
@@ -24,8 +31,12 @@ function save() {
 
 function updateProgress() {
   const completed = new Set(state.practiced);
+  const totalLessons = [...views.keys()].filter(id => /^lesson-\d+$/.test(id)).length;
+  const totalLabs = [...views.keys()].filter(id => /^lab-\d+$/.test(id)).length;
+  const doneLessons = [...completed].filter(id => /^lesson-\d+$/.test(id)).length;
+  const doneLabs = [...completed].filter(id => /^lab-\d+$/.test(id)).length;
   const counts = document.querySelector("[data-total-progress]");
-  counts.textContent = `${completed.size} practiced from memory${storageAvailable ? "" : " · this visit"}`;
+  counts.textContent = `${doneLessons}/${totalLessons} lessons · ${doneLabs}/${totalLabs} labs practiced${storageAvailable ? "" : " · this visit"}`;
   for (const item of document.querySelectorAll("[data-completion]")) {
     item.textContent = completed.has(item.dataset.completion) ? "Practiced" : "";
   }
@@ -37,13 +48,24 @@ function updateProgress() {
   const resume = document.querySelector("[data-resume]");
   if (views.has(state.last)) {
     resume.href = `#${state.last}`;
-    resume.textContent = "Resume practice";
+    const targetTitle = views.get(state.last).dataset.title;
+    const prefix = state.last.startsWith("lesson-") ? `Lesson ${Number(state.last.split("-")[1])}` : `Lab ${Number(state.last.split("-")[1])}`;
+    resume.textContent = `Resume ${prefix}: ${targetTitle}`;
   }
+  for (const fn of filterUpdaters) fn();
+}
+
+function navTargetFor(id) {
+  if (/^lesson-\d+$/.test(id)) return "#lessons";
+  if (/^(lab-\d+|labs-volume-\d+)$/.test(id)) return "#labs";
+  if (id.startsWith("practice-")) return "#practice-listen-and-rebuild";
+  return `#${id}`;
 }
 
 let activeView;
 function navigate(shouldFocus) {
-  const hash = location.hash.slice(1);
+  const rawHash = location.hash.slice(1);
+  const [hash, query = ""] = rawHash.split("?");
   if (hash === "main") return;
   const next = views.get(hash) || document.getElementById(hash)?.closest("[data-view]") || views.get("home");
   if (activeView !== next) {
@@ -52,10 +74,11 @@ function navigate(shouldFocus) {
     else views.get("home").hidden = next.id !== "home";
     activeView = next;
     activeView.hidden = false;
-    window.dmDrums.activate(activeView);
+    window.dmDrums.activate(activeView, query);
     document.title = `${next.dataset.title} · DM Bible`;
-    for (const anchor of document.querySelectorAll("nav a")) {
-      if (anchor.hash === `#${next.id}`) anchor.setAttribute("aria-current", "page");
+    const activeNavHash = navTargetFor(next.id);
+    for (const anchor of document.querySelectorAll("header nav a")) {
+      if (anchor.hash === activeNavHash) anchor.setAttribute("aria-current", "page");
       else anchor.removeAttribute("aria-current");
     }
     if (/^(lesson|lab)-\d+$/.test(next.id)) {
@@ -63,6 +86,8 @@ function navigate(shouldFocus) {
       save();
     }
     updateProgress();
+  } else if (query) {
+    window.dmDrums.activate(activeView, query);
   }
   if (shouldFocus) {
     const heading = next.querySelector("h1");
@@ -89,16 +114,23 @@ main.addEventListener("click", event => {
 
 });
 
+const filterUpdaters = [];
 for (const controls of document.querySelectorAll("[data-filter]")) {
   const input = controls.querySelector("input");
-  const select = controls.querySelector("select");
+  const select = controls.querySelector("[data-filter-volume]") || controls.querySelector("select");
+  const statusSelect = controls.querySelector("[data-filter-status]");
   const status = controls.querySelector("[data-results]");
   const items = [...controls.parentElement.querySelectorAll("[data-card]")];
   function filter() {
     const query = input.value.toLowerCase().trim();
+    const completed = new Set(state.practiced);
+    const statusMode = statusSelect?.value || "";
     let count = 0;
     for (const item of items) {
+      const done = completed.has(item.dataset.key);
+      const statusOk = !statusMode || (statusMode === "practiced" ? done : !done);
       const matches = (!select.value || item.dataset.volume === select.value)
+        && statusOk
         && item.textContent.toLowerCase().includes(query);
       item.hidden = !matches;
       if (matches) count++;
@@ -107,6 +139,8 @@ for (const controls of document.querySelectorAll("[data-filter]")) {
   }
   input.addEventListener("input", filter);
   select.addEventListener("change", filter);
+  statusSelect?.addEventListener("change", filter);
+  filterUpdaters.push(filter);
   filter();
 }
 

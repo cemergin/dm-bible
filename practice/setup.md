@@ -17,9 +17,13 @@ Open the [Pikant legend guide](pikant-legend.md) before using a song chart. Keep
 | Eighth notes | Use 1/2X with the same project tempo. | Select 1/8 or program every other position on a 1/16 grid. |
 | Eighth-note triplets | Use 3/4X. One 4/4 bar has 12 steps. | Select 1/8t. Count active positions in order, since some step buttons are skipped in a triplet grid. |
 | Thirty-second notes | Use 2X. One 4/4 bar has 32 steps. | Select 1/32 and navigate the two pages of the bar. |
-| Individual cycles | Use Per Track mode. Log the length and speed of each track, plus the point when all restart or the pattern changes. | Use independently prepared clips where the device can represent the lengths, or write out one shared cycle with the same attacks. |
+| Individual cycles | Use Per Track mode. Log each track’s length and speed, plus `M.LEN` (Master Length). **Important:** whenever `M.LEN = INF`, set `CH.LEN` (Change Length, e.g., `16`, `32`, or `64`) to a finite value so queued pattern changes still execute. | Hold **`Loop` + `Shift` and turn the Wheel** to set polymetric clip lengths in 1/16th-note increments (e.g., `5/16` or `7/16`) directly on-device, or write out one shared cycle. |
 
-Start with swing or Groove off and avoid real-time quantization for notes you deliberately nudge. If copying patterns adds duplicate notes, listen through the whole loop before entering the variations. On Syntakt use only the analog or digital tracks that support the selected Machine. On Move you can place many drum sounds inside one Rack and use additional tracks for roles you need to mute independently.
+**Microtiming & swing equivalence:**
+- **Elektron microtiming:** Hold **`[TRIG]` + `[LEFT]`/`[RIGHT]`** (no `[FUNC]`). Resolution is **`1/384` of a bar** (24 ticks per 16th-note step; range `-23/384` to `+23/384`).
+- **Swing scale:** Digitakt II and Syntakt use MPC-style **`50%–80%`** (`50%` = straight, `66.7%` = full 16th triplet). Ableton Move’s Set Groove (`Shift + Step 7`) is **global to the Set** and uses **`0%–100%`** (`0%` = straight, `100%` = full triplet; so Elektron `60–64%` ≈ Move `60–84%`).
+
+Start with swing or Groove off and avoid real-time quantization for notes you deliberately nudge. If copying patterns adds duplicate notes, listen through the whole loop before entering the variations. On Syntakt use only the analog or digital tracks that support the selected Machine, and use `PATTERN → TRACK RELATIONS` (OS 1.40+) for track choking. On Move each Drum Rack supports **one choke group** (`Shift` + Pad → `Choke`); use additional tracks for roles you need to mute independently.
 
 Use the official references for controls and firmware. [Digitakt II OS 1.17](https://www.elektron.se/media/2026/10/Digitakt-2-User-Manual_ENG_OS1.17_260930.pdf) · [Syntakt OS 1.42](https://www.elektron.se/media/2026/10/Syntakt-User-Manual_ENG_OS1.42_260930.pdf) · [Move manual](https://www.ableton.com/en/move/manual/) · [Move release notes](https://www.ableton.com/en/release-notes/move-1/)
 

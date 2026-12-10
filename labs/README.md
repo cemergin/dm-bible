@@ -2,7 +2,7 @@
 
 [Workbook home](../README.md) · [Listen and rebuild routine](../practice/listen-and-rebuild.md)
 
-The 80 studies sit alongside the 16 BeatForge and classic groove chapters. For each session, choose a short recording excerpt and take one voice through a full cycle of listening, imitation, reproduction, and recall.
+The 90 studies sit alongside the 20 BeatForge and classic groove chapters. For each session, choose a short recording excerpt and take one voice through a full cycle of listening, imitation, reproduction, and recall.
 
 ## Volume 1 · Pulse, phrasing, and dynamics
 
@@ -103,3 +103,18 @@ The 80 studies sit alongside the 16 BeatForge and classic groove chapters. For e
 | [78. Peggy Gou, “I Go”](volume-4.md#lab-78) | [16](../lessons/16-live-response.md) | Pattern alternation and open hats |
 | [79. Model 500, “Night Drive (Thru-Babylon)”](volume-4.md#lab-79) | [16](../lessons/16-live-response.md) | Selective snare throws |
 | [80. Kraftwerk, “Computer Love”](volume-4.md#lab-80) | [16](../lessons/16-live-response.md) | Kick variations in the second half |
+
+## Volume 5 · Global club, microtiming, and polymeter
+
+| Lab | Chapter | What to listen for |
+| --- | --- | --- |
+| [81. James Brown, “Funky Drummer.”](volume-5.md#lab-81) | [18](../lessons/18-dilla-time-and-microtiming.md) | Ghost snares and hi-hat chick articulation |
+| [82. Bernard Purdie, “The Purdie Shuffle.”](volume-5.md#lab-82) | [18](../lessons/18-dilla-time-and-microtiming.md) | Half-time shuffle and middle-triplet ghosts |
+| [83. Marvin Gaye, “Sexual Healing.”](volume-5.md#lab-83) | [17](../lessons/17-tresillo-and-dembow.md) | Sparse 808 clave, clap, and negative space |
+| [84. Daft Punk, “Da Funk.”](volume-5.md#lab-84) | [17](../lessons/17-tresillo-and-dembow.md) | Sparse funk pocket vs. four-on-the-floor layer |
+| [85. Daft Punk, “Revolution 909.”](volume-5.md#lab-85) | [18](../lessons/18-dilla-time-and-microtiming.md) | 66% triplet swing and 909 hat/shaker intro |
+| [86. A Guy Called Gerald, “Voodoo Ray.”](volume-5.md#lab-86) | [19](../lessons/19-polymeter-and-euclidean-cycles.md) | 808 conga syncopation and live track mutes |
+| [87. Jeff Mills, “The Bells.”](volume-5.md#lab-87) | [19](../lessons/19-polymeter-and-euclidean-cycles.md) | Minimal 909 foundation and 16th-note tom rumble |
+| [88. Massive Attack, “Teardrop.”](volume-5.md#lab-88) | [20](../lessons/20-two-step-and-half-time.md) | Trip-hop space, heartbeat kick, and rim delay |
+| [89. Aphex Twin, “Flim.”](volume-5.md#lab-89) | [20](../lessons/20-two-step-and-half-time.md) | Syncopated 148 BPM snare and 808/606 hat flams |
+| [90. Four Tet, “Love Cry.”](volume-5.md#lab-90) | [19](../lessons/19-polymeter-and-euclidean-cycles.md) | Anticipatory ghost kicks and pitched rimshots |

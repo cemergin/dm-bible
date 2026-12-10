@@ -15,7 +15,7 @@ from pikant_kits import build_pikant_kits
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "dist"
-VOLUMES = ("Pulse and phrasing", "Subdivision and swing", "Touch and arrangement", "Machine performance")
+VOLUMES = ("Pulse and phrasing", "Subdivision and swing", "Touch and arrangement", "Machine performance", "Global club and microtiming")
 LESSON = re.compile(r"^# (\d+)\. (.+)$", re.M)
 LAB = re.compile(r'^<a id="(lab-\d+)"></a>\s+## \d+\. (.+)$', re.M)
 STEP = re.compile(r"`(\d+)([!g]?)`")
@@ -60,9 +60,16 @@ VOICE_LABELS = {"K": "Kick", "S": "Snare", "H": "Closed hat", "O": "Open hat", "
 
 def voice_for(label):
     label = label.lower()
-    for token, voice in (("ghost", "G"), ("open hat", "O"), ("hat", "H"), ("shaker", "Q"),
-                         ("clap", "C"), ("snare", "S"), ("kick", "K"), ("tom", "T"),
-                         ("conga", "T"), ("low", "T"), ("cowbell", "B")):
+    for token, voice in (
+        ("ghost", "G"), ("open hat", "O"), ("hat", "H"), ("shaker", "Q"),
+        ("clap", "C"), ("snare", "S"), ("backbeat", "S"), ("main drum", "S"),
+        ("kick", "K"), ("foot", "K"), ("low pulse", "K"),
+        ("high conga", "B"), ("high three", "B"), ("ending tone", "B"),
+        ("interlock a", "B"), ("call", "B"), ("open tone", "B"), ("cowbell", "B"),
+        ("section marker", "C"),
+        ("tom", "T"), ("conga", "T"), ("low", "T"), ("reply", "T"),
+        ("tick", "H"), ("click", "H"),
+    ):
         if token in label:
             return voice
     return "R"
@@ -104,7 +111,9 @@ def parse_lanes(text, length, *, variant=False):
 LAB_SAMPLE_KITS = {
     "09": "idioteque", "12": "blue", "40": "spin", "51": "closer",
     "54": "depeche", "57": "kraft", "60": "sweet",
+    "83": "rd8", "84": "dafx", "86": "rd8",
 }
+LAB_DEFAULT_SWING = {"85": 0.66}
 
 
 def lab_grooves():
@@ -122,6 +131,7 @@ def lab_grooves():
             "tempo": tempo, "duration": count / subdivisions, "mainSteps": count,
             "group": [subdivisions] * (count // subdivisions),
             "sampleKit": LAB_SAMPLE_KITS.get(number),
+            "swing": LAB_DEFAULT_SWING.get(number, 0.5),
             "tracks": [
                 {"id": voice, "label": VOICE_LABELS[voice], "subdivisions": count, **row}
                 for voice, row in first.items()
@@ -163,27 +173,57 @@ def after_opening(text, marker):
     return text[:index], text[index:]
 
 
-def lesson_html(record, routes):
-    key, title, path, text, _ = record
+def link_beatforge_seeds(html, seed_ids, from_key=""):
+    if not seed_ids:
+        return html
+    suffix = f"&from={escape(from_key)}" if from_key else ""
+
+    def replace(match):
+        token = match[1]
+        if token in seed_ids:
+            return f'<a class="seed-link" href="#drum-machine?pattern={escape(token)}{suffix}" title="Open {escape(token)} in Drum Machine"><code>{escape(token)}</code></a>'
+        return match[0]
+
+    return re.sub(r"<code>([a-z0-9-]+)</code>", replace, html)
+
+
+def pager(records, index, label_prefix):
+    prev_link = ""
+    next_link = ""
+    if index > 0:
+        pkey, ptitle = records[index - 1][0], records[index - 1][1]
+        prev_link = f'<a class="button" href="#{pkey}">← {label_prefix} {int(pkey.split("-")[1])}: {escape(ptitle)}</a>'
+    if index + 1 < len(records):
+        nkey, ntitle = records[index + 1][0], records[index + 1][1]
+        next_link = f'<a class="button" href="#{nkey}">{label_prefix} {int(nkey.split("-")[1])}: {escape(ntitle)} →</a>'
+    return f'<nav class="pager" aria-label="{label_prefix} navigation">{prev_link}{next_link}</nav>'
+
+
+def lesson_html(record, routes, seed_ids=(), nav_html=""):
+    key, title, path, text, volume = record
     start, remainder = after_opening(text, "## Program the practice loop")
     setup, check = after_opening(remainder, "## Check by ear")
+    ear_check, variation = after_opening(check, "## Make a variation")
+    crumb = f'<p class="crumb"><a href="#lessons">Lessons</a> / Volume {volume} · {escape(VOLUMES[volume - 1])}</p>'
     rendering = (
-        markdown(start, path, routes)
+        crumb
+        + link_beatforge_seeds(markdown(start, path, routes), seed_ids, key)
         + grid(text)
         + '<details class="answer"><summary>Open the worked grid and device recipes</summary>'
         + markdown(setup, path, routes)
         + "</details>"
         + '<details class="answer"><summary>Reveal the listening check</summary>'
-        + markdown(check.split("## Make a variation", 1)[0], path, routes)
+        + markdown(ear_check, path, routes)
         + "</details>"
-        + markdown("## Make a variation" + check.split("## Make a variation", 1)[1], path, routes)
+        + markdown(variation, path, routes)
         + progression(key, "lesson")
+        + nav_html
     )
     return view(key, title, rendering)
 
 
-def lab_html(record, routes, groove):
-    key, title, path, text, _ = record
+def lab_html(record, routes, groove, nav_html=""):
+    key, title, path, text, volume = record
     text = text.replace(f'<a id="{key}"></a>', "", 1).lstrip()
     text = re.sub(r"^## \d+\. ", "# ", text, count=1)
     first, rest = after_opening(text, "<details>")
@@ -191,8 +231,10 @@ def lab_html(record, routes, groove):
                    r"\2\1", first)
     answer = rest.split("</summary>", 1)[1].rsplit("</details>", 1)[0].strip()
     source, check = after_opening(answer, "**Check your result.**")
+    crumb = f'<p class="crumb"><a href="#labs">Groove labs</a> / <a href="#labs-volume-{volume}">Volume {volume}</a></p>'
     rendering = (
-        markdown(first, path, routes)
+        crumb
+        + markdown(first, path, routes)
         + player(groove, expandable=True)
         + '<details class="answer"><summary>Open the chart and second take</summary>'
         + markdown(source, path, routes)
@@ -201,6 +243,7 @@ def lab_html(record, routes, groove):
         + markdown(check, path, routes)
         + "</details>"
         + progression(key, "lab")
+        + nav_html
     )
     return view(key, title, rendering)
 
@@ -212,7 +255,8 @@ def cards(records, title, ident, complete=False, topics=None):
     select = "".join(f'<option value="{i}">{escape(name)}</option>' for i, name in enumerate(VOLUMES, 1))
     parts.append(
         '<div class="filters" data-filter><label>Find a study <input type="search" placeholder="Track or technique"></label>'
-        f'<label>Volume <select><option value="">All volumes</option>{select}</select></label>'
+        f'<label>Volume <select data-filter-volume><option value="">All volumes</option>{select}</select></label>'
+        '<label>Status <select data-filter-status><option value="">All</option><option value="unpracticed">Unpracticed</option><option value="practiced">Practiced</option></select></label>'
         '<p role="status" data-results></p></div><div class="cards">'
     )
     for key, name, _, _, volume in records:
@@ -220,9 +264,9 @@ def cards(records, title, ident, complete=False, topics=None):
         focus = (topics or {}).get(key, "")
         details = f'<span class="muted">{escape(focus)}</span>' if focus else ""
         parts.append(
-            f'<a data-card data-volume="{volume}" href="#{key}" class="card">'
+            f'<a data-card data-key="{key}" data-volume="{volume}" href="#{key}" class="card">'
             f'<span class="tag">{number} · {escape(VOLUMES[volume - 1])}</span><strong>{escape(name)}</strong>'
-            + details + f'<span class="muted" data-completion="{key}"></span></a>'
+            + details + f'<span class="completion-badge" data-completion="{key}"></span></a>'
         )
     return view(ident, title, "".join(parts) + "</div>", "library")
 
@@ -259,7 +303,7 @@ def bundle_beatforge():
     paths = sorted((source / "patterns/seed").glob("*.json"))
     patterns = [row for path in paths for row in json.loads(path.read_text())]
     keys = ("id", "name", "origin", "tradition", "timeSig", "grouping", "steps", "stepUnit",
-            "bpm", "tracks", "defaultKit", "swingable", "swingDefault", "grooveOffsets", "story", "sources")
+            "bpm", "tracks", "mnemonics", "defaultKit", "swingable", "swingDefault", "grooveOffsets", "story", "sources")
     library = [{key: row[key] for key in keys if key in row} for row in patterns]
     library.sort(key=lambda row: row["name"].casefold())
     (OUT / "beatforge-patterns.js").write_text("window.dmBeatForgePatterns = " + json.dumps(library) + ";\n")
@@ -276,7 +320,16 @@ def bundle_beatforge():
     print(f"Bundled BeatForge drum voices and {len(library)} source patterns.")
 
 
+def load_beatforge_seed_ids():
+    checkout = Path(os.environ.get("BEATFORGE_ROOT", "~/lab/beatforge")).expanduser().resolve()
+    seed_dir = checkout / "app/src/patterns/seed"
+    if not seed_dir.is_dir():
+        return set()
+    return {row["id"] for path in sorted(seed_dir.glob("*.json")) for row in json.loads(path.read_text())}
+
+
 def build():
+    seed_ids = load_beatforge_seed_ids()
     routes = {}
     lessons = []
     labs = []
@@ -337,9 +390,10 @@ def build():
                   '<div class="actions"><button type="button" class="button accent" data-load-pattern>Load pattern</button>'
                   '<button type="button" class="button" data-blank-pattern>Empty 16-step kit</button></div>'
                   '<p role="status" data-pattern-results></p></div>' + player(), "library")]
-    for v in range(1, 5):
+    for v in range(1, len(VOLUMES) + 1):
         pages.append(cards([r for r in labs if r[-1] == v], f"Volume {v} groove labs", f"labs-volume-{v}", topics=topics))
-    pages += [lesson_html(r, routes) for r in lessons] + [lab_html(r, routes, presets[r[0]]) for r in labs]
+    pages += [lesson_html(r, routes, seed_ids, pager(lessons, i, "Lesson")) for i, r in enumerate(lessons)]
+    pages += [lab_html(r, routes, presets[r[0]], pager(labs, i, "Lab")) for i, r in enumerate(labs)]
     for path, key in documents.items():
         if key == "home":
             continue
@@ -379,7 +433,7 @@ def validate(document):
                     raise ValueError(f"Duplicate id: {ident}")
                 self.ids.add(ident)
             if (href := attrs.get("href", "")).startswith("#"):
-                self.fragments.append(href[1:])
+                self.fragments.append(href[1:].split("?", 1)[0])
             if href.startswith("file:") and not Path(unquote(urlsplit(href).path)).is_file():
                 raise ValueError(f"Missing local file: {href}")
 

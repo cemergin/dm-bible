@@ -17,6 +17,7 @@ const namedVoices = {
   Q: ["hat", "shaker"],
 };
 const seedVoices = new Set(["KK", "SN", "HH", "OH", "CP"]);
+const shortToSeed: Record<string, string> = { K: "KK", S: "SN", H: "HH", O: "OH", C: "CP" };
 const labels = { KK: "Kick", SN: "Snare", HH: "Closed hat", OH: "Open hat", CP: "Clap" };
 
 function voiceLabel(kit: string, voice: string) {
@@ -24,9 +25,10 @@ function voiceLabel(kit: string, voice: string) {
 }
 
 function voiceConfig(kit: string, voice: string) {
-  if (seedVoices.has(voice)) {
-    const config = buildKitMachine(synthKit[kit] || kit, voice);
-    return config.archetype === "sampler" ? buildKitMachine("808", voice) : config;
+  const mapped = shortToSeed[voice] || voice;
+  if (seedVoices.has(mapped)) {
+    const config = buildKitMachine(synthKit[kit] || kit, mapped);
+    return config.archetype === "sampler" ? buildKitMachine("808", mapped) : config;
   }
   const [type, preset] = namedVoices[voice] || namedVoices.R;
   const machine = VOICE_MACHINES[type];

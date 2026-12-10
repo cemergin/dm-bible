@@ -1,43 +1,43 @@
-01|110|16|4|K=1,9;R=5,13;H=3,7,11,15|H=3,7g,11,15g|Tap quarters while listening for the quiet hats.
-02|96|16|4|K=1,7,9,15;S=5,13;H=3,11|K=1,7,9,15,16g|Does the extra pickup change where the next bar begins?
-03|100|16|4|K=1,8,11;S=5!,13!;H=1,3,5,7,9,11,13,15;G=-|G=4g,10g,12g,16g|Hear the ghosts underneath the backbeat.
-04|71|16|4|K=1,9,11;S=5,13;H=3,7,11,15;R=-|R=6g,14g|Clap the dry hits and let the quieter returns go by.
+01|111|16|4|K=1!,9!,15;S=5,7,13;H=3,7,11,15;O=1,13|H=3,7g,11,15g|Tap quarters while listening for the CR-78 offbeat hats and snare pickup.
+02|103|16|4|K=1,7,9,15;S=5,13;H=3,11|K=1,7,9,15,16g|Does the extra pickup change where the next bar begins?
+03|138|16|4|K=1,3,11g,12;S=5!,13!;H=1,3,5,7,9,11,13,15;G=-|G=8,10,16g|Hear the Amen Break ghost snares underneath the backbeat.
+04|71|16|4|K=1!,8!,11!,12;S=5!,13!;O=1,3,5,7,9,11,13,15;G=-|G=6g,14g|Clap the dry hits and hear the 16th-note snare echoes enter.
 05|146|16|4|K=1,9;S=5,13;H=3,7,11,15;C=-|C=8,16g|Hear the layer arrive without moving the backbeat.
-06|112|12|3|K=1,7;S=4,10;H=1,3,4,6,7,9,10,12;G=-|G=5g,11g|Count all three subdivisions under the ghost notes.
-07|124|16|4|K=1,5,9,13;C=5,13;H=4,8,12,16|H~.23|Tap quarters and hear what shifts in the hat alone.
-08|145|16|4|K=1,7,9,15;C=5,8,13,16;H=1,3,5,7,9,11,13,15|C~.28|Keep following the kick through the delayed claps.
-09|94|20|4|K=1,7,11,17;S=5,13,19;H=3,7,11,15,19;R=-|R=20g|Count five and feel where the pickup lands.
+06|112|12|3|K=1!,3,4!,6,7!,9,10!,12;S=4!,10!;H=2!,4!,6!,8!,10!,12!;Q=1!,3!,5!,7!,9!,11!|H=1!,2!,4!,6!,8!,10!,12!;S=4!,10!,11!|Count all three triplet positions across the LinnDrum shuffle and hat pickup.
+07|124|16|4|K=1!,5!,9!,13!,14!,16!;C=5,13;H=1!,2!,3!,4!,5!,6!,8!,10!,11!,12!,13!,15!,16!;O=7!,9!,14!|H~.18;O~.18|Tap quarters and hear how swinging the 909 hats transforms Pacific State.
+08|154|16|4|K=1!,7!,11!;S=5!,13!;Q=3!,7!,11!,15!;O=1,5,9,13;C=3!,7!,10,11!,15!|C~.28|Keep following the straight kick and shaker while only the claps swing.
+09|138|24|4|K=1!,11!,15!,17!,22!;S=5!,13!,21!;Q=3!,7!,11!,15!,19!,23!|Q=-|Count six beats across Idioteque’s 24-step cycle and hear the shaker drop out.
 10|123|32|8|K=1,9,17,25;C=9,25;H=5,13,21,29;G=-|G=14g,16g,30g,32g|Hear the short inner attacks at thirty-second-note resolution.
 11|76|32|8|K=1,21;S=9,25;H=5,13,21,29;G=-|G=27g,28g|Echo the two-hit ending and keep the backbeat steady.
-12|130|16|4|K=1,5,9,13;S=5,13;O=15;H=3,7,11,16|O=15g|Notice how shortening the sensation of the last open hat affects the return.
-13|125|16|4|K=1,9,12;S=5,13;H=3,7,11,15;T=-|T=8g,16g|Hear how little weight the texture needs to be audible.
-14|118|16|4|K=1,5,9,13;S=5,13;H=3,7,11,15;T=-|T=12g,14,16!|Hear the toms mark an ending while the foundation holds.
-15|94|16|4|K=1,11;R=5,13;H=3,7,11,15;T=-|T=13g,14,15!,16g|Track what changes at the entrance.
+12|131|16|4|K=1!,5!,9!,13!;S=5!,13!;C=5!,13!;H=3!,7!,11!,15!;O=-|H=3!,7!,11!;O=15!|Notice how the open hat on the final offbeat changes the turnaround.
+13|127|32|4|K=1!,7!,9,17!,19,23!,25,27,29;S=1,7,17,23;R=3!,5!,21!,23!;H=11!,13!,27;T=27,29;Q=3,21|S=1,7,17,23,29!|Hear the single added beat-4 snare in Bar 2 reshape When Doves Cry.
+14|104|16|4|K=1,5,9,13;S=5,13;H=3,7,11,15;T=-|T=12g,14,16!|Hear the toms mark an ending while the foundation holds.
+15|95|32|4|K=3g,5g,7g,11,17,19,21!,25,27,29!,31;T=3,7,13!,19,23,29!;H=3,7,11,15,19,23,27,31;O=1,13,17,29;S=-|T=1!,2!,4!,5!,7!,8!,10!,11!,13!,15!;S=1!,2!,4!,5!,7!,8!,10!,11!,13!,15!,21!,29!;K=3,6,12,14,16,17!,19,20!,23!;H=18,32;O=-|Contrast the quiet CR-78 bed against the gated tom fill entrance.
 16|92|16|4|K=1,10;S=5,13;H=3,7,11,15|K=7,16;S=4,12;H=2,6,10,14|Compare a hit grid with its order reversed. For reversed sound tails, follow the audio exercise below.
-17|125|16|4|K=1,4,7,11,15;S=5,13;H=3,7,11,15;C=5,13|C=5,13g;H=3,7,11|Hear the clap weight and the space before the return.
-18|122|16|4|K=1,5,9,13;C=5,13;H=4,8,12,16;S=-|H~.24;S=5g,13g|Listen for one groove with two rhythmic layers.
-19|120|32|4|K=1,5,9,13,17,21,25,29;S=5,13,21,29;H=3,7,11,15,19,23,27,31;T=-;B=-|T=27!;B=11g,19|Hear the new color in bar two above a constant kick.
+17|127|32|4|K=1,7,17,23,27,30;S=5,13,21,29;C=5,13,21,29;H=1,3,4,5,7,8,9,11,12,13,14,15,16,17,19,20,21,23,24,25,27,28,29,30,31,32;B=1,3,6,8,10,12,13,15,17,19,21,22,24,26,28,29,31|B=-|Hear how much rhythmic drive Planet Rock’s 808 cowbell carries when you mute it.
+18|129|16|4|K=1,5,9,13;C=5,13;H=4,8,12,16;S=-|H~.24;S=5g,13g|Listen for one groove with two rhythmic layers.
+19|121|32|4|K=1!,5!,9!,13!,17!,21!,25!,29!;T=1,15!,31!,32!;C=-;B=-|C=5!,21!;B=14!,15!,30!|Hear the 707 clap and 727 agogo turn Acid Tracks’ bare floor into a two-bar phrase.
 20|122|32|4|K=1,5,9,13,17,21,25,29;C=5,13,21,29;H=4,8,12,16,20,24,28,32;R=-|H=8,12,16,20,24,28,32;R=23g,30|Compare the first entrance and second-bar answer.
-21|128|16|4|K=1,5,9,13;C=5,13;H=3,7,11,15;T=-|K=1,5,9;T=13g|Can you step the final beat after the quarter kick disappears?
+21|133|16|4|K=1,5,9,13;C=5,13;H=3,7,11,15;T=-|K=1,5,9;T=13g|Can you step the final beat after the quarter kick disappears?
 22|116|16|4|K=1,9,12;C=5!,13!;H=1,3,5,7,9,11,13,15;S=-|S=5g,13g;H=1,3,7,9,11,13,15|Listen for one layered attack and the opening in the hat line.
 23|110|16|4|K=1,7,9;R=5,13;H=1,3,7,9,11,15;Q=-|Q=4g,8g,12g,16g|Hear the shaker filling the gaps.
-24|116|16|4|R=5,13;T=3,11;K=-;H=-;B=-|K=1,5,9,13;H=3,7,11,15;B=8g,16g|Hear the opening pair before the larger kit enters.
+24|116|16|4|K=1!,5!,9!,13!;S=5!,7!,13!;H=1!,7!,8!,9!,15!;O=3!,11!|S=5!,7!,13!,15!,16!;H=1!,7!,8!,9!,15!,16!|Hear Vogue’s 909 house groove push into the turnaround snare pickup.
 25|100|16|4|K=1,7,11;C=5,13;H=2,6,10,14;O=4g,8g,12g,16g|O=4g,8g,12g|Can you hear the missing final pickup?
-26|105|32|4|K=1,9,12,17,25,28;S=5,13,21,29;H=3,7,11,15,19,23,27,31;R=-|K=1,9,12,17,25,32;R=26g,30|Hear the first bar stay fixed while the answer changes.
+26|87|32|4|K=1,9,12,17,25,28;S=5,13,21,29;H=3,7,11,15,19,23,27,31;R=-|K=1,9,12,17,25,32;R=26g,30|Hear the first bar stay fixed while the answer changes.
 27|125|16|4|K=1,4,9,11;S=5,13;H=1,3,5,7,9,11,13,15|H=1g,3g,5g,7g,9g,11g,13g,15g|Keep stepping when the top line pulls back.
 28|121|32|4|C=5,13,21,29;K=-;H=-|K=1,9,17,25;H=3,7,11,15,19,23,27,31|Clap the phrase before you add the floor and hats.
-29|112|16|4|K=1,6,9;R=5,13;H=1,3,5,7,9,11,13,15;T=-|K=1,6;T=9!|Listen for the changed pitch at the third low hit.
-30|98|16|4|K=1,3,9,11;C=5,13;Q=4,8,12,16;B=3,7,11,15|K=1,9,11;B=3g,7,11!,15g|Hear a bell swell at fixed positions.
+29|119|16|4|K=1,6,9;R=5,13;H=1,3,5,7,9,11,13,15;T=-|K=1,6;T=9!|Listen for the changed pitch at the third low hit.
+30|136|16|4|K=1,3,9,11;C=5,13;Q=4,8,12,16;B=3,7,11,15|K=1,9,11;B=3g,7,11!,15g|Hear a bell swell at fixed positions.
 31|116|16|4|K=1,9,12;S=5,13;O=7,8,15,16;H=2,6,10,14|H~.2|Check the spacing of the ride-like pair under a changed hat.
 32|119|32|8|K=1,9,17,25;S=9,25;H=5,13,21,29;G=-|G=26g,27g,28g,29,30,31!,32!|Hear the roll grow against a stable backbeat.
 33|116|32|4|K=1,5,9,13,17,21,25,29;C=5,13,21,29;H=3,7,11,15,19,23,27,31;T=-|T=27g,30,32!|Locate the conclusion before the loop turns over.
-34|139|16|4|K=1,7,9,12;S=5,13;H=3,7,11,15;B=-|B=12g|Hear a metallic tail accent without changing the main kick position.
+34|139|16|2|K=1!,6!,9!,14!;S=3!,7!,11!,15!;H=1!,2!,3!,4!,5!,6!,7!,8!,9!,10!,11!,12!,13!,14!,15!,16!;O=1!,4!,7!,8!,9!,12!;B=11!,12!|K=1!,6!,9!;S=3!,7!;H=-;O=-;B=-|Feel Feel Good Inc. at 1/8-note scale and count cleanly through the chorus drop.
 35|133|16|4|H=1,3,5,7,9,11,13,15;R=5,13;K=-;Q=-|K=1,9;Q=4g,12g|Follow the old hat through the new layer’s entrance.
-36|108|16|4|K=1,5,9,13;R=5,13;H=4,8,12,16|H~.18|Feel the same tempo with a different offbeat placement.
-37|130|16|4|K=1,6,9,12;C=5,13;H=3,7,11;O=-|O=14~.34|Keep following the kick while just one late hat shifts.
+36|84|16|4|K=1,5,9,13;R=5,13;H=4,8,12,16|H~.18|Feel the same tempo with a different offbeat placement.
+37|134|16|4|K=1,6,9,12;C=5,13;H=3,7,11;O=-|O=14~.34|Keep following the kick while just one late hat shifts.
 38|140|16|4|K=1,9,13;C=5,13;H=1,3,5,7,9,11,13,15;O=7,15|H~.32|Hear a swung top against the same underlying attacks.
 39|89|12|3|K=1,7;S=4,10;H=1,3,4,6,7,9,10,12;T=-|T=5g,8,11g|Say three syllables per beat while echoing the answer.
-40|128|32|4|K=1,5,9,13,17,21,25,29;S=5,13,21,29;H=3,7,11,15,19,23,27,31;B=4,12,20,28|K=1,5,9,13,17,21,25,30;S=5,13,21,30|Find the hats and bell that survive a changed ending.
+40|128|16|4|K=1!,5!,9!,13!;S=5!,13!;C=1!,3!,5!,7!,8!,9!,10!,11!,12!,13!;H=3!,4!,7!,8!,11!,12!,15!,16!;B=1!,3!,5!,7!,8!,10!,11!,12,13!,14!,15!,16!;Q=1!,3!,4!,5!,7!,8!,9!,11!,12!,13!,15!,16!|K=1!,5!,9!,10!,11!,12!,13!,15!;S=5!,13!,14!,15!,16!|Notice the cowbell, closed hat, and cabasa stay locked while kick and snare vary.
 41|124|32|4|K=1,5,9,13,17,21,25,29;H=3,7,11,15,19,23,27,31;R=5,13,21,29;Q=-|H=3,7,11,15,19,23,27,31~.27;R=5,13,21;Q=31g|Hear one late step and a softer answer after the missing rim.
 42|115|32|4|K=1,7,9,17,23,25;S=5,13,21,29;H=3,7,11,15,19,23,27,31;T=-|K=1,9,17,25;T=7~.16,23~.16|Separate a local timing shift from pitch color.
 43|93|16|4|K=1,7,10;S=5,13;C=8g,13;H=3,7,11,15|C=8g,13g|Identify the softer answer beside the snare.
@@ -47,18 +47,18 @@
 47|88|32|8|K=1,17;C=9,25;H=5,13,21,29;T=-|T=26g,27g,29,30!,31!|Trace the rising fill and listen for its landing.
 48|89|32|8|K=1,12,17,25;S=9,25;O=5,21;H=-|H=14g,15,16g,28g,29,30g|Echo the short subdivision burst and keep the quarter pulse.
 49|135|16|4|K=1,9;T=4,12;B=7,15;H=3,11|T=4g,12g;B=7!,15!|Compare the relative weight of the two pitched voices. Shape gate lengths on hardware using the chart.
-50|116|16|4|K=1,9,12;S=5,13;O=4,12,16;H=7,15|O=4,12,16g;H=1g,7,15|Hear the last tail and the low tick at the new bar.
-51|90|16|4|K=1,7,9,12;S=5,13;H=3,7,11,15;T=-|T=5g,13g;O=11|Hear the kit grow without shifting the hit grid.
+50|124|16|4|K=1,9,12;S=5,13;O=4,12,16;H=7,15|O=4,12,16g;H=1g,7,15|Hear the last tail and the low tick at the new bar.
+51|90|16|4|K=1!,5!,9!,13!;S=5!,13!;H=1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16;O=-|O=3!,7!,11!,15!|Hear the open-hat layer enter over the 16th-note pulse without shifting the grid.
 52|138|16|4|K=1,5,9,13;S=5,13;H=4,8,12,16;Q=-|Q=2g,6g,10,14g;H=4g,8g,12g,16g|Pick out the clicks while the hat recedes.
 53|91|16|4|K=1,9;S=5,13;H=3,7,11,15;T=-|K=1;S=5;H=3,7;T=13g|Count through the sparse ending and hear what is left behind.
-54|130|12|3|K=1,7;R=4,10;T=6,9,12;H=1,4,7,10|T=6~-.16,9~.13,12!|Hear a cluster spread without disturbing the triplet pulse.
-55|108|16|4|K=1,9;T=4,12;H=3,7,11,15;C=-|C=5g,13g|Hear the second percussive role before trying stereo on hardware.
-56|110|16|4|K=1,7,9;C=5,13;T=11,15;R=-|K=1;C=-;T=4,8,11,15;R=16g|Use the tom pickup to predict the next return.
-57|116|16|4|K=1,9;Q=1,5,9,13;H=3,7,11,15;R=-|H=3g,7,11g,15;R=5g,13|Hear the noise parts become one rhythm.
-58|100|32|4|K=1,9,17,25;S=5,13,21,29;Q=3,7,11,15,19,23,27,31;T=-;B=-|K=-;S=-;T=1,9,17,25;B=5,13,21,29|Hear the same pulse when found-sound roles replace the kit.
-59|108|16|4|K=1,9;R=5,13;H=3,7,11,15;G=-|G=8g,11g,16g|Follow the dry strikes through the new answers.
-60|125|16|4|K=1,5,9,13;B=4,8,12,16;T=2g,6g,10g,14g|K=-|Keep the floor in your foot when the deep voice drops.
-61|124|16|4|K=1,9;R=5,13;H=3,7,11,15;G=-|G=7g,9g,15g|Locate the quieter attacks that behave like repeats.
+54|130|12|3|K=1,4,6!,7!,10;C=4!,7!,10!;T=1!,6!,7!;R=1,4,6,7!,10|T=1!,6!~-.16,7!~.14;R=1,4~.12,6~-.12,7!~.18,10|Hear the struck cluster spread on steps 4, 6, and 7 without disturbing the triplet pulse.
+55|61|16|4|K=1,9;T=4,12;H=3,7,11,15;C=-|C=5g,13g|Hear the second percussive role before trying stereo on hardware.
+56|103|16|4|K=1,7,9;C=5,13;T=11,15;R=-|K=1;C=-;T=4,8,11,15;R=16g|Use the tom pickup to predict the next return.
+57|108|16|4|Q=1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16;H=1!,9!;T=2,3,4,5,6,7,8,10,11,12,13,14,15,16;K=-;S=-|K=1!,2!,9!,11!;S=5!,13!|Hear Kraftwerk’s composite train noise before the kick and snare lock on top.
+58|94|32|4|K=1,9,17,25;S=5,13,21,29;Q=3,7,11,15,19,23,27,31;T=-;B=-|K=-;S=-;T=1,9,17,25;B=5,13,21,29|Hear the same pulse when found-sound roles replace the kit.
+59|137|16|4|K=1,9;R=5,13;H=3,7,11,15;G=-|G=8g,11g,16g|Follow the dry strikes through the new answers.
+60|125|16|4|K=1!,5!,9!,13!;S=5!,13!;H=1,2,4,5,6,8,9,10,12,13,14,16;O=3!,7!,11!,15!;B=9!,10!,12!,15!|K=-|Keep the floor in your foot when the deep kick drops out.
+61|128|16|4|K=1,9;R=5,13;H=3,7,11,15;G=-|G=7g,9g,15g|Locate the quieter attacks that behave like repeats.
 62|85|32|4|K=1,9,17,25;S=5,13,21,29;H=3,7,11,15,19,23,27,31;G=-|G=27g,32g|Listen for a repeat heard only around the later backbeat.
 63|70|48|4|K=1,17,33;O=1!;H=3,11,19,27,35,43;Q=-|O=1!,5,9,13g,17g,21g,25g,29g,33g|Count eight quarter-note returns after the first strike.
 64|96|16|4|K=1,9;S=5,13;T=4,12;R=-|R=4g,12g|Listen for a new transient riding on the conga.
@@ -68,9 +68,9 @@
 68|135|16|4|K=1,5,9,13;S=5,13;H=3,7,11,15;T=4,8,12,16|T=2,6,10,14|Feel the conga role rotate against the same floor.
 69|98|16|4|K=1,9,11;C=5,13;B=4,12;H=3,7,11,15|C=5g,13g;B=4g,12g|Hear the smaller interjections before trying shorter gates on your box.
 70|126|16|4|K=1,5,9,13;S=5,13;T=8,16;H=-;O=-|T=-;H=3,7,11,15;O=11g,15|Hear the swap from toms to hats at the return.
-71|131|16|4|K=1,5,9,13;S=5,13;O=3,11;B=7,15|S=-;B=-|Which parts make the kick-and-cymbal version feel complete?
-72|133|16|4|K=1,5,9,13;T=-;O=-;C=-|T=4,12;O=3,7,11,15;C=5,13|Follow the fixed floor when the extra layers enter.
-73|124|32|4|K=1,5,9,13,17,21,25,29;S=5,13,21,29;O=3,7,11,15,19,23,27,31|K=17,21,25,29;O=7,11,15,19,23,27,31|Recognize the first pass with no kick and a missing hat.
+71|150|16|4|K=1,5,9,13;S=5,13;O=3,11;B=7,15|S=-;B=-|Which parts make the kick-and-cymbal version feel complete?
+72|136|16|4|K=1,5,9,13;T=-;O=-;C=-|T=4,12;O=3,7,11,15;C=5,13|Follow the fixed floor when the extra layers enter.
+73|125|16|4|K=-;C=-;Q=-;H=1!,5!,9!,13!;O=2!,3!,4!,6!,7!,8!,10!,11!,12!,14!,15!,16!|K=1!,5!,9!,13!;C=5!,13!;Q=3!,4!,7!,8!,11!,12!,15!,16!|Count the 909 hat intro cleanly before the kick, 707 clap, and 808 maraca drop in.
 74|127|16|4|K=1,5,9,13;H=3,7,11,15;C=5,13;O=-;R=-|O=4g,8g,12g,16g;R=7g,15|Hear whether the extra top layer leaves space for the original hat.
 75|125|16|4|K=1,5,9,13;T=4,12;H=3,7,11,15;B=-;Q=-|T=-;B=8,14;Q=4g,12g,16g|Hear how removal and addition work together at the new section.
 76|120|32|8|K=1,9,17,25;S=9,25;H=5,13,21,29;G=-|G=26g,28,29g,30,31g,32!|The dense ending must still fit into one complete bar.
@@ -78,3 +78,13 @@
 78|122|16|4|K=1,5,9,13;C=5,13;H=3,7,11,15;R=16;O=-|O=7,15;R=12g,16|Trace the two hat roles under the rim pickup.
 79|125|32|4|K=1,5,9,13,17,21,25,29;S=5,13,21,29;H=3,7,11,15,19,23,27,31;G=-|G=8g,11g,14g|Locate the original strike that launches the dotted-eighth returns.
 80|125|16|4|K=1,5,9,13;S=5,13;H=3,7,11,15|K=1,5,10,13,16g|Clap the original backbeat while the kick changes its answer.
+81|99|16|4|K=1!,3!,11!,14!;S=5!,13;H=1!,2,3!,4,5!,6,7!,9!,10,11!,12,13!,15!,16;O=7!,8,11!,14,15!;G=-|G=7g,8g,10g,12g,16g|Hear Clyde Stubblefield’s five ghost snares bring the Funky Drummer break to life.
+82|71|12|3|K=1!,3!,6!,12;R=7!;H=1!,4!,6!,7!,10!,12!;O=3!,4!,9!,10!;G=-|G=2g,5g,8g,11g|Feel the middle-triplet ghost snares lock the Purdie Shuffle together.
+83|95|16|4|K=1!,8,9,11,13!,16;C=5!;S=11,12;R=1!,4,7!;H=1!,3,4,7!,9,11,12,13!,15,16;O=3,7!,15;T=-|K=1!,16;T=7!,8,13,15!,16;R=1!,4,7!,11!,14|Follow the sparse 808 clave and clap into the Bar 2 low-tom turnaround.
+84|111|16|4|K=1!;S=5!,13!;C=5!,13!;H=1!,3!,5!,7!,9!,11!,13!,15!,16|K=1!,5!,9!,13!|Compare the sparse funk kick against the heavier four-on-the-floor layer.
+85|127|16|4|K=-;C=-;H=1,2!,5,8!,9,13,14!,16!;O=3!,7!,11!,15!;Q=1,2,3!,7!,8!,10,11!,15!,16!|K=1!,5!,9!,13!;C=5!,13!|Raise the Swing slider to 66% to feel the French house 909 pocket lock in.
+86|120|16|4|K=1!,5!,9!,13!;T=2!,5!,8!,9!,12!,15!;R=-;H=-;O=-;C=-|R=4!,8!,15!;H=1!,2!,3!,5!,6!,8!,10!,12!,13!,14!,15!,16!;O=7!,11!;C=5!,13!|Start with Kick and 808 Congas, then bring in the full Voodoo Ray kit.
+87|138|16|4|K=1!,5!,9!,13!;O=3!,7!,11!,15!;T=-;B=-|T=1!,2!,3!,4!,5!,6!,7!,8!,9!,10!,11!,12!,13!,14!,15!,16!;B=3!,7!,11!,15!|Compare the bare 909 kick-and-hat floor against the 16th-note low tom rumble.
+88|77|16|4|K=1!,2,4!,9!,10,12!;R=5!,13!;H=1!,2!,3!,4,5!,6!,7!,8!,9!,10!,11!,12,13!,14!,15!,16!;Q=-|Q=1!,2,3!,4,5!,6,7!,8,9!,10,11!,12,13!,14,15!,16|Feel the heavy trip-hop space around the dry rimshot when the shaker enters.
+89|148|16|4|K=1!,4,7!,11,12,14,16;S=5!,10!,13!,14;H=1!,4,5!,9!,10!,11!,12,13!,14,15!,16;O=1!,4,7!,11!|K=1!,3,4,7!,11,12,16;S=5!,10!,13!;H=1!,3!,4!,5!,9!,10!,11!,12,13!,14!,15!,16;O=7!,15!|Hold a steady 148 BPM quarter pulse through the syncopated step-10 snare.
+90|116|16|4|K=1!,4,5!,8,9!,10,12,13!,16;R=5!,13!;H=3!,5,6,7!,9!,13!,14,15!,16;O=1,7!,10!;Q=3,7,11,15|H=1!,2,3!,4,5!,6!,7!,9,11!,12,13!,14,15!,16;O=7!,10!|Hear the soft pickup kicks push into each quarter note as the hat density shifts.
