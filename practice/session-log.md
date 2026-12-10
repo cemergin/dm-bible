@@ -1,6 +1,6 @@
 # Session log
 
-Copy this checklist for each lesson. Keep recordings on your local drive.
+Copy this checklist for each lesson or [listen and rebuild session](listen-and-rebuild.md). Keep recordings on your local drive.
 
 - **Lesson and date**
 - **Recording, performer, version, and timestamp**
@@ -9,11 +9,13 @@ Copy this checklist for each lesson. Keep recordings on your local drive.
 - **Device and OS**
 - **Tempo and beat unit**
 - **Step scale, loop length, and reset or launch point**
-- **One observation before opening the chart**
-- **One correction after checking it**
+- **The short phrase I echoed with the chart closed**
+- **First reproduction from memory**
+- **One difference I could hear on playback**
+- **One correction after checking the chart**
 - **Dry take and comparison take**
 - **What changed in the playback**
-- **What I could recall on a later pass**
+- **What I could echo or rebuild the next day before listening again**
 
 ## Playback checks
 
