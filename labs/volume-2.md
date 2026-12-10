@@ -12,6 +12,8 @@ Subdivision, swing, and meter. Pick two studies for the volume assignment. Echo 
 
 **Pikant practice audio.** [Tears For Fears - Everybody Wants To Rule The World](</Users/cemergin/Desktop/Pikant/Tears For Fears - Everybody Wants To Rule The World (Drum Pattern No. 116).mp3>)
 
+**Listen to the recording.** [Tears For Fears - Everybody Wants To Rule The World](https://www.youtube.com/watch?v=aGCdLKXNF3w)
+
 **Listen and echo.** Count quarters and say three syllables per beat. Find a spot where the cymbal changes while the meter and base continue.
 
 Play the fragment back by voice or pads, then program a first take with the chart closed.
@@ -35,6 +37,8 @@ Play the fragment back by voice or pads, then program a first take with the char
 
 **Pikant practice audio.** [808 State - Pacific State (Original Extended Version)](</Users/cemergin/Desktop/Pikant/808 State - Pacific State (Original Extended Version) (Drum Pattern No. 92).mp3>)
 
+**Listen to the recording.** [808 State - Pacific State (Original Extended Version)](https://www.youtube.com/watch?v=tLxDRePUwEY)
+
 **Listen and echo.** Listen to the opening and a later straighter section. Mark the changing offbeat feel before listening to the pitched percussion.
 
 Play the fragment back by voice or pads, then program a first take with the chart closed.
@@ -55,6 +59,8 @@ Play the fragment back by voice or pads, then program a first take with the char
 ## 08. Outkast, “B.O.B. (Bombs Over Baghdad).”
 
 [Chapter 6](../lessons/06-cross-rhythm-and-anchor.md) · [Pikant legend](../practice/pikant-legend.md)
+
+**Listen to the recording.** [Outkast - B.O.B. (Bombs over Baghdad)](https://www.youtube.com/watch?v=lVehcuJXe6I)
 
 **Listen and echo.** Follow the kick or subdivision through a clap-heavy section. Check whether the clap and hats appear to share the same timing.
 
@@ -79,6 +85,8 @@ Play the fragment back by voice or pads, then program a first take with the char
 
 **Pikant practice audio.** [Radiohead - 15 Step](</Users/cemergin/Desktop/Pikant/Radiohead - 15 Step (Drum Pattern No. 18, 909 Version).mp3>) · [Radiohead - Idioteque](</Users/cemergin/Desktop/Pikant/Radiohead - Idioteque (Drum Pattern No. 24).mp3>)
 
+**Listen to the recording.** [Radiohead - 15 Step](https://www.youtube.com/watch?v=bgsmr7t8zGE) · [Radiohead - Idioteque](https://www.youtube.com/watch?v=svwJTnZOaco)
+
 **Listen and echo.** For “15 Step,” count five beats through the first complete repeating drum phrase. For “Idioteque,” mark the entries of the three spans before reading Pikant’s part labels.
 
 Play the fragment back by voice or pads, then program a first take with the chart closed.
@@ -101,6 +109,8 @@ Play the fragment back by voice or pads, then program a first take with the char
 [Chapter 8](../lessons/08-grouping-and-substeps.md) · [Pikant legend](../practice/pikant-legend.md)
 
 **Pikant practice audio.** [Prince & The Time - 777-9311](</Users/cemergin/Desktop/Pikant/Prince & The Time - 777-9311 (Drum Pattern No. 43).mp3>)
+
+**Listen to the recording.** [Prince & The Time - 777-9311](https://www.youtube.com/watch?v=zioEaqjPAGI)
 
 **Listen and echo.** Listen closely to the inner hits of one figure at normal and reduced speed. Tap just the loudest attack before programming surrounding hits.
 
@@ -125,6 +135,8 @@ Play the fragment back by voice or pads, then program a first take with the char
 
 **Pikant practice audio.** [Portishead - Roads](</Users/cemergin/Desktop/Pikant/Portishead - Roads (Drum Pattern No. 138).mp3>)
 
+**Listen to the recording.** [Portishead - Roads](https://www.youtube.com/watch?v=7nxWP9BhI7w)
+
 **Listen and echo.** Tap quarters under the soft hats, then isolate the snare finish using the chart’s two readings. Note whether your first attempt counts two or three strikes.
 
 Play the fragment back by voice or pads, then program a first take with the chart closed.
@@ -148,6 +160,8 @@ Play the fragment back by voice or pads, then program a first take with the char
 
 **Pikant practice audio.** [Kraftwerk - Autobahn](</Users/cemergin/Desktop/Pikant/Kraftwerk - Autobahn (Drum Pattern No. 80).mp3>)
 
+**Listen to the recording.** [Kraftwerk - Autobahn](https://www.youtube.com/watch?v=MOaDUBxAoVI)
+
 **Listen and echo.** Listen across a swung section and the straight conclusion marked in the chart. Continue counting the same pulse through the handoff.
 
 Play the fragment back by voice or pads, then program a first take with the chart closed.
@@ -168,6 +182,8 @@ Play the fragment back by voice or pads, then program a first take with the char
 ## 37. Josh Wink, “Higher State of Consciousness”
 
 [Chapter 5](../lessons/05-triplet-positions.md) · [Pikant legend](../practice/pikant-legend.md)
+
+**Listen to the recording.** [Josh Wink - Higher State Of Consciousness](https://www.youtube.com/watch?v=VOXw1xz-c8w)
 
 **Listen and echo.** Find the closed hat Pikant singles out while paying attention to the even-position kick hits. Compare the sound of the late hat with a fully straight pass.
 
@@ -192,6 +208,8 @@ Play the fragment back by voice or pads, then program a first take with the char
 
 **Pikant practice audio.** [Fcukers - Lonely](</Users/cemergin/Desktop/Pikant/Fcukers - Lonely (Drum Pattern No. 169).mp3>)
 
+**Listen to the recording.** [Fcukers - Lonely](https://www.youtube.com/watch?v=oZLhC8Jja_o)
+
 **Listen and echo.** Compare the 808 and 909 sections named in the chart. Listen for the 808 hat overlap and the 909 section’s strong swing before looking at percentages.
 
 Play the fragment back by voice or pads, then program a first take with the chart closed.
@@ -215,6 +233,8 @@ Play the fragment back by voice or pads, then program a first take with the char
 
 **Pikant practice audio.** [The Champs - Tequila](</Users/cemergin/Desktop/Pikant/The Champs - Tequila (Drum Pattern No. 115).mp3>)
 
+**Listen to the recording.** [The Champs - Tequila](https://www.youtube.com/watch?v=4hswHOEQfj8)
+
 **Listen and echo.** Tap quarters through the introduction and say three even syllables per beat. Echo one percussion answer and note which syllable it lands on.
 
 Play the fragment back by voice or pads, then program a first take with the chart closed.
@@ -235,6 +255,8 @@ Play the fragment back by voice or pads, then program a first take with the char
 ## 40. Dead or Alive, “You Spin Me Round (Like a Record)”
 
 [Chapter 6](../lessons/06-cross-rhythm-and-anchor.md) · [Pikant legend](../practice/pikant-legend.md)
+
+**Listen to the recording.** [Dead or Alive - You Spin Me Round](https://www.youtube.com/watch?v=PGNiXGX2nLU)
 
 **Listen and echo.** Pick a place where kick, snare, or clap changes. Follow the cowbell, closed hat, and cabasa across that point to hear what continues.
 
@@ -259,6 +281,8 @@ Play the fragment back by voice or pads, then program a first take with the char
 
 **Pikant practice audio.** [Duke Dumont - The Giver (Original Mix)](</Users/cemergin/Desktop/Pikant/Duke Dumont - The Giver (Original Mix) (Drum Pattern No. 81).mp3>)
 
+**Listen to the recording.** [Duke Dumont - The Giver (Original Mix)](https://www.youtube.com/watch?v=8gZHyDtVHBU)
+
 **Listen and echo.** Find the single late step Pikant identifies and the rimshot whose dry hit disappears. Use the legend and the chart’s own zigzag explanation to interpret what remains audible.
 
 Play the fragment back by voice or pads, then program a first take with the chart closed.
@@ -281,6 +305,8 @@ Play the fragment back by voice or pads, then program a first take with the char
 [Chapter 6](../lessons/06-cross-rhythm-and-anchor.md) · [Pikant legend](../practice/pikant-legend.md)
 
 **Pikant practice audio.** [Aphex Twin - XTAL](</Users/cemergin/Desktop/Pikant/Aphex Twin - XTAL (Drum Pattern No. 54).mp3>)
+
+**Listen to the recording.** [Aphex Twin - XTAL](https://www.youtube.com/watch?v=sWcLccMuCA8)
 
 **Listen and echo.** Listen for the kick that changes pitch and placement. Separately locate the cutoff in the second bar and check it against the chart.
 
@@ -305,6 +331,8 @@ Play the fragment back by voice or pads, then program a first take with the char
 
 **Pikant practice audio.** [Homeshake - Nothing Could Be Better](</Users/cemergin/Desktop/Pikant/Homeshake - Nothing Could Be Better (Drum Pattern No. 153).mp3>)
 
+**Listen to the recording.** [Homeshake - Nothing Could Be Better](https://www.youtube.com/watch?v=3xAD8BNa-es)
+
 **Listen and echo.** Listen for the snare and clap placement and echo both as different syllables. Find one place where the hat or another layer answers them.
 
 Play the fragment back by voice or pads, then program a first take with the chart closed.
@@ -327,6 +355,8 @@ Play the fragment back by voice or pads, then program a first take with the char
 [Chapter 7](../lessons/07-additive-meter.md) · [Pikant legend](../practice/pikant-legend.md)
 
 **Pikant practice audio.** [Radiohead - Myxomatosis](</Users/cemergin/Desktop/Pikant/Radiohead - Myxomatosis (Drum Pattern No. 141).mp3>)
+
+**Listen to the recording.** [Radiohead - Myxomatosis](https://www.youtube.com/watch?v=PxOO8YkB_Og)
 
 **Listen and echo.** Follow the hat texture through Part 1, then mark where the double kick and accented steps fall. Keep the BPM reference running while you locate the actual repeat in your excerpt.
 
@@ -351,6 +381,8 @@ Play the fragment back by voice or pads, then program a first take with the char
 
 **Pikant practice audio.** [Aphex Twin - Heliosphan](</Users/cemergin/Desktop/Pikant/Aphex Twin - Heliosphan (Drum Pattern No. 68).mp3>)
 
+**Listen to the recording.** [Aphex Twin - Heliosphan](https://www.youtube.com/watch?v=Xxk-ryO6J2I)
+
 **Listen and echo.** Find the quick closed-hat burst and listen for the open hat continuing behind it in the indicated section.
 
 Play the fragment back by voice or pads, then program a first take with the chart closed.
@@ -373,6 +405,8 @@ Play the fragment back by voice or pads, then program a first take with the char
 [Chapter 8](../lessons/08-grouping-and-substeps.md) · [Pikant legend](../practice/pikant-legend.md)
 
 **Pikant practice audio.** [Aphex Twin - T69 Collapse](</Users/cemergin/Desktop/Pikant/Aphex Twin - T69 Collapse (Drum Pattern No. 55).mp3>)
+
+**Listen to the recording.** [Aphex Twin - T69 Collapse](https://www.youtube.com/watch?v=beAbM0hL6-k)
 
 **Listen and echo.** Listen to the early kick with repeated attacks and mark its perceived start relative to an adjacent steady sound. Identify the difference between the kick burst and the rim subdivision later in Part 1.
 
@@ -397,6 +431,8 @@ Play the fragment back by voice or pads, then program a first take with the char
 
 **Pikant practice audio.** [The Knife - Heartbeats](</Users/cemergin/Desktop/Pikant/The Knife - Heartbeats (Drum Pattern No. 93).mp3>)
 
+**Listen to the recording.** [The Knife - Heartbeats](https://www.youtube.com/watch?v=pPD8Ja64mRU)
+
 **Listen and echo.** Follow the base pulse while the conga figure stretches and catches back up. Pikant uses rim and conga as a percussion reduction, so check the reduction against the feel of the recording.
 
 Play the fragment back by voice or pads, then program a first take with the chart closed.
@@ -420,6 +456,8 @@ Play the fragment back by voice or pads, then program a first take with the char
 
 **Pikant practice audio.** [M.I.A. - Borders](</Users/cemergin/Desktop/Pikant/M.I.A. - Borders (Drum Pattern No. 99).mp3>)
 
+**Listen to the recording.** [M.I.A. - Borders](https://www.youtube.com/watch?v=r-Nw7HbaeWY)
+
 **Listen and echo.** Find one fast group and imitate its attacks at a tempo where you can count them. Keep tapping the same larger pulse before and after the group.
 
 Play the fragment back by voice or pads, then program a first take with the chart closed.
@@ -440,6 +478,8 @@ Play the fragment back by voice or pads, then program a first take with the char
 ## 49. Aphex Twin, “Tha”
 
 [Chapter 8](../lessons/08-grouping-and-substeps.md) · [Pikant legend](../practice/pikant-legend.md)
+
+**Listen to the recording.** [Aphex Twin - Tha](https://www.youtube.com/watch?v=N3G7JPTVVEQ)
 
 **Listen and echo.** Echo the two metallic voices as short and long syllables. Mark when they seem to end and whether those ends align with other attacks.
 

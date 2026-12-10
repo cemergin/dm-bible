@@ -2,6 +2,22 @@
 
 A private drum-machine workbook for Digitakt II, Syntakt, and Ableton Move, with 16 lessons and [80 groove labs](labs/README.md). Each lesson pairs a BeatForge rhythm tradition with a classic recording studied by Captain Pikant, then gives you an original practice grid, three hardware routes, a listening check, and a variation to write.
 
+## Open the local workbook
+
+[Open the website](dist/index.html) in a browser. The website runs from this folder and keeps practice completion in that browser. YouTube links open when you choose them. The workbook also links to your original Pikant files in their existing folder.
+
+Every groove lab comes with an original, editable A/B practice pattern. Start from the recording and try to echo one voice, then open the configured groove and compare. The [drum machine](dist/index.html#drum-machine) can load all 551 patterns from the local BeatForge library, including separate subdivisions where the source defines them. It uses BeatForge's synthesized drum voices. Sample-based kits are played with synthesized alternatives so the machine can run offline.
+
+To rebuild the website from the repository, use Python 3.9+, Bun, and the local BeatForge checkout at `~/lab/beatforge` with its app dependencies installed.
+
+```sh
+python3 -m venv .venv
+.venv/bin/python -m pip install -r site/requirements.txt
+.venv/bin/python site/build.py
+```
+
+Set `BEATFORGE_ROOT` before building if the checkout lives elsewhere. [How the workbook teaches and credits its sources](reference/learning-design.md).
+
 ## Start here
 
 1. [Listen, echo, and rebuild](practice/listen-and-rebuild.md). Hear and reproduce a short phrase before opening the chart.

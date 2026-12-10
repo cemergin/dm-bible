@@ -12,6 +12,8 @@ Pulse, phrasing, and dynamics. Pick two studies for the volume assignment. Echo 
 
 **Pikant practice audio.** [Hall & Oates - I Can't Go For That (No Can Do)](</Users/cemergin/Desktop/Pikant/Hall & Oates - I Can't Go For That (No Can Do) (Drum Pattern No. 16).mp3>)
 
+**Listen to the recording.** [Hall & Oates - I Can't Go For That (No Can Do)](https://www.youtube.com/watch?v=ccenFp_3kq8)
+
 **Listen and echo.** Count the number of quarter notes in a repeat before opening the chart.
 
 Play the fragment back by voice or pads, then program a first take with the chart closed.
@@ -34,6 +36,8 @@ Play the fragment back by voice or pads, then program a first take with the char
 [Chapter 2](../lessons/02-two-bar-phrasing.md) · [Pikant legend](../practice/pikant-legend.md)
 
 **Pikant practice audio.** [Run-D.M.C. - Sucker M.C.'s](</Users/cemergin/Desktop/Pikant/Run-D.M.C. - Sucker M.C.'s (Drum Pattern No. 175).mp3>) · [Schoolly D - P.S.K. What Does It Mean](</Users/cemergin/Desktop/Pikant/Schoolly D - P.S.K. What Does It Mean (Drum Pattern No. 172).mp3>)
+
+**Listen to the recording.** [Run-D.M.C. - Sucker M.C.'s](https://www.youtube.com/watch?v=iOKMWSR2Aio) · [Schoolly D - P.S.K. What Does It Mean](https://www.youtube.com/watch?v=ubeqzcdtc3U)
 
 **Listen and echo.** Hum a fragment of the vocal against a foot pulse in each record. Note the nearest drum response and whether it falls before or after the voice.
 
@@ -58,6 +62,8 @@ Play the fragment back by voice or pads, then program a first take with the char
 
 **Pikant practice audio.** [The Winstons - Amen Brother (Acoustic Version)](</Users/cemergin/Desktop/Pikant/The Winstons - Amen Brother (Acoustic Version) (Drum Pattern No. 42).mp3>) · [The Winstons - Amen Brother (808 Version)](</Users/cemergin/Desktop/Pikant/The Winstons - Amen Brother (808 Version) (Drum Pattern No. 12).mp3>)
 
+**Listen to the recording.** [The Winstons - Amen Brother](https://www.youtube.com/watch?v=HrrWhCbZAyY)
+
 **Listen and echo.** Mark the snare accents in your own four-bar worksheet. Read the acoustic chart for ghost size and changes of timbre, and keep the programmed version distinct from the original recording.
 
 Play the fragment back by voice or pads, then program a first take with the chart closed.
@@ -80,6 +86,8 @@ Play the fragment back by voice or pads, then program a first take with the char
 [Chapter 3](../lessons/03-ghost-notes-and-hats.md) · [Pikant legend](../practice/pikant-legend.md)
 
 **Pikant practice audio.** [Led Zeppelin - When The Levee Breaks](</Users/cemergin/Desktop/Pikant/Led Zeppelin - When The Levee Breaks (Drum Pattern No. 26).mp3>)
+
+**Listen to the recording.** [Led Zeppelin - When The Levee Breaks](https://www.youtube.com/watch?v=FFDYuO53BUk)
 
 **Listen and echo.** Count steadily while listening for the first return after a prominent drum hit. Record whether your first guess treats it as a played hit or an echo.
 
@@ -104,6 +112,8 @@ Play the fragment back by voice or pads, then program a first take with the char
 
 **Pikant practice audio.** [Janet Jackson - Empty](</Users/cemergin/Desktop/Pikant/Janet Jackson - Empty (Drum Pattern No. 180).mp3>)
 
+**Listen to the recording.** [Janet Jackson - Empty](https://www.youtube.com/watch?v=29kbJgwFYSQ)
+
 **Listen and echo.** Listen from the sparse opening through the first clear arrival of the full beat. Record the order you can identify before reading the labeled parts.
 
 Play the fragment back by voice or pads, then program a first take with the chart closed.
@@ -124,6 +134,8 @@ Play the fragment back by voice or pads, then program a first take with the char
 ## 22. Cameo, “Word Up!”
 
 [Chapter 1](../lessons/01-pulse-and-layers.md) · [Pikant legend](../practice/pikant-legend.md)
+
+**Listen to the recording.** [Cameo - Word Up](https://www.youtube.com/watch?v=mq_wXoSlvpk)
 
 **Listen and echo.** In the recording, hear the big backbeat as one attack. Check which building blocks Pikant reuses and listen around 3:17 for the omitted hat.
 
@@ -148,6 +160,8 @@ Play the fragment back by voice or pads, then program a first take with the char
 
 **Pikant practice audio.** [INXS - Need You Tonight](</Users/cemergin/Desktop/Pikant/INXS - Need You Tonight (Drum Pattern No. 58).mp3>)
 
+**Listen to the recording.** [INXS - Need You Tonight](https://www.youtube.com/watch?v=F93ywiGMDnQ)
+
 **Listen and echo.** Tap through a vocal phrase and listen for the shaker, then the rim. Pikant’s separate shaker and 707-style parts give you three different textures to follow.
 
 Play the fragment back by voice or pads, then program a first take with the chart closed.
@@ -170,6 +184,8 @@ Play the fragment back by voice or pads, then program a first take with the char
 [Chapter 1](../lessons/01-pulse-and-layers.md) · [Pikant legend](../practice/pikant-legend.md)
 
 **Pikant practice audio.** [Madonna - Vogue](</Users/cemergin/Desktop/Pikant/Madonna - Vogue (Drum Pattern No. 6).mp3>)
+
+**Listen to the recording.** [Madonna - Vogue](https://www.youtube.com/watch?v=GuJQSAiODqI)
 
 **Listen and echo.** Echo the two opening percussion sounds in order. Tap quarters underneath and mark when the second texture starts to fill the space.
 
@@ -194,6 +210,8 @@ Play the fragment back by voice or pads, then program a first take with the char
 
 **Pikant practice audio.** [T La Rock & Jazzy Jay - It's Yours](</Users/cemergin/Desktop/Pikant/T La Rock & Jazzy Jay - It's Yours (Drum Pattern No. 95).mp3>)
 
+**Listen to the recording.** [T La Rock & Jazzy Jay - It's Yours](https://www.youtube.com/watch?v=1MLaUp3m3BU)
+
 **Listen and echo.** Follow each of the two hat parts alone. Compare the end of the base with the transition to Parts 2 and 3.
 
 Play the fragment back by voice or pads, then program a first take with the chart closed.
@@ -216,6 +234,8 @@ Play the fragment back by voice or pads, then program a first take with the char
 [Chapter 2](../lessons/02-two-bar-phrasing.md) · [Pikant legend](../practice/pikant-legend.md)
 
 **Pikant practice audio.** [Sir Mix-A-Lot - Posse On Broadway](</Users/cemergin/Desktop/Pikant/Sir Mix-A-Lot - Posse On Broadway (Drum Pattern No. 140).mp3>)
+
+**Listen to the recording.** [Sir Mix-A-Lot - Posse On Broadway](https://www.youtube.com/watch?v=QElKVs56z48)
 
 **Listen and echo.** Listen to the opening texture with kick and snare absent. Locate a point where the second bar changes and use the endings on the chart to check it.
 
@@ -240,6 +260,8 @@ Play the fragment back by voice or pads, then program a first take with the char
 
 **Pikant practice audio.** [Hashim - Al Naafiysh (The Soul)](</Users/cemergin/Desktop/Pikant/Hashim - Al Naafiysh (The Soul) (Drum Pattern No. 159).mp3>)
 
+**Listen to the recording.** [Hashim - Al Naafiysh (The Soul)](https://www.youtube.com/watch?v=D5CXWtwL7Hk)
+
 **Listen and echo.** Listen across the boundary into the chart’s Parts 13–15. Mark what you still follow after the hats become much quieter.
 
 Play the fragment back by voice or pads, then program a first take with the chart closed.
@@ -262,6 +284,8 @@ Play the fragment back by voice or pads, then program a first take with the char
 [Chapter 2](../lessons/02-two-bar-phrasing.md) · [Pikant legend](../practice/pikant-legend.md)
 
 **Pikant practice audio.** [Stevie B - I Wanna Be The One](</Users/cemergin/Desktop/Pikant/Stevie B - I Wanna Be The One (Drum Pattern No. 39).mp3>)
+
+**Listen to the recording.** [Stevie B - I Wanna Be The One](https://www.youtube.com/watch?v=9YEIzln7HMU)
 
 **Listen and echo.** Before seeing the chart, clap the opening attacks, then follow the clap as the other voices enter. Hold the bar count when they are absent.
 
@@ -286,6 +310,8 @@ Play the fragment back by voice or pads, then program a first take with the char
 
 **Pikant practice audio.** [L'Trimm - Cars With The Boom](</Users/cemergin/Desktop/Pikant/L'Trimm - Cars With The Boom (Drum Pattern No. 103).mp3>)
 
+**Listen to the recording.** [L'Trimm - Cars With The Boom](https://www.youtube.com/watch?v=6fMERyRz498)
+
 **Listen and echo.** Listen for the kicks as pitches as well as hits. Check the chart’s pitch change and the moment when the hats carry the texture on their own.
 
 Play the fragment back by voice or pads, then program a first take with the chart closed.
@@ -308,6 +334,8 @@ Play the fragment back by voice or pads, then program a first take with the char
 [Chapter 3](../lessons/03-ghost-notes-and-hats.md) · [Pikant legend](../practice/pikant-legend.md)
 
 **Pikant practice audio.** [LL Cool J - Going Back to Cali](</Users/cemergin/Desktop/Pikant/LL Cool J - Going Back to Cali (Drum Pattern No. 65).mp3>)
+
+**Listen to the recording.** [LL Cool J - Going Back to Cali](https://www.youtube.com/watch?v=FdizL4on-Rc)
 
 **Listen and echo.** Follow the cowbell’s swell and the separate roles of the shaker and clap. The chart describes why the original 808 clap and maraca voice matters to sound selection.
 
@@ -332,6 +360,8 @@ Play the fragment back by voice or pads, then program a first take with the char
 
 **Pikant practice audio.** [Edwin Birdsong - Cola Bottle Baby](</Users/cemergin/Desktop/Pikant/Edwin Birdsong - Cola Bottle Baby (Drum Pattern No. 101).mp3>)
 
+**Listen to the recording.** [Edwin Birdsong - Cola Bottle Baby](https://www.youtube.com/watch?v=fiD39jo5Yo4)
+
 **Listen and echo.** Find the adjacent ride hits and tap an even reference underneath them. Mark which other parts sound displaced from that reference.
 
 Play the fragment back by voice or pads, then program a first take with the chart closed.
@@ -354,6 +384,8 @@ Play the fragment back by voice or pads, then program a first take with the char
 [Chapter 3](../lessons/03-ghost-notes-and-hats.md) · [Pikant legend](../practice/pikant-legend.md)
 
 **Pikant practice audio.** [Whitney Houston - I Wanna Dance With Somebody](</Users/cemergin/Desktop/Pikant/Whitney Houston - I Wanna Dance With Somebody (Drum Pattern No. 10).mp3>)
+
+**Listen to the recording.** [Whitney Houston - I Wanna Dance With Somebody](https://www.youtube.com/watch?v=eH3giaIzONA)
 
 **Listen and echo.** Listen for the short closing hat color and a snare roll that grows in loudness. Tap the backbeat while echoing the roll’s shape with your voice.
 
@@ -378,6 +410,8 @@ Play the fragment back by voice or pads, then program a first take with the char
 
 **Pikant practice audio.** [Yellow Magic Orchestra - Behind the Mask](</Users/cemergin/Desktop/Pikant/Yellow Magic Orchestra - Behind the Mask (Drum Pattern No. 72).mp3>)
 
+**Listen to the recording.** [Yellow Magic Orchestra - Behind the Mask](https://www.youtube.com/watch?v=02IvYUAJbtY)
+
 **Listen and echo.** Follow a main section into one of Pikant’s B or C conclusion patterns. Choose the shortest drum difference you can hear.
 
 Play the fragment back by voice or pads, then program a first take with the chart closed.
@@ -401,6 +435,8 @@ Play the fragment back by voice or pads, then program a first take with the char
 
 **Pikant practice audio.** [Gorillaz - Feel Good Inc.](</Users/cemergin/Desktop/Pikant/Gorillaz - Feel Good Inc. (Drum Pattern No. 161).mp3>)
 
+**Listen to the recording.** [Gorillaz - Feel Good Inc.](https://www.youtube.com/watch?v=HyHNuVaZJ-k)
+
 **Listen and echo.** Listen for the metallic part of the kick’s longer sound and a nearby kick where it is cut off. Use the chart’s base pattern before exploring its many variations.
 
 Play the fragment back by voice or pads, then program a first take with the chart closed.
@@ -423,6 +459,8 @@ Play the fragment back by voice or pads, then program a first take with the char
 [Chapter 4](../lessons/04-layer-entrances.md) · [Pikant legend](../practice/pikant-legend.md)
 
 **Pikant practice audio.** [Air - Talisman](</Users/cemergin/Desktop/Pikant/Air - Talisman (Drum Pattern No. 52).mp3>)
+
+**Listen to the recording.** [Air - Talisman](https://www.youtube.com/watch?v=2RSVa_vF3NI)
 
 **Listen and echo.** Find the acoustic hat loop in the recording. Step through the entrance where the drum-box part appears while attending to the original hat.
 

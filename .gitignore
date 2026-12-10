@@ -2,3 +2,6 @@
 /takes/
 /exports/
 /private-notes/
+/dist/
+/.venv/
+__pycache__/

@@ -12,6 +12,8 @@ Touch, space, and arrangement. Pick two studies for the volume assignment. Echo 
 
 **Pikant practice audio.** [New Order - Blue Monday](</Users/cemergin/Desktop/Pikant/New Order - Blue Monday (Drum Pattern No. 20).mp3>)
 
+**Listen to the recording.** [New Order - Blue Monday](https://www.youtube.com/watch?v=c1GxjzHm5us)
+
 **Listen and echo.** Mark a crash, the next open-hat attack, and the moment you hear the crash stop.
 
 Play the fragment back by voice or pads, then program a first take with the chart closed.
@@ -34,6 +36,8 @@ Play the fragment back by voice or pads, then program a first take with the char
 [Chapter 9](../lessons/09-accents-and-tails.md) · [Pikant legend](../practice/pikant-legend.md)
 
 **Pikant practice audio.** [Prince - When Doves Cry](</Users/cemergin/Desktop/Pikant/Prince - When Doves Cry (Drum Pattern No. 76).mp3>)
+
+**Listen to the recording.** [Prince - When Doves Cry](https://www.youtube.com/watch?v=UG3VcCAlUgE)
 
 **Listen and echo.** Listen for differences in pitch and texture among repeated voices before choosing samples or synthesized sounds.
 
@@ -58,6 +62,8 @@ Play the fragment back by voice or pads, then program a first take with the char
 
 **Pikant practice audio.** [Yellow Magic Orchestra - 1000 Knives](</Users/cemergin/Desktop/Pikant/Yellow Magic Orchestra - 1000 Knives (Drum Pattern No. 94).mp3>)
 
+**Listen to the recording.** [Yellow Magic Orchestra - 1000 Knives](https://www.youtube.com/watch?v=G2d37oySCfk)
+
 **Listen and echo.** Distinguish the dry box transient from the acoustic layer. Find one tom cue that helps mark the end of a phrase.
 
 Play the fragment back by voice or pads, then program a first take with the chart closed.
@@ -81,6 +87,8 @@ Play the fragment back by voice or pads, then program a first take with the char
 
 **Pikant practice audio.** [Phil Collins - In The Air Tonight](</Users/cemergin/Desktop/Pikant/Phil Collins - In The Air Tonight (Drum Pattern).mp3>) · [Radiohead - Videotape](</Users/cemergin/Desktop/Pikant/Radiohead - Videotape (Scotch Mist Version, Drum Pattern No. 146).mp3>)
 
+**Listen to the recording.** [Phil Collins - In The Air Tonight](https://www.youtube.com/watch?v=v7x32gwqEAc) · [Radiohead - Videotape Scotch Mist](https://www.youtube.com/watch?v=isETL6R7x2w)
+
 **Listen and echo.** Mark the place where the quieter pattern recedes for the Collins fill. In the Scotch Mist “Videotape,” mark one place where an existing hat grows more prominent through its tail.
 
 Play the fragment back by voice or pads, then program a first take with the chart closed.
@@ -101,6 +109,8 @@ Play the fragment back by voice or pads, then program a first take with the char
 ## 16. Beastie Boys, “Paul Revere.”
 
 [Chapter 12](../lessons/12-delay-and-space.md) · [Pikant legend](../practice/pikant-legend.md)
+
+**Listen to the recording.** [Beastie Boys - Paul Revere](https://www.youtube.com/watch?v=kdfF0cOC50w)
 
 **Listen and echo.** Clap a steady count through the forward and reversed Pikant takes. On the reversed take mark swell peaks separately from the original transient positions.
 
@@ -125,6 +135,8 @@ Play the fragment back by voice or pads, then program a first take with the char
 
 **Pikant practice audio.** [How to Destroy Angels - Fur Lined](</Users/cemergin/Desktop/Pikant/How to Destroy Angels - Fur Lined (Drum Pattern No. 61).mp3>)
 
+**Listen to the recording.** [How to Destroy Angels - Fur Lined](https://www.youtube.com/watch?v=k2V2f_SuNro)
+
 **Listen and echo.** Hear the open hat ring toward the downbeat. Find the bar where Pikant calls for cutting it and listen for the extra closed hat at the chorus.
 
 Play the fragment back by voice or pads, then program a first take with the chart closed.
@@ -147,6 +159,8 @@ Play the fragment back by voice or pads, then program a first take with the char
 [Chapter 9](../lessons/09-accents-and-tails.md) · [Pikant legend](../practice/pikant-legend.md)
 
 **Pikant practice audio.** [Nine Inch Nails - Closer](</Users/cemergin/Desktop/Pikant/Nine Inch Nails - Closer (Drum Pattern No. 155).mp3>)
+
+**Listen to the recording.** [Nine Inch Nails - Closer](https://www.youtube.com/watch?v=JTvNVxk1WnU)
 
 **Listen and echo.** Follow the hats through the opening layers and then listen for what changes when the chorus sounds enter. Check the chart’s attention to the low-drum attack and to the hat tails.
 
@@ -171,6 +185,8 @@ Play the fragment back by voice or pads, then program a first take with the char
 
 **Pikant practice audio.** [Nine Inch Nails - Copy of A](</Users/cemergin/Desktop/Pikant/Nine Inch Nails - Copy of A (Drum Pattern No. 157).mp3>)
 
+**Listen to the recording.** [Nine Inch Nails - Copy of A](https://www.youtube.com/watch?v=qRW-h6v84jY)
+
 **Listen and echo.** Listen for the tight click-like maracas and the length of the closed hats. Compare those small sounds with the first kick after them.
 
 Play the fragment back by voice or pads, then program a first take with the chart closed.
@@ -193,6 +209,8 @@ Play the fragment back by voice or pads, then program a first take with the char
 [Chapter 9](../lessons/09-accents-and-tails.md) · [Pikant legend](../practice/pikant-legend.md)
 
 **Pikant practice audio.** [Kavinsky - Nightcall](</Users/cemergin/Desktop/Pikant/Kavinsky - Nightcall (Drum Pattern No. 44).mp3>)
+
+**Listen to the recording.** [Kavinsky - Nightcall](https://www.youtube.com/watch?v=46qo_V1zcOM)
 
 **Listen and echo.** Step through the recurring rhythm and listen for the filtered stretch and the low drum’s ring after the other parts stop.
 
@@ -217,6 +235,8 @@ Play the fragment back by voice or pads, then program a first take with the char
 
 **Pikant practice audio.** [Depeche Mode - Personal Jesus](</Users/cemergin/Desktop/Pikant/Depeche Mode - Personal Jesus (Drum Pattern No. 132).mp3>)
 
+**Listen to the recording.** [Depeche Mode - Personal Jesus](https://www.youtube.com/watch?v=u1xrNaTO1bI)
+
 **Listen and echo.** Say the main triplet pulse while listening to the compact groups of tom and rim attacks. Try to imitate their slightly spread feel before checking the suggested offsets.
 
 Play the fragment back by voice or pads, then program a first take with the chart closed.
@@ -239,6 +259,8 @@ Play the fragment back by voice or pads, then program a first take with the char
 [Chapter 10](../lessons/10-phrase-endings.md) · [Pikant legend](../practice/pikant-legend.md)
 
 **Pikant practice audio.** [Kraftwerk - Radioactivity](</Users/cemergin/Desktop/Pikant/Kraftwerk - Radioactivity (Drum Pattern No. 82).mp3>)
+
+**Listen to the recording.** [Kraftwerk - Radioactivity](https://www.youtube.com/watch?v=zae0PO87NvU)
 
 **Listen and echo.** Follow the right and left low hits separately as you listen to the percussion. Track where the chart introduces the segment associated with the Morse-code passage.
 
@@ -263,6 +285,8 @@ Play the fragment back by voice or pads, then program a first take with the char
 
 **Pikant practice audio.** [Loose Ends - Hanging On A String](</Users/cemergin/Desktop/Pikant/Loose Ends - Hanging On A String (Drum Pattern No. 154).mp3>)
 
+**Listen to the recording.** [Loose Ends - Hanging On A String](https://www.youtube.com/watch?v=FaQ_rK1UzGc)
+
 **Listen and echo.** Hear the opening tom rhythm as a pickup into the main loop. Then locate a reverse percussion sound later in the recording.
 
 Play the fragment back by voice or pads, then program a first take with the chart closed.
@@ -286,6 +310,8 @@ Play the fragment back by voice or pads, then program a first take with the char
 
 **Pikant practice audio.** [Kraftwerk - Trans-Europe Express](</Users/cemergin/Desktop/Pikant/Kraftwerk - Trans-Europe Express (Drum Pattern No. 83).mp3>)
 
+**Listen to the recording.** [Kraftwerk - Trans-Europe Express](https://www.youtube.com/watch?v=i_85fUIRlmU)
+
 **Listen and echo.** Listen for the low regular motion and the chuffing layer. Read the chart’s three-noise treatment and identify a short, bright, and soft role.
 
 Play the fragment back by voice or pads, then program a first take with the chart closed.
@@ -306,6 +332,8 @@ Play the fragment back by voice or pads, then program a first take with the char
 ## 58. Aphex Twin, “Alberto Balsalm”
 
 [Chapter 11](../lessons/11-interlocking-parts.md) · [Pikant legend](../practice/pikant-legend.md)
+
+**Listen to the recording.** [Aphex Twin - Alberto Balsalm](https://www.youtube.com/watch?v=ulj5UJ5GHvE)
 
 **Listen and echo.** Follow the shaker and odd foley sounds until you can identify an alternate-bar event, then hear how the metallic hits take over the low and backbeat roles.
 
@@ -330,6 +358,8 @@ Play the fragment back by voice or pads, then program a first take with the char
 
 **Pikant practice audio.** [Gorillaz - Last Living Souls](</Users/cemergin/Desktop/Pikant/Gorillaz - Last Living Souls (Drum Pattern No. 148).mp3>)
 
+**Listen to the recording.** [Gorillaz - Last Living Souls](https://www.youtube.com/watch?v=GNJvu-DiiXc)
+
 **Listen and echo.** Listen for the older drum-box character, then mark when a modern layer enters. Trace the dry snare and first return of a chosen throw.
 
 Play the fragment back by voice or pads, then program a first take with the chart closed.
@@ -352,6 +382,8 @@ Play the fragment back by voice or pads, then program a first take with the char
 [Chapter 11](../lessons/11-interlocking-parts.md) · [Pikant legend](../practice/pikant-legend.md)
 
 **Pikant practice audio.** [Eurythmics - Sweet Dreams](</Users/cemergin/Desktop/Pikant/Eurythmics - Sweet Dreams (Drum Pattern No. 151).mp3>)
+
+**Listen to the recording.** [Eurythmics - Sweet Dreams](https://www.youtube.com/watch?v=qeMFqkcPYcg)
 
 **Listen and echo.** Follow the deep drum and echo the higher/lower percussion dialogue. Keep the pulse when the deep drum leaves the middle section.
 
@@ -376,6 +408,8 @@ Play the fragment back by voice or pads, then program a first take with the char
 
 **Pikant practice audio.** [Orbital - Halcyon + On + On](</Users/cemergin/Desktop/Pikant/Orbital - Halcyon + On + On (Drum Pattern No. 79).mp3>)
 
+**Listen to the recording.** [Orbital - Halcyon + On + On](https://www.youtube.com/watch?v=mNjmGuJY5OE)
+
 **Listen and echo.** Listen to the rimshot in Parts 4 and 6. Try to separate the original attack from each echo before looking at the chart’s written approximation.
 
 Play the fragment back by voice or pads, then program a first take with the chart closed.
@@ -398,6 +432,8 @@ Play the fragment back by voice or pads, then program a first take with the char
 [Chapter 12](../lessons/12-delay-and-space.md) · [Pikant legend](../practice/pikant-legend.md)
 
 **Pikant practice audio.** [Billy Idol - Eyes Without a Face](</Users/cemergin/Desktop/Pikant/Billy Idol - Eyes Without a Face (Drum Pattern No. 178).mp3>)
+
+**Listen to the recording.** [Billy Idol - Eyes Without a Face](https://www.youtube.com/watch?v=9OFpfTd0EIs)
 
 **Listen and echo.** Follow the snare through a passage where the dotted-eighth return appears intermittently. Mark the bars without the extra rhythm.
 
@@ -422,6 +458,8 @@ Play the fragment back by voice or pads, then program a first take with the char
 
 **Pikant practice audio.** [Clams Casino ft. Imogen Heap - I'm God](</Users/cemergin/Desktop/Pikant/Clams Casino ft. Imogen Heap - I'm God (Drum Pattern No. 171).mp3>)
 
+**Listen to the recording.** [Clams Casino ft. Imogen Heap - I'm God](https://www.youtube.com/watch?v=MX_FtrOqDBU)
+
 **Listen and echo.** Follow the first cymbal attack and try counting its quarter-note returns. Keep the second type of cymbal out of the comparison until you can distinguish the voices.
 
 Play the fragment back by voice or pads, then program a first take with the chart closed.
@@ -442,6 +480,8 @@ Play the fragment back by voice or pads, then program a first take with the char
 ## 64. Berlin, “Take My Breath Away”
 
 [Chapter 12](../lessons/12-delay-and-space.md) · [Pikant legend](../practice/pikant-legend.md)
+
+**Listen to the recording.** [Berlin - Take My Breath Away](https://www.youtube.com/watch?v=Bx51eegLTY8)
 
 **Listen and echo.** Follow the dry snare’s pulse and the space after it. Find the low conga and click as individual attacks before checking the chart’s layering suggestion.
 
