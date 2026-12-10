@@ -3,6 +3,7 @@
 (() => {
   const { voiceLabel, voiceConfig, trigger } = window.dmBeatForge;
   const patterns = window.dmBeatForgePatterns;
+  const samples = window.dmPikant;
   const mounted = new WeakMap();
   const blank = () => ({
     tempo: 110, duration: 4, mainSteps: 16, group: [4, 4, 4, 4], kit: "909",
@@ -16,10 +17,16 @@
   const lookahead = 0.13;
   let audio;
   let playing;
+  let loading;
   let revision = 0;
 
   function stop() {
     revision++;
+    if (loading) {
+      loading.stop.disabled = true;
+      loading.status.textContent = "";
+      loading = undefined;
+    }
     if (!playing) return;
     const { timer, output, limiter, player } = playing;
     clearInterval(timer);
@@ -79,9 +86,28 @@
         const groove = atMainRate && model.groove?.length ? model.groove[step % model.groove.length] : 0;
         const offset = swing + groove + (track.offset || 0) + (track.timing?.[step] || 0);
         const when = Math.max(now + 0.003, start + (lane.next + offset) * tick);
-        trigger(lane.config, { ctx: audio, destination: output }, when, strengths[hit]);
+        if (lane.sample) {
+          samples.trigger(audio, output, lane.sample, when, strengths[hit]);
+        } else {
+          trigger(lane.config, { ctx: audio, destination: output }, when, strengths[hit]);
+        }
       }
       lane.next++;
+    }
+  }
+
+  async function prepareKit(player, tracks, token) {
+    if (!player.kit.value) return tracks.map(() => null);
+    loading = player;
+    player.stop.disabled = false;
+    player.status.textContent = "Loading the local sample kit…";
+    try {
+      return await samples.prepare(audio, player.kit.value, tracks);
+    } catch (error) {
+      if (token === revision) console.error(error);
+      return tracks.map(() => null);
+    } finally {
+      if (token === revision) loading = undefined;
     }
   }
 
@@ -94,6 +120,8 @@
       if (audio.state !== "running") await audio.resume();
       if (token !== revision) return;
       const model = player.model;
+      const buffers = await prepareKit(player, model.tracks, token);
+      if (token !== revision) return;
       const tempo = Math.min(500, Math.max(8, Number(player.tempo.value) || model.tempo));
       player.tempo.value = String(tempo);
       const secondsPerCycle = model.duration * 60 / tempo;
@@ -104,7 +132,7 @@
       output.connect(limiter).connect(audio.destination);
       const selected = Number(player.select.value);
       const lanes = model.tracks.map((track, index) => ({
-        track, config: voiceConfig(model.kit || "909", track.id),
+        track, config: voiceConfig(model.kit || "909", track.id), sample: buffers[index],
         tick: secondsPerCycle / track.subdivisions, next: 0, active: -1,
         cells: player.cells[index], enabled: !solo || index === selected,
       }));
@@ -116,7 +144,13 @@
       }
       playing = { player, output, limiter, timer: window.setInterval(tick, 25) };
       player.stop.disabled = false;
-      player.status.textContent = solo ? `Playing ${model.tracks[selected].label}` : "Playing all voices";
+      const count = lanes.filter(lane => lane.enabled && lane.sample).length;
+      const active = lanes.filter(lane => lane.enabled).length;
+      const kitStatus = player.kit.value
+        ? (count ? ` · ${count} sample ${count === 1 ? "voice" : "voices"}${count < active ? ", plus BeatForge" : ""}`
+          : " · no matching samples, using BeatForge")
+        : "";
+      player.status.textContent = (solo ? `Playing ${model.tracks[selected].label}` : "Playing all voices") + kitStatus;
       tick();
     } catch (error) {
       if (token !== revision) return;
@@ -175,6 +209,9 @@
 
   function load(player, preset, take = "A") {
     stop();
+    if (!player.preset && samples.packs.some(pack => pack.id === preset.sampleKit)) {
+      player.kit.value = preset.sampleKit;
+    }
     player.preset = preset;
     player.model = structuredClone(preset);
     if (take === "B") {
@@ -232,6 +269,7 @@
         <button type="button" class="button" data-stop disabled>Stop</button>
       </div>
       <div class="loop-controls">
+        <label>Sound kit <select data-sound-kit></select></label>
         <label>Voice <select data-voice></select></label>
         <button type="button" class="button" data-solo>Play selected voice</button>
         <button type="button" class="button" data-restore>Reset edits</button>
@@ -245,15 +283,18 @@
       select: panel.querySelector("[data-voice]"), status: panel.querySelector("[data-loop-message]"),
       tempo: panel.querySelector("input"), stop: panel.querySelector("[data-stop]"),
       a: panel.querySelector("[data-a]"), b: panel.querySelector("[data-b]"),
+      kit: panel.querySelector("[data-sound-kit]"),
     };
     mounted.set(panel, player);
+    player.kit.append(new Option("BeatForge synth", ""), ...samples.packs.map(pack => new Option(pack.name, pack.id)));
+    player.kit.addEventListener("change", stop);
     load(player, preset || fromBeatForge(patterns.find(row => row.id === "karsilama")));
     panel.querySelector("[data-full]").addEventListener("click", () => play(player, false));
     panel.querySelector("[data-solo]").addEventListener("click", () => play(player, true));
     player.stop.addEventListener("click", stop);
     const disclosure = panel.closest("details");
     disclosure?.addEventListener("toggle", () => {
-      if (!disclosure.open && playing?.player === player) stop();
+      if (!disclosure.open && (playing?.player === player || loading === player)) stop();
     });
     player.tempo.addEventListener("change", stop);
     player.a.addEventListener("click", () => load(player, player.preset, "A"));

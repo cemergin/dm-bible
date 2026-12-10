@@ -11,6 +11,8 @@ from urllib.parse import unquote, urlsplit
 
 from markdown import Markdown
 
+from pikant_kits import build_pikant_kits
+
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "dist"
 VOLUMES = ("Pulse and phrasing", "Subdivision and swing", "Touch and arrangement", "Machine performance")
@@ -99,6 +101,12 @@ def parse_lanes(text, length, *, variant=False):
     return records
 
 
+LAB_SAMPLE_KITS = {
+    "09": "idioteque", "12": "blue", "40": "spin", "51": "closer",
+    "54": "depeche", "57": "kraft", "60": "sweet",
+}
+
+
 def lab_grooves():
     grooves = {}
     for line in (ROOT / "reference/lab-grooves.tsv").read_text().splitlines():
@@ -113,6 +121,7 @@ def lab_grooves():
         grooves[f"lab-{number}"] = {
             "tempo": tempo, "duration": count / subdivisions, "mainSteps": count,
             "group": [subdivisions] * (count // subdivisions),
+            "sampleKit": LAB_SAMPLE_KITS.get(number),
             "tracks": [
                 {"id": voice, "label": VOICE_LABELS[voice], "subdivisions": count, **row}
                 for voice, row in first.items()
@@ -340,6 +349,7 @@ def build():
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>DM Bible</title><link rel="stylesheet" href="workbook.css">
 <script defer src="beatforge.js"></script><script defer src="beatforge-patterns.js"></script>
+<script defer src="local-kits.js"></script><script defer src="local-samples.js"></script>
 <script defer src="drum-machine.js"></script><script defer src="workbook.js"></script></head>
 <body><a class="skip" href="#main">Skip to content</a><header><div class="shell top"><a class="brand" href="#home">DM BIBLE</a>
 <nav aria-label="Workbook"><a href="#lessons">Lessons</a><a href="#labs">Groove labs</a><a href="#extras">Extras</a><a href="#drum-machine">Drum machine</a>
@@ -349,7 +359,8 @@ def build():
     OUT.mkdir(exist_ok=True)
     (OUT / "index.html").write_text(document)
     bundle_beatforge()
-    for name in ("workbook.css", "workbook.js", "drum-machine.js"):
+    build_pikant_kits(ROOT, OUT)
+    for name in ("workbook.css", "workbook.js", "drum-machine.js", "local-samples.js"):
         shutil.copyfile(ROOT / "site" / name, OUT / name)
     print(f"Built {len(lessons)} lessons, {len(labs)} groove labs, and {extra_count} extra studies in {OUT}.")
 

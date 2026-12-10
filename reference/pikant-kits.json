@@ -1,0 +1,77 @@
+[
+  {
+    "id": "rd8", "name": "RD-8 · 808-style",
+    "archive": "Captain Pikant - RD-8 44.1kHz.zip",
+    "voices": {"K":"CP BD RD-8 Deep Medium.wav","S":"CP SN RD-8 Crisp Low.wav","H":"CP HH RD-8 Bright.wav","O":"CP HHo RD-8 Medium.wav","C":"CP Clap RD-8 Dry.wav","R":"CP RS RD-8.wav","T":"CP LT RD-8 F#.wav","B":"CP CB RD-8.wav","Q":"CP MA RD-8.wav"}
+  },
+  {
+    "id": "rd6", "name": "RD-6 · 606-style",
+    "archive": "Captain Pikant - RD-6 44.1kHz.zip",
+    "voices": {"K":"CP BD RD6 1.wav","S":"CP SD RD6 1.wav","H":"CP HHc RD6 1.wav","O":"CP HHo RD6 1.wav","C":"CP Clap RD6 1.wav","T":"CP LT RD6 1.wav"}
+  },
+  {
+    "id": "dafx", "name": "DrumBrute Impact · Da Funk",
+    "archive": "Captain Pikant - DrumBrute Impact Da Funk 44.1kHz.zip",
+    "voices": {"K":"CP BD DBIDaFunk 1.wav","S":"CP SN DBIDaFunk 1.wav","H":"CP HH DBIDaFunk 1.wav","O":"CP HHo DBIDaFunk 1.wav","C":"CP Clap DBIDaFunk 1.wav"}
+  },
+  {
+    "id": "minipops", "name": "MiniPops · Syntakt",
+    "archive": "CP MiniPops Syntakt WAV Samples 20240815.zip",
+    "voices": {"K":"CP MiniPops Kick.wav","H":"CP MiniPops Closed Hat.wav","O":"CP MiniPops Cymbal.wav","R":"CP MiniPops Rim Shot.wav","T":"CP MiniPops Bongo Low.wav","Q":"CP MiniPops Quijada.wav"}
+  },
+  {
+    "id": "blue", "name": "Blue Monday · DMX",
+    "archive": "Captain Pikant Blue Monday Sample Pack 20251130.zip",
+    "voices": {"K":"CP DMX Blue BD Dry.wav","S":"CP DMX Blue SD Dry.wav","H":"CP DMX Blue CH1 Glue Dry.wav","O":"CP DMX Blue OH Dry HP.wav","C":"CP DMX Blue CP Dry.wav","T":"CP DMX Blue Tom Dry.wav"}
+  },
+  {
+    "id": "kraft", "name": "Kraftwerk · Trans-Europe Express",
+    "archive": "Captain Pikant Kraftwerk WAV Samples 20230407.zip",
+    "voices": {"K":"CP TEE Kick.wav","S":"CP TEE Snare 1.wav","H":"CP TEE Noise High.wav","R":"CP Transient Click.wav","T":"CP TEE Noise Low.wav","Q":"CP TEE Noise Glue.wav"}
+  },
+  {
+    "id": "idioteque", "name": "Radiohead · Idioteque",
+    "archive": "Captain Pikant Radiohead Samples 20250422.zip",
+    "voices": {"K":"CP Idiot BD Short Dry.wav","S":"CP Idiot SD Dry.wav","Q":"CP Idiot SH Dry.wav"}
+  },
+  {
+    "id": "depeche", "name": "Depeche Mode · DRM-1 and Syntakt",
+    "archive": "CP Depeche WAV Samples 20240926.zip",
+    "voices": {"K":"CP DRM-1 Kick.wav","S":"CP DRM-1 Snare.wav","H":"CP Syntakt Hi-Hat 1.wav","O":"CP Syntakt Hi-Hat 4.wav","C":"CP DRM-1 Clap Bright.wav","R":"CP DRM-1 Chirp.wav"}
+  },
+  {
+    "id": "spin", "name": "You Spin Me Round",
+    "archive": "Captain Pikant Spin Me Round Sample Pack 20260122.zip",
+    "voices": {"K":"CP Spin BD.wav","S":"CP Spin SD Dry.wav","H":"CP Spin CH.wav","C":"CP Spin CP.wav","B":"CP Spin CB.wav","Q":"CP Spin CA.wav"}
+  },
+  {
+    "id": "sweet", "name": "Sweet Dreams · deep drum and agogô",
+    "archive": "Captain Pikant Sweet Dreams Sample Pack 20250722.zip",
+    "voices": {"K":"CP Deep Drum.wav","S":"CP SD Sweet Snare Dry.wav","H":"CP acidlab Drumatix CH.wav","O":"CP acidlab Drumatix OH.wav","T":"CP Agogo Low 1.wav","B":"CP Agogo High 1.wav"}
+  },
+  {
+    "id": "closer", "name": "Nine Inch Nails · Closer",
+    "archive": "Captain Pikant NIN Sample Pack 20251023.zip",
+    "voices": {"K":"CP Closer BD Syntakt Alien 1.wav","S":"066 TR-909 Snare.wav","H":"CP 707 CH.wav","O":"CP 707 OH.wav","T":"CP Closer BD Syntakt Low Drum 1.wav"}
+  },
+  {
+    "id": "r70", "name": "Roland R-70 · drum-machine selection",
+    "archive": "Captain Pikant Ultimate Roland R-70 Sample Pack.zip",
+    "voices": {"K":"027 TR-909 Kick.wav","S":"066 TR-909 Snare.wav","H":"120 TR-808 Closed Hi-Hat.wav","O":"121 TR-808 Open Hi-Hat.wav","C":"187 TR-808 Hand Clap.wav","R":"075 TR-808 Side Stick.wav","T":"102 TR-808 Tom 1.wav","B":"188 TR-808 Cowbell.wav","Q":"186 TR-808 Maracas.wav"}
+  },
+  {
+    "id": "sdsv", "name": "Simmons SDS-V · dry drums",
+    "archive": "Captain Pikant SDS-V Samples 20250603.zip",
+    "voices": {"S":"CP SDSV Snare 1 Dry.wav","T":"CP SDSV Tom Low 1 Dry.wav","R":"CP SDSV Tom High 1 Dry.wav","C":"CP Clap Trap 1 Dry.wav"}
+  },
+  {
+    "id": "spooky", "name": "LinnDrum + SDS-V",
+    "archive": "Captain Pikant Spooky LinnDrum+SDS-V Sample Pack 20261015.zip",
+    "voices": {"K":"CP LinnDrum Spooky BD.wav","S":"CP LinnDrum Spooky SD Dry.wav","H":"CP LinnDrum Spooky CH.wav","O":"CP LinnDrum Spooky OH.wav","R":"CP LinnDrum Spooky RS Dry.wav","T":"CP SDS-V Spooky LT Dry.wav","B":"CP LinnDrum Spooky CB Dry.wav","Q":"CP LinnDrum Spooky TB Dry.wav"}
+  },
+  {
+    "id": "linn-xmas", "name": "LinnDrum · holiday pack",
+    "archive": "Captain Pikant XMAS LinnDrum Sample Pack 20261127.zip",
+    "voices": {"K":"CP LinnDrum XMAS BD.wav","S":"CP LinnDrum XMAS SD.wav","H":"CP LinnDrum XMAS CH.wav","O":"CP LinnDrum XMAS OH.wav","Q":"CP LinnDrum XMAS CA.wav"}
+  }
+]
