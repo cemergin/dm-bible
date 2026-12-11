@@ -23,13 +23,13 @@ This is an original four-instrument cumbia composite exercise (five tracks, with
 | High conga | `1`, `4g`, `7!`, `9`, `12g`, `14`, `15!` |
 | Shaker | `1`, `3`, `4g`, `5`, `7`, `8g`, `9`, `11`, `12g`, `13`, `15`, `16g` |
 
-Here **Kick** models the *tambora* head (`1, 9`), **Low tom** models the stubbornly offbeat *llamador* (`3, 7, 11, 15`), **Rim** models the *tambora* shell/stick (`5, 13`), **High conga** models the conversational *tambor alegre*, and **Shaker** models the *guacharaca* (*chucu-chucu*). Mute the Kick and Rim first so you hear the *llamador* alone, then bring the rest of the ensemble back one voice at a time.
+Here **Kick** models a studio cumbia bass anchor (`1, 9`; note that in traditional coastal Colombian cumbia the *tambora* plays wooden *paloteo* on beats 1 and 3 and drops its open *parche* bass on beat 2 and `2&`, steps `5, 7, 13, 15`), **Low tom** models the stubbornly offbeat *llamador* (`3, 7, 11, 15`), **Rim** models the *tambora* shell/stick (`5, 13`), **High conga** models the conversational *tambor alegre*, and **Shaker** models the *guacharaca* (*chucu-chucu*). Mute the Kick and Rim first so you hear the *llamador* alone, then bring the rest of the ensemble back one voice at a time.
 
 | Device | How to build it |
 | --- | --- |
 | Digitakt II | Put each of the five ensemble roles on its own sample track so you can mute/solo them like live percussionists. Use subtle bandpass filtering on the shaker (*guacharaca*) and pan *llamador* slightly left, *alegre* slightly right. |
 | Syntakt | Pair a deep, short BD (*tambora* head) with a crisp RS (*tambora* rim), a pitched mid/low tom (*llamador*), and a bright metallic shaker. Nudge the *alegre* open tones slightly (`+2/384` to `+4/384` via `[TRIG] + [RIGHT]`) so it breathes over the rigid *llamador*. |
-| Ableton Move | Put *tambora* (Kick + Rim) and *guacharaca* (Shaker) in Clip 1, then duplicate into Clip 2 adding *llamador* and *alegre* so you can launch the composite build live in Session Mode. |
+| Ableton Move | Load all five voices into one Drum Rack (or split across Clip 1 *tambora + guacharaca* and Clip 2 full composite). Because Move lacks a per-pad Solo button, isolate the *llamador* by muting the other four pads with **`Hold Mute + press Pad`**. |
 
 ## Check by ear
 
@@ -37,4 +37,6 @@ Solo the Low tom (*llamador*) for two bars while tapping quarter notes on beats 
 
 ## Make a variation
 
-Switch to a *merengue* feel at 132 BPM: turn the Shaker into continuous 16th-note *güira* scrapes (`1!, 2g, 3, 4g...`), move the Kick (*tambora* head) to `1!, 5, 9!, 13`, and place Rim (*tambora* stick) on `3, 6, 11, 14`. Compare *derecho* (all 16ths active) against *majao* (drop the quiet offbeats to weight the downbeats). [Practice log](../practice/session-log.md)
+Switch to a *merengue* feel at 144 BPM: turn the Shaker into Dominican galloping `X . X X` *güira* scrapes (`1!, 3, 4g, 5!, 7, 8g...`), move the Kick (*tambora* head) to `1!, 5, 9!, 13`, and place Rim (*tambora* stick) on `3, 6, 11, 14`. Compare *derecho* against *majao* (add driving `7!, 15!` *tambora* pickups and heavy `5!, 13!` slaps while tightening the *güira*). [Practice log](../practice/session-log.md)
+
+**Connected groove labs:** [91. Colombian Cumbia Tradicional](../labs/volume-6.md#lab-91) · [93. Dominican Merengue](../labs/volume-6.md#lab-93)

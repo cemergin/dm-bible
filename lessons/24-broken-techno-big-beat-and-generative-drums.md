@@ -24,7 +24,7 @@ This original **Broken UK Techno** exercise drops the four-on-the-floor kick in 
 | Kick | `1!`, `7!`, `11` |
 | Snare | `5!`, `13` |
 | Ghost snare | `4g`, `8g`, `10g`, `15g`, `16g` |
-| Closed hat | `1`, `3`, `6g`, `7`, `9`, `11`, `14g`, `15` |
+| Closed hat | `1`, `6g`, `7`, `9`, `14g`, `15` |
 | Open hat | `3`, `11` |
 | Low tom | `4g`, `12!`, `16g` |
 
@@ -32,8 +32,8 @@ Start with **Ghost chance** at `100%` (deterministic) to hear the full written d
 
 | Device | How to build it |
 | --- | --- |
-| Digitakt II | Lock the core Kick (`1, 7, 11`) and Snare (`5, 13`) at `100%` probability. Set Ghost snare and Low tom trigs to `35–60%` `PROB` (or `PRE` / `/PRE` trig conditions) and route a **Random LFO in `HOLD` mode** to Filter Cutoff or Decay so every hit shifts timbre. Resample 16 bars and keep the best 2-bar accidents. |
-| Syntakt | Same `PROB` + `Random HOLD LFO` workflow mapped directly to analog/digital synth parameters (Snare Snap, Decay, FM Mod). Use the analog FX track's drive and resonant filter to glue the broken-techno kit together. |
+| Digitakt II | Lock the core Kick (`1, 7, 11`) and Snare (`5, 13`) at `100%`. For ghosts and toms, either set track-wide **`PROB`** (TRIG Page 1, knob D) on dedicated ghost tracks, or hold individual trigs to set per-step **`COND`** percentages (`33–59%`) — and chain a later fill step with **`PRE` / `PRĒ` (`NOT PRE`)** *after* an earlier `%` trig on the same track. Route a **Random LFO in `HOLD` mode** to Filter Cutoff or Decay. To resample 16 bars (~29 s at 132 BPM), set `R.LEN = MAX` (quantized `R.LEN` maxes at 128 steps / 8 bars) with manual stop, then keep your best 2-bar accidents. |
+| Syntakt | Same track `PROB` / per-trig `COND` (`%` + `PRE`/`PRĒ`) + `Random HOLD LFO` workflow mapped to analog/digital synth parameters (Snare Snap, Decay, FM Mod). Enable your drum tracks in **`FX ROUTING`** so they hit the Analog FX Track’s drive and resonant filter. |
 | Ableton Move | Program the dry core in Clip 1, duplicate into Clips 2 and 3 with alternate ghost/tom fills, and transfer the Set into Live (via Ableton Cloud or Move Manager) to add MIDI Chance and Expression Control modulation (Ned Rush's workflow). |
 
 ## Check by ear
@@ -43,3 +43,5 @@ Enable the quarter-note **Click** while running the pattern with probabilistic g
 ## Make a variation
 
 Flip the broken-techno skeleton into **Big Beat** at 112 BPM: move the Kick to `1!, 3, 11!, 14g`, accent the Snare heavily on `5!, 13!`, push Swing to `58%`, and add a 16th-note Ghost snare roll on `15g, 16g` set to `50%` probability. [Practice log](../practice/session-log.md)
+
+**Connected groove labs:** [97. Apache](../labs/volume-6.md#lab-97) · [98. Impeach the President](../labs/volume-6.md#lab-98) · [99. Cissy Strut](../labs/volume-6.md#lab-99) · [100. Think (About It)](../labs/volume-6.md#lab-100) · [101. Synthetic Substitution](../labs/volume-6.md#lab-101) · [102. Broken UK Techno](../labs/volume-6.md#lab-102) · [103. Big Beat & Electro](../labs/volume-6.md#lab-103) · [104. Generative IDM](../labs/volume-6.md#lab-104)

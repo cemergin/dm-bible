@@ -7,7 +7,7 @@
 - **Hindustani keherwa.** Speak the bols from a tabla demonstration, then keep counting while a stroke drops out. Use the `keherwa` seed for rehearsal. [Keherwa demonstration and bols](https://www.tablafocus.com/studio/taal-guide/keherwa) · [BeatForge India studies](https://github.com/cemergin/beatforge/blob/main/app/src/patterns/seed/india.json)
 - **Charanjit Singh, “Raga Bhairav.”** Compare the drum intro with the recurring 808 layers under the melody. Discuss rāga as melodic organization and study keherwa independently as a rhythmic cycle. [Recording](https://www.youtube.com/watch?v=NUqnPYwoiF4)
 
-Listen to the keherwa demonstration until you can mark each counted beat while saying just the first stroke of each half. Then follow Singh’s recording from the intro into the repeating groove. Tap through the first layer change and note what your foot is following. Compare the intro and main groove to check which sounds enter and which pulse cues survive.
+Listen to the keherwa demonstration until you can recite the *theka* (`Dha Ge Na Ti | Na Ka Dhi Na`, *sam* on 1, *khali* on 5) and mark each counted beat while saying just the first stroke of each half. Then follow Singh’s recording from the intro into the repeating groove. Tap through the first layer change and note what your foot is following. Compare the intro and main groove to check which sounds enter and which pulse cues survive.
 
 Write a short first pass by ear before checking the worked grid. Note the part, the first hit you could follow, and any detail that changes your interpretation.
 
@@ -30,7 +30,7 @@ Build the kick and rim first. Bring in the shaker on the second turn and the tom
 | --- | --- |
 | Digitakt II | Put each role on its own sample track. Use pattern mutes for the entrances and leave the shaker’s two quiet hits as velocity locks. |
 | Syntakt | Build a short kick, rim, shaker, and low tom on separate tracks. Shorten the tom envelope until you can hear both its attack and the next kick. |
-| Ableton Move | Put kick and rim in one Drum Rack clip, and put shaker and tom in a second Rack clip. Make a scene with both and a scene with an empty or stopped kick/rim clip while the second clip continues. For a hands-on version, keep the kick on its own track and mute that track. |
+| Ableton Move | Put all four voices in one Drum Rack clip and mute individual pads live with **`Hold Mute + press Pad`** so muting the kick leaves the rim running cleanly (or put Kick on Track 1 and Rim/Shaker/Tom on Track 2 for track-level mutes). |
 
 ## Check by ear
 
@@ -39,3 +39,5 @@ The muted bar should have a clear length when you clap along. Listen back withou
 ## Make a variation
 
 Write a second ending by moving only the tom pickup. Leave the kick out for one bar and bring the full groove back as a single cue. [Practice log](../practice/session-log.md)
+
+**Connected groove labs:** [01. Hall & Oates](../labs/volume-1.md#lab-01) · [22. Cameo](../labs/volume-1.md#lab-22) · [23. INXS](../labs/volume-1.md#lab-23) · [24. Madonna](../labs/volume-1.md#lab-24)

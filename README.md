@@ -6,7 +6,7 @@ A drum-machine workbook for Digitakt II, Syntakt, and Ableton Move, with 25 less
 
 [Open the website](dist/index.html) in a browser. The website runs from this folder and keeps practice completion in that browser. YouTube links open when you choose them. 
 
-Every groove lab comes with an original, editable A/B practice pattern. Start from the recording and try to echo one voice, then open the configured groove and compare. The [drum machine](dist/index.html#drum-machine) can load all 551 patterns from the local BeatForge library, including separate subdivisions where the source defines them. Use **Sound kit** to audition the same sequence with BeatForge synthesis or a local WAV drum kit. Labs with a matching pack start with that kit. Tracks with no matching sample use BeatForge voices. Each voice has **Mute** and **Solo** buttons. During playback, **Load A** and **Load B** switch at the next available loop boundary while keeping the tempo and channel settings.
+Every groove lab comes with an original, editable A/B practice pattern that opens in **blind mixer mode** (step grid hidden, while Audition, Mute, Solo, and **Gap 3/4** stay active). Start from the recording and try to echo one voice, then click **Play** and **Show grid** to compare. The [drum machine](dist/index.html#drum-machine) can load all 551 patterns from the BeatForge library, including separate subdivisions where the source defines them. Use **Sound kit** to audition the same sequence with BeatForge synthesis or a local WAV drum kit when installed. During playback, **Load A** and **Load B** switch at the next available loop boundary while keeping the tempo and channel settings.
 
 To rebuild the website from the repository, use Python 3.9+ (pre-bundled BeatForge assets live in `site/vendor/`; if a local BeatForge checkout and Bun are present, the build refreshes them automatically):
 
@@ -20,7 +20,7 @@ Set `BEATFORGE_ROOT` before building if the checkout lives elsewhere. The build 
 
 ## Start here
 
-1. [Listen, echo, and rebuild](practice/listen-and-rebuild.md). Hear and reproduce a short phrase before opening the chart.
+1. [Listen, echo, and rebuild](practice/listen-and-rebuild.md). Hear and reproduce a short phrase before revealing the step grid.
 2. [Set up the same musical grid on each device](practice/setup.md).
 3. Try the pilot in this order: [Pulse and layers](lessons/01-pulse-and-layers.md), [Ghost notes and hat closure](lessons/03-ghost-notes-and-hats.md), and [Karşılama and additive meter](lessons/07-additive-meter.md).
 4. Keep a [practice log](practice/session-log.md) and compare recordings by ear.

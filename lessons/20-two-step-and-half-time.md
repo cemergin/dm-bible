@@ -28,8 +28,8 @@ Notice there is **no kick on beats 2, 3, or 4**—only on step `1` and the synco
 | Device | How to build it |
 | --- | --- |
 | Digitakt II | Set Pattern Swing to `60–64%`. Keep the Snare/Rim short and high-passed, and give the Kick a tight decay so step `11` bounces cleanly into the snare on step `13`. |
-| Syntakt | Pair a punchy kick with a crisp rimshot or short FM snare on `5` and `13`. Route the Closed hat and Shaker through a gentle analog overdrive or subtle reverb send to glue the skippy top end together. |
-| Ableton Move | Open **Set Groove (`Shift + Step 7`)**—note that Groove is global to the Set and uses a `0–100%` scale (so `60–80%` on Move approximates `60–64%` Elektron swing). Duplicate the clip into a second scene and move the Snare from `5, 13` to step `9` only—instantly flipping from 2-step into 134 BPM half-time dubstep. |
+| Syntakt | Set Pattern Swing (`[TEMPO]` menu, knob E) to `60–64%`. Pair a punchy kick with a crisp rimshot or short FM snare on `5` and `13`, and enable Closed hat and Shaker in **`FX ROUTING`** so they hit the Analog FX Track’s gentle overdrive. |
+| Ableton Move | Open **Set Groove (`Shift + Step 7`)**—note that Groove is global to the Set and applies **16th-note swing only** (`0%` = straight, `100%` = full 16th triplet, values `>100%` exaggerate further; so **`60–84%`** on Move approximates `60–64%` Elektron swing, with `~72%` matching `62%`). Duplicate the clip into a second scene and move the Snare from `5, 13` to step `9` only—instantly flipping from 2-step into 134 BPM half-time dubstep. |
 
 ## Check by ear
 
@@ -38,3 +38,5 @@ Mute the Snare for one bar and clap beats 2 and 4 yourself. The syncopated kick 
 ## Make a variation
 
 Create a half-time drop: remove the Snare on `5` and `13`, place one heavy accented Snare on step `9` (beat 3), and move the Kick to `1!, 4g, 11`. Switch between the 2-step bar and the half-time bar at the same 134 BPM tempo. [Practice log](../practice/session-log.md)
+
+**Connected groove labs:** [88. Massive Attack (“Teardrop”)](../labs/volume-5.md#lab-88) · [89. Aphex Twin (“Flim”)](../labs/volume-5.md#lab-89)

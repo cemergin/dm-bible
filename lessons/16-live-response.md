@@ -7,7 +7,7 @@
 - **Afro-Puerto Rican bomba cuembé.** Study the dancer and lead drummer’s exchange in a credited bomba performance. Use `bomba-cuembe` to rehearse a supporting part while a second person cues changes. [Folkways bomba lesson](https://folkways.si.edu/bomba/music/tools-for-teaching/smithsonian) · [Los Pleneros de la 21 recordings](https://folkways.si.edu/los-pleneros-de-la-21/para-todos-ustedes/latin-world/music/album/smithsonian) · [BeatForge Caribbean studies](https://github.com/cemergin/beatforge/blob/main/app/src/patterns/seed/caribbean.json)
 - **Jeff Mills, “Exhibitionist Mix 3,”** with **Autechre, “Bike,”** as a contrasting arrangement study. Follow when Mills enters parts live, holds layers in reserve, and changes the pattern. Draw an entrance-and-exit map for Bike’s sections.
 
-Watch the dancer and lead drummer in a credited bomba example while clapping a recurring support part. In the Mills chart identify the layer that acts as his reference while he enters the next part. Look through “Bike” and mark two moments where a layer is introduced, replaced, or removed.
+Watch the dancer and lead drummer in a credited bomba example while clapping a recurring support part. In Mills’s mix identify the layer that acts as his reference while he enters the next part. Look through “Bike” and mark two moments where a layer is introduced, replaced, or removed.
 
 Write a short first pass by ear before checking the worked grid. Note the part, the first hit you could follow, and any detail that changes your interpretation.
 
@@ -38,4 +38,6 @@ The check is a clean recovery after a missed cue. The pulse should stay audible 
 
 ## Make a variation
 
-Perform your final 60–90 seconds with a stable entrance, two live or cued changes, and a clear return. Translate one eight-bar passage to the other machines and log one musical choice made on each. [Practice log](../practice/session-log.md)
+Perform your Volume IV 60–90 second piece with a stable entrance, two live or cued changes, and a clear return. Translate one eight-bar passage to the other machines and log one musical choice made on each. [Practice log](../practice/session-log.md)
+
+**Connected groove labs:** [21. Drexciya / Beltram / LFO](../labs/volume-4.md#lab-21) · [78. Peggy Gou](../labs/volume-4.md#lab-78) · [79. Model 500](../labs/volume-4.md#lab-79) · [80. Kraftwerk (“Computer Love”)](../labs/volume-4.md#lab-80)

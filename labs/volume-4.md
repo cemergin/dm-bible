@@ -1,8 +1,8 @@
 # Volume 4 classic groove labs
 
-[Workbook home](../README.md) · [All 80 labs](README.md) · [Listen and rebuild routine](../practice/listen-and-rebuild.md)
+[Workbook home](../README.md) · [All 110 labs](README.md) · [Listen and rebuild routine](../practice/listen-and-rebuild.md)
 
-Machine character and live sequencing. Pick two studies for the volume assignment. Echo a short passage, rebuild it from memory, then open the chart to check one difference. Record both takes and revisit one part the next day.
+Machine character and live sequencing. Pick two studies for the volume assignment. Echo a short passage, rebuild it from memory, then reveal the grid to check one difference. Record both takes and revisit one part the next day.
 
 <a id="lab-17"></a>
 
@@ -14,12 +14,12 @@ Machine character and live sequencing. Pick two studies for the volume assignmen
 
 **Listen and echo.** Listen for a snare and clap reading as one event, then mark a point where the “Lose Control” arrangement leaves space for the vocal.
 
-Play the fragment back by voice or pads, then program a first take with the chart closed.
+Play the fragment back by voice or pads, then program a first take with the grid hidden.
 
 <details>
-<summary>Open the chart after recording your first take</summary>
+<summary>Open the study notes after recording your first take</summary>
 
-**Source study.** Blend a clap and snare in the “Planet Rock” study and hear where they read as one sound. For the Cybotron and Missy Elliott chart, compare how the two versions handle the clap/snare layer and vocal-space cut. Reproduce the cut with explicit mutes and listen through the gap to the return.
+**Source study.** Blend a clap and snare in the “Planet Rock” study and hear where they read as one sound. Compare how “Clear” and “Lose Control” the two versions handle the clap/snare layer and vocal-space cut. Reproduce the cut with explicit mutes and listen through the gap to the return.
 
 **Correct one thing and record a second pass.** On two tracks blend one set of attacks at matched timing. Then build a short mute-based gap and a second version made by deleting hits.
 
@@ -37,10 +37,10 @@ Play the fragment back by voice or pads, then program a first take with the char
 
 **Listen and echo.** In Joe Smooth’s study distinguish one clap from the layered accent. In Hardrive’s study follow the placement of the snare against the hats.
 
-Play the fragment back by voice or pads, then program a first take with the chart closed.
+Play the fragment back by voice or pads, then program a first take with the grid hidden.
 
 <details>
-<summary>Open the chart after recording your first take</summary>
+<summary>Open the study notes after recording your first take</summary>
 
 **Source study.** Compare Joe Smooth’s built-up clap accent with a simple louder clap. Then program Hardrive’s two different swing feels using selective microtiming on the appropriate voices. At the same tempo, listen for whether the snare and hats feel like one locked phrase.
 
@@ -58,12 +58,12 @@ Play the fragment back by voice or pads, then program a first take with the char
 
 **Listen to the recording.** [Marshall Jefferson - Move Your Body](https://www.youtube.com/watch?v=_yusSEeZu04) · [Phuture - Acid Tracks](https://www.youtube.com/watch?v=yKHGv6Es610)
 
-**Listen and echo.** Listen for the recurring tambourine detail in Jefferson’s chart and for the introduction of agogo and whistle colors in Phuture.
+**Listen and echo.** Listen for the recurring tambourine detail in “Move Your Body” and for the introduction of agogo and whistle colors in Phuture.
 
-Play the fragment back by voice or pads, then program a first take with the chart closed.
+Play the fragment back by voice or pads, then program a first take with the grid hidden.
 
 <details>
-<summary>Open the chart after recording your first take</summary>
+<summary>Open the study notes after recording your first take</summary>
 
 **Source study.** Program Jefferson’s alternating tambourine accent using a deterministic condition or two alternating clips. Then give Phuture’s agogo and whistle their own levels and entrances over a steady base. Make an eight-bar build from these two ideas and record the order of the mutes. [DJ Pierre and Phuture on “Acid Tracks”](https://articles.roland.com/lifetime-achievement-dj-pierre-and-phuture/)
 
@@ -83,10 +83,10 @@ Play the fragment back by voice or pads, then program a first take with the char
 
 **Listen and echo.** Locate the first-entry hat omission in “Big Fun.” Then write the order of base patterns and answers in a selected part of “Show Me Love.”
 
-Play the fragment back by voice or pads, then program a first take with the chart closed.
+Play the fragment back by voice or pads, then program a first take with the grid hidden.
 
 <details>
-<summary>Open the chart after recording your first take</summary>
+<summary>Open the study notes after recording your first take</summary>
 
 **Source study.** Follow the first-entry hat omission and percussion layering in “Big Fun.” In “Show Me Love,” alternate the base with different answers and leave the small percussion hit out on its specified pass. Keep the fixed events distinct from your live choices when you play the form.
 
@@ -106,12 +106,12 @@ Play the fragment back by voice or pads, then program a first take with the char
 
 **Listen and echo.** Choose one exit or entrance from each referenced track. Map the role that stays through it, with a note beside unsure events.
 
-Play the fragment back by voice or pads, then program a first take with the chart closed.
+Play the fragment back by voice or pads, then program a first take with the grid hidden.
 
 <details>
-<summary>Open the chart after recording your first take</summary>
+<summary>Open the study notes after recording your first take</summary>
 
-**Source study.** Try three DJ-style transitions in your own material. Fade a hat layer or remove the kick as in Drexciya, throw one clap into reverb as in Beltram, and audition the zapping low kick from the study’s LFO chart as a layered or standalone hit. Record the downbeat before and after each transition.
+**Source study.** Try three DJ-style transitions in your own material. Fade a hat layer or remove the kick as in Drexciya, throw one clap into reverb as in Beltram, and audition the zapping low kick from “LFO” as a layered or standalone hit. Record the downbeat before and after each transition.
 
 **Correct one thing and record a second pass.** Prepare three short takes of your own loop. Fade a high layer, send a single attack into reverb, or replace a kick with a zapping layer. Give each take the same three-bar lead-in and final downbeat.
 
@@ -127,14 +127,13 @@ Play the fragment back by voice or pads, then program a first take with the char
 
 **Listen to the recording.** [Logic - Wake Up](https://www.youtube.com/watch?v=MhbrAkMBa5g)
 
-**Listen and echo.** Tap along with kick and snare, then listen for the position of the hats against them. Focus on the chart’s suggested shift of roughly a sixty-fourth note.
+**Listen and echo.** Tap along with kick and snare, then listen for the position of the hats against them. Focus on the subtle laid-back hat shift heard on Load B.
 
-Play the fragment back by voice or pads, then program a first take with the chart closed.
+Play the fragment back by voice or pads, then program a first take with the grid hidden.
 
 <details>
-<summary>Open the chart after recording your first take</summary>
+<summary>Open the study notes after recording your first take</summary>
 
-**Chart.**
 
 **Correct one thing and record a second pass.** Keep kick and snare fixed. Record the hats in a straight copy and a uniformly late copy at similar levels. On a third take add different hat velocities without changing their offset.
 
@@ -152,12 +151,11 @@ Play the fragment back by voice or pads, then program a first take with the char
 
 **Listen and echo.** Find the first clap without the delay and listen for the alternating louder and softer echoes on a later hit.
 
-Play the fragment back by voice or pads, then program a first take with the chart closed.
+Play the fragment back by voice or pads, then program a first take with the grid hidden.
 
 <details>
-<summary>Open the chart after recording your first take</summary>
+<summary>Open the study notes after recording your first take</summary>
 
-**Chart.**
 
 **Correct one thing and record a second pass.** Use one dry clap track and two quieter return lanes with interleaving attacks. Leave the first clap dry. Compare the hand-written version with a resampled or routed delay if your setup makes both returns practical.
 
@@ -175,12 +173,11 @@ Play the fragment back by voice or pads, then program a first take with the char
 
 **Listen and echo.** Follow the left hat and rim pair untouched through a short phrase. Then track the matching roles on the right and note where they answer.
 
-Play the fragment back by voice or pads, then program a first take with the chart closed.
+Play the fragment back by voice or pads, then program a first take with the grid hidden.
 
 <details>
-<summary>Open the chart after recording your first take</summary>
+<summary>Open the study notes after recording your first take</summary>
 
-**Chart.**
 
 **Correct one thing and record a second pass.** Program the two pairs on distinct tracks or pads. Start centered and compare the rhythmic roles. For B move each pair to its own side, then vary one rim accent without moving it.
 
@@ -196,18 +193,17 @@ Play the fragment back by voice or pads, then program a first take with the char
 
 **Listen to the recording.** [Bronski Beat - Smalltown Boy](https://www.youtube.com/watch?v=E5i2Wa7daDA)
 
-**Listen and echo.** Echo the conga pattern while your foot maintains the drum-machine pulse. Check the chart’s simplified reading and identify the half-bar shift in the later variant.
+**Listen and echo.** Echo the conga pattern while your foot maintains the drum-machine pulse. Compare Load A and Load B to hear the half-bar conga shift.
 
-Play the fragment back by voice or pads, then program a first take with the chart closed.
+Play the fragment back by voice or pads, then program a first take with the grid hidden.
 
 <details>
-<summary>Open the chart after recording your first take</summary>
+<summary>Open the study notes after recording your first take</summary>
 
-**Chart.**
 
-**Correct one thing and record a second pass.** Write a short conga phrase from memory over a fixed kick, then compare with the chart. For A use the first orientation. For B shift just the congas by half a bar and keep their internal spacings.
+**Correct one thing and record a second pass.** Write a short conga phrase from memory over a fixed kick, then compare with the step grid. For A use the first orientation. For B shift just the congas by half a bar and keep their internal spacings.
 
-**Check your result.** The underlying kick should remain unchanged. Name which conga attack now answers the backbeat, then reproduce both orientations without reopening the chart.
+**Check your result.** The underlying kick should remain unchanged. Name which conga attack now answers the backbeat, then reproduce both orientations with the grid hidden.
 
 </details>
 
@@ -221,14 +217,13 @@ Play the fragment back by voice or pads, then program a first take with the char
 
 **Listen and echo.** Follow the clap and cowbell until you can echo the two interjections separately. Listen for the short ends of their attacks.
 
-Play the fragment back by voice or pads, then program a first take with the chart closed.
+Play the fragment back by voice or pads, then program a first take with the grid hidden.
 
 <details>
-<summary>Open the chart after recording your first take</summary>
+<summary>Open the study notes after recording your first take</summary>
 
-**Chart.**
 
-**Correct one thing and record a second pass.** Build a short playback of the charted groove. Compare a pair of full-length clap and cowbell hits with a second take using shorter gates or trimmed one-shots. Keep pitch and velocity fixed.
+**Correct one thing and record a second pass.** Build a short playback of the Load A groove. Compare a pair of full-length clap and cowbell hits with a second take using shorter gates or trimmed one-shots. Keep pitch and velocity fixed.
 
 **Check your result.** The two takes should have the same starts and different gaps. Mark whether the gated version leaves more space for the adjacent snare or hat.
 
@@ -244,12 +239,11 @@ Play the fragment back by voice or pads, then program a first take with the char
 
 **Listen and echo.** Mark the point where low tom drops out and the two hats enter. Listen for a later place where the 909-style hat decay increases without a new rhythm.
 
-Play the fragment back by voice or pads, then program a first take with the chart closed.
+Play the fragment back by voice or pads, then program a first take with the grid hidden.
 
 <details>
-<summary>Open the chart after recording your first take</summary>
+<summary>Open the study notes after recording your first take</summary>
 
-**Chart.**
 
 **Correct one thing and record a second pass.** Build a foundation and set up the tom-to-hats swap. Record a four-stage performance with the swap, one decay change, and one return. In B replay the same order with hat decay fixed.
 
@@ -265,16 +259,15 @@ Play the fragment back by voice or pads, then program a first take with the char
 
 **Listen to the recording.** [Circuit Breaker - Trac-X](https://www.youtube.com/watch?v=NjJIQunQwUg)
 
-**Listen and echo.** Listen to the kick-only opening and a later kick-plus-cymbal texture. Read the chart’s part cues and mark the layer states before building.
+**Listen and echo.** Listen to the kick-only opening and a later kick-plus-cymbal texture. Map the arrangement states (kick-only, kick+cymbal, full kit) before building.
 
-Play the fragment back by voice or pads, then program a first take with the chart closed.
+Play the fragment back by voice or pads, then program a first take with the grid hidden.
 
 <details>
-<summary>Open the chart after recording your first take</summary>
+<summary>Open the study notes after recording your first take</summary>
 
-**Chart.**
 
-**Correct one thing and record a second pass.** Make a full base on separate tracks or pads and try the chart’s different mute states. Use the same steps for each state. Perform a separate original sequence of four states with a clear arrival and release.
+**Correct one thing and record a second pass.** Make a full base on separate tracks or pads and try the different mute states across Load A and Load B. Use the same steps for each state. Perform a separate original sequence of four states with a clear arrival and release.
 
 **Check your result.** Reconstruct the order from your recording and name which two states share the same kick/cymbal relationship. Compare your listening map with the cue sheet.
 
@@ -290,14 +283,13 @@ Play the fragment back by voice or pads, then program a first take with the char
 
 **Listen and echo.** Follow the kick, 808-style part, open hat, and clap as they enter. Note how long you can predict the pulse before each new layer arrives.
 
-Play the fragment back by voice or pads, then program a first take with the chart closed.
+Play the fragment back by voice or pads, then program a first take with the grid hidden.
 
 <details>
-<summary>Open the chart after recording your first take</summary>
+<summary>Open the study notes after recording your first take</summary>
 
-**Chart.**
 
-**Correct one thing and record a second pass.** Prepare the four roles so they can enter independently. Record the chart’s suggested order, then let clap precede open hat in an alternate arrangement of your own. Keep level and tempos matched.
+**Correct one thing and record a second pass.** Prepare the four roles so they can enter independently. Record the track’s build order, then let clap precede open hat in an alternate arrangement of your own. Keep level and tempos matched.
 
 **Check your result.** Tap through the shortest build and name the point where the full beat arrives. Check that each entrance adds an audible role rather than just making the mix louder.
 
@@ -313,12 +305,11 @@ Play the fragment back by voice or pads, then program a first take with the char
 
 **Listen and echo.** Listen to the opening’s missing kick and to the one-time open-hat omission. Follow the snare variations without assuming the whole kit has one velocity treatment.
 
-Play the fragment back by voice or pads, then program a first take with the chart closed.
+Play the fragment back by voice or pads, then program a first take with the grid hidden.
 
 <details>
-<summary>Open the chart after recording your first take</summary>
+<summary>Open the study notes after recording your first take</summary>
 
-**Chart.**
 
 **Correct one thing and record a second pass.** Use an intro clip and a repeat clip or an Elektron first-pass condition on the hat. Make a copy with explicit velocities on snare accents. Compare with a pass that accents everything on those steps.
 
@@ -334,14 +325,13 @@ Play the fragment back by voice or pads, then program a first take with the char
 
 **Listen to the recording.** [Hardfloor - Acperience 1](https://www.youtube.com/watch?v=Un4CeV_l3pI)
 
-**Listen and echo.** Follow the first bass drum as it tightens, then note when the second hat character becomes audible. Check the separate 808 and 909 roles in the chart.
+**Listen and echo.** Follow the first bass drum as it tightens, then note when the second hat character becomes audible. Separate the darker 808-style and crisper 909-style hat roles.
 
-Play the fragment back by voice or pads, then program a first take with the chart closed.
+Play the fragment back by voice or pads, then program a first take with the grid hidden.
 
 <details>
-<summary>Open the chart after recording your first take</summary>
+<summary>Open the study notes after recording your first take</summary>
 
-**Chart.**
 
 **Correct one thing and record a second pass.** Use two kits or two groups of pads. Record a short build with distinct hat layers and a bass drum that shortens over the phrase. Compare with a version using one set of hats and fixed kick decay.
 
@@ -359,12 +349,11 @@ Play the fragment back by voice or pads, then program a first take with the char
 
 **Listen and echo.** Listen from the intro into the overlapping machine patterns. Mark the point where the toms drop and identify a higher percussion role you can follow.
 
-Play the fragment back by voice or pads, then program a first take with the chart closed.
+Play the fragment back by voice or pads, then program a first take with the grid hidden.
 
 <details>
-<summary>Open the chart after recording your first take</summary>
+<summary>Open the study notes after recording your first take</summary>
 
-**Chart.**
 
 **Correct one thing and record a second pass.** Build the first kit and a second percussion layer on independent tracks. Play A with the agogo, claves, and cabasa as indicated. In B leave off the final agogo strike and then try muting the percussion group on one later turn.
 
@@ -380,14 +369,13 @@ Play the fragment back by voice or pads, then program a first take with the char
 
 **Listen to the recording.** [Adamski - Killer](https://www.youtube.com/watch?v=GS220Pu2C_c)
 
-**Listen and echo.** Count the sixteenths in the second bar of the selected passage, then follow the faster ending described in the chart.
+**Listen and echo.** Count the sixteenths in the second bar of the selected passage, then follow the faster ending heard in Load B.
 
-Play the fragment back by voice or pads, then program a first take with the chart closed.
+Play the fragment back by voice or pads, then program a first take with the grid hidden.
 
 <details>
-<summary>Open the chart after recording your first take</summary>
+<summary>Open the study notes after recording your first take</summary>
 
-**Chart.**
 
 **Correct one thing and record a second pass.** Write a local drill containing twelve sixteenths followed by eight thirty-seconds. Compare two scales across a chain with one expanded thirty-second grid: put each of the first twelve sixteenth-note events on alternate steps in the first 24 positions, then use all eight final positions if needed.
 
@@ -405,12 +393,11 @@ Play the fragment back by voice or pads, then program a first take with the char
 
 **Listen and echo.** Listen to the end of the roll and separate the steady sixteenth-note attacks from the growing energy between them.
 
-Play the fragment back by voice or pads, then program a first take with the chart closed.
+Play the fragment back by voice or pads, then program a first take with the grid hidden.
 
 <details>
-<summary>Open the chart after recording your first take</summary>
+<summary>Open the study notes after recording your first take</summary>
 
-**Chart.**
 
 **Correct one thing and record a second pass.** Enter eight even sixteenth-note hits in a short original roll. Add quieter intervening thirty-second notes and raise those intervening velocities toward the ending while holding the main hits steady. Compare with one uniform retrig ramp.
 
@@ -426,14 +413,13 @@ Play the fragment back by voice or pads, then program a first take with the char
 
 **Listen to the recording.** [Peggy Gou - I Go](https://www.youtube.com/watch?v=XKJgVg7Eux0)
 
-**Listen and echo.** Map one A-to-B return and the occasional substitute section in the chart. Listen for where the open and closed hats play together and for the delayed rim at a phrase end.
+**Listen and echo.** Map one A-to-B return and the occasional substitute section in the arrangement. Listen for where the open and closed hats play together and for the delayed rim at a phrase end.
 
-Play the fragment back by voice or pads, then program a first take with the chart closed.
+Play the fragment back by voice or pads, then program a first take with the grid hidden.
 
 <details>
-<summary>Open the chart after recording your first take</summary>
+<summary>Open the study notes after recording your first take</summary>
 
-**Chart.**
 
 **Correct one thing and record a second pass.** Create three clips or patterns for the three states and perform a short A/B sequence with one substitution. Keep the relevant hats on independent tracks or pads and save a copy with choke for comparison.
 
@@ -451,12 +437,11 @@ Play the fragment back by voice or pads, then program a first take with the char
 
 **Listen and echo.** Find a snare with a delay throw and one that stays dry. Tap the dotted-eighth interval before programming the returns.
 
-Play the fragment back by voice or pads, then program a first take with the chart closed.
+Play the fragment back by voice or pads, then program a first take with the grid hidden.
 
 <details>
-<summary>Open the chart after recording your first take</summary>
+<summary>Open the study notes after recording your first take</summary>
 
-**Chart.**
 
 **Correct one thing and record a second pass.** Prepare a dry snare and a version with about three dotted-eighth repeats. In a live take trigger the wet version only on chosen hits. Use a separate wet sample or per-step send to keep the remaining snare hits dry.
 
@@ -472,14 +457,13 @@ Play the fragment back by voice or pads, then program a first take with the char
 
 **Listen to the recording.** [Kraftwerk - Computer Love](https://www.youtube.com/watch?v=r6XElAPENe4)
 
-**Listen and echo.** Tap through the relatively stable groove and note when the lower-drum pattern starts giving a different answer. Echo one changed kick phrase before opening the chart.
+**Listen and echo.** Tap through the relatively stable groove and note when the lower-drum pattern starts giving a different answer. Echo one changed kick phrase before revealing the grid.
 
-Play the fragment back by voice or pads, then program a first take with the chart closed.
+Play the fragment back by voice or pads, then program a first take with the grid hidden.
 
 <details>
-<summary>Open the chart after recording your first take</summary>
+<summary>Open the study notes after recording your first take</summary>
 
-**Chart.**
 
 **Correct one thing and record a second pass.** Make a base and two of the later kick variations in separate patterns or clips. Keep the other parts unchanged. Play a short sequence where you alternate returns to the base with one kick variation.
 

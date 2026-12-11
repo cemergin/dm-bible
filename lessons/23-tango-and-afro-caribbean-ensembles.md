@@ -4,7 +4,7 @@
 
 ## Listen and transcribe
 
-- **Argentine *tango* & *milonga*.** Trace how Rioplatense rhythm shifts across four gears in the same 4/4 bar: **marcato en 4** (hammered quarter notes), **habanera / milonga** (`3+1+2+2` eighth-note feel — rehearse `milonga`), **Piazzolla's `3+3+2`** (`1`, `&` of 2, `4` — direct cousin to the tresillo from Chapter 17), and **síncopa** (anticipated offbeat accents preceded by a drag/*arrastre*). [Tango rhythm & Piazzolla 3-3-2 overview](https://en.wikipedia.org/wiki/Tango_music)
+- **Argentine *tango* & *milonga*.** Trace how Rioplatense rhythm shifts across four gears in the same 4/4 bar: **marcato en 4** (weighted quarter notes, heavier on beats 1 and 3), **milonga ciudadana / habanera** (BeatForge’s `milonga` models the `3+3+2` *milonga ciudadana* pulse `1, 4, 7 / 9, 12, 15`, while *habanera / milonga campera* adds the `1` stroke for `3+1+2+2`: `1, 7, 9, 13` in 16ths), **Piazzolla’s `3+3+2`** (`1`, `&` of 2, `4` — direct cousin to the tresillo from Chapter 17), and **síncopa** (anticipated offbeat accents preceded by a drag/*arrastre*). [Tango rhythm & Piazzolla 3-3-2 overview](https://en.wikipedia.org/wiki/Tango_music)
 - **Deep Afro-Caribbean & South American interlocking ensembles.** Listen to how three drums become one single voice across the African diaspora in BeatForge:
   - **Afro-Cuban Rumba *Guaguancó*** (`guaguanco`, `guaguanco-matanzas`): *palitos* (wooden sticks) + *rumba clave* + three congas (*tumbadora*, *tres dos*, *quinto*).
   - **Sacred *Batá* & *Abakuá*** (`bata-chachalokefun`, `abakua`): 12/8 hocketing where three double-headed drums form one continuous melodic-rhythmic line.
@@ -37,8 +37,10 @@ Notice how **Kick** states the Piazzolla `3+3+2` (`1, 7, 13` in 16ths = `3+3+2` 
 
 ## Check by ear
 
-With the Shaker muted, tap quarter notes (`1, 5, 9, 13`) while listening to the `3+3+2` Kick (`1, 7, 13`) and offbeat *chico* (`2–3!, 6–7!...`). Notice how step `7` lands squarely between beats 2 and 3 while step `13` locks right back onto beat 4.
+Mute the Shaker and enable **Gap 3/4** (or **Click**) while tapping quarter notes (`1, 5, 9, 13`) over the `3+3+2` Kick (`1, 7, 13`) and offbeat *chico* (`2–3!, 6–7!...`): step `7` must land squarely between clicks 2 and 3, and when Bar 4 returns after the gap, your foot must land simultaneously with step `1!` rather than flipping onto step `2` or `3!`.
 
 ## Make a variation
 
 Open `bata-chachalokefun` or `guaguanco` in the drum machine, mute the lowest voice, and program your own 2-bar response on hardware that leaves beat 1 open while locking into the bell or *palitos* timeline. [Practice log](../practice/session-log.md)
+
+**Connected groove labs:** [95. Argentine Tango (3–3–2)](../labs/volume-6.md#lab-95) · [96. Afro-Cuban Guaguancó vs. Candombe](../labs/volume-6.md#lab-96)

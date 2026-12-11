@@ -1,8 +1,8 @@
 # Volume 3 classic groove labs
 
-[Workbook home](../README.md) · [All 80 labs](README.md) · [Listen and rebuild routine](../practice/listen-and-rebuild.md)
+[Workbook home](../README.md) · [All 110 labs](README.md) · [Listen and rebuild routine](../practice/listen-and-rebuild.md)
 
-Touch, space, and arrangement. Pick two studies for the volume assignment. Echo a short passage, rebuild it from memory, then open the chart to check one difference. Record both takes and revisit one part the next day.
+Touch, space, and arrangement. Pick two studies for the volume assignment. Echo a short passage, rebuild it from memory, then reveal the grid to check one difference. Record both takes and revisit one part the next day.
 
 <a id="lab-12"></a>
 
@@ -14,10 +14,10 @@ Touch, space, and arrangement. Pick two studies for the volume assignment. Echo 
 
 **Listen and echo.** Mark a crash, the next open-hat attack, and the moment you hear the crash stop.
 
-Play the fragment back by voice or pads, then program a first take with the chart closed.
+Play the fragment back by voice or pads, then program a first take with the grid hidden.
 
 <details>
-<summary>Open the chart after recording your first take</summary>
+<summary>Open the study notes after recording your first take</summary>
 
 **Source study.** Recreate the cut from crash tail into open hat. Then give the closed and open hats different processing. Compare that treatment with a dry run so you can hear which effect is due to the handoff in the envelope.
 
@@ -37,10 +37,10 @@ Play the fragment back by voice or pads, then program a first take with the char
 
 **Listen and echo.** Listen for differences in pitch and texture among repeated voices before choosing samples or synthesized sounds.
 
-Play the fragment back by voice or pads, then program a first take with the chart closed.
+Play the fragment back by voice or pads, then program a first take with the grid hidden.
 
 <details>
-<summary>Open the chart after recording your first take</summary>
+<summary>Open the study notes after recording your first take</summary>
 
 **Source study.** Build the Linn LM-1-style pulse and match the relative pitch of the voices by ear. Hear the difference between the dry core and the pass with the subtle tambourine. Keep that layer quiet enough for the main pulse to stay clear.
 
@@ -60,10 +60,10 @@ Play the fragment back by voice or pads, then program a first take with the char
 
 **Listen and echo.** Distinguish the dry box transient from the acoustic layer. Find one tom cue that helps mark the end of a phrase.
 
-Play the fragment back by voice or pads, then program a first take with the chart closed.
+Play the fragment back by voice or pads, then program a first take with the grid hidden.
 
 <details>
-<summary>Open the chart after recording your first take</summary>
+<summary>Open the study notes after recording your first take</summary>
 
 **Source study.** Compare an 808-style skeleton with a pass that layers acoustic kick and snare. Make the quiet tuning of the toms audible on solo, then use one alternate conclusion as a fourth-bar cue.
 
@@ -83,12 +83,12 @@ Play the fragment back by voice or pads, then program a first take with the char
 
 **Listen and echo.** Mark the place where the quieter pattern recedes for the Collins fill. In the Scotch Mist “Videotape,” mark one place where an existing hat grows more prominent through its tail.
 
-Play the fragment back by voice or pads, then program a first take with the chart closed.
+Play the fragment back by voice or pads, then program a first take with the grid hidden.
 
 <details>
-<summary>Open the chart after recording your first take</summary>
+<summary>Open the study notes after recording your first take</summary>
 
-**Source study.** Mark when the CR-78 recedes for the acoustic fill in the Collins study. Then follow the buildup and thinning of the 909 layers in the study’s “Videotape” chart. Build two transitions of your own, one by bringing in a new sound and one by changing the decay and level of the existing hats.
+**Source study.** Mark when the CR-78 recedes for the acoustic fill in the Collins study. Then follow the buildup and thinning of the 909 layers in the “Videotape” arrangement. Build two transitions of your own, one by bringing in a new sound and one by changing the decay and level of the existing hats.
 
 **Correct one thing and record a second pass.** Make two original two-bar transitions into the same groove. One introduces a new voice. The other keeps the hit grid and changes a hat’s level and decay.
 
@@ -106,10 +106,10 @@ Play the fragment back by voice or pads, then program a first take with the char
 
 **Listen and echo.** Clap a steady count through the forward and reversed takes. On the reversed take mark swell peaks separately from the original transient positions.
 
-Play the fragment back by voice or pads, then program a first take with the chart closed.
+Play the fragment back by voice or pads, then program a first take with the grid hidden.
 
 <details>
-<summary>Open the chart after recording your first take</summary>
+<summary>Open the study notes after recording your first take</summary>
 
 **Source study.** Compare the study’s forward and reversed takes. Program an original short beat, record it, reverse that recording, and locate each new attack and swell against the same count. Mark the original and reversed loop boundaries.
 
@@ -127,14 +127,13 @@ Play the fragment back by voice or pads, then program a first take with the char
 
 **Listen to the recording.** [How to Destroy Angels - Fur Lined](https://www.youtube.com/watch?v=k2V2f_SuNro)
 
-**Listen and echo.** Hear the open hat ring toward the downbeat. Find the bar where calls for cutting it and listen for the extra closed hat at the chorus.
+**Listen and echo.** Hear the open hat ring toward the downbeat. Find the bar where the open-hat tail cuts off cleanly at beat 1 and listen for the extra closed hat at the chorus.
 
-Play the fragment back by voice or pads, then program a first take with the chart closed.
+Play the fragment back by voice or pads, then program a first take with the grid hidden.
 
 <details>
-<summary>Open the chart after recording your first take</summary>
+<summary>Open the study notes after recording your first take</summary>
 
-**Chart.**
 
 **Correct one thing and record a second pass.** Let the tail cross the boundary in A. In B cut it at the start of the next bar using a gate, shortened envelope, or very quiet choke. Leave the next bar’s other hits unchanged.
 
@@ -150,14 +149,13 @@ Play the fragment back by voice or pads, then program a first take with the char
 
 **Listen to the recording.** [Nine Inch Nails - Closer](https://www.youtube.com/watch?v=JTvNVxk1WnU)
 
-**Listen and echo.** Follow the hats through the opening layers and then listen for what changes when the chorus sounds enter. Check the chart’s attention to the low-drum attack and to the hat tails.
+**Listen and echo.** Follow the hats through the opening layers and then listen for what changes when the chorus sounds enter. Pay close attention to the low-drum attack and the open-hat tails entering on Load B.
 
-Play the fragment back by voice or pads, then program a first take with the chart closed.
+Play the fragment back by voice or pads, then program a first take with the grid hidden.
 
 <details>
-<summary>Open the chart after recording your first take</summary>
+<summary>Open the study notes after recording your first take</summary>
 
-**Chart.**
 
 **Correct one thing and record a second pass.** Build an original two-bar rhythm. Use a short synthetic kit for A and substitute more acoustic-sounding kick and snare for B while retaining the same positions. Try layering one low drum under the transition instead of replacing the whole kit.
 
@@ -175,12 +173,11 @@ Play the fragment back by voice or pads, then program a first take with the char
 
 **Listen and echo.** Listen for the tight click-like maracas and the length of the closed hats. Compare those small sounds with the first kick after them.
 
-Play the fragment back by voice or pads, then program a first take with the chart closed.
+Play the fragment back by voice or pads, then program a first take with the grid hidden.
 
 <details>
-<summary>Open the chart after recording your first take</summary>
+<summary>Open the study notes after recording your first take</summary>
 
-**Chart.**
 
 **Correct one thing and record a second pass.** Start from a shaker or maraca sample. Shorten it, then high-pass it in a separate pass to make a distinct click. Position the closed hat so its tail clears the next kick. Try a wider pan only after comparing in mono.
 
@@ -198,12 +195,11 @@ Play the fragment back by voice or pads, then program a first take with the char
 
 **Listen and echo.** Step through the recurring rhythm and listen for the filtered stretch and the low drum’s ring after the other parts stop.
 
-Play the fragment back by voice or pads, then program a first take with the chart closed.
+Play the fragment back by voice or pads, then program a first take with the grid hidden.
 
 <details>
-<summary>Open the chart after recording your first take</summary>
+<summary>Open the study notes after recording your first take</summary>
 
-**Chart.**
 
 **Correct one thing and record a second pass.** Build one short LinnDrum-style practice loop. Duplicate it, move the filter across the same sequence, and close with a quiet low drum tail in a separate stop. Compare that with a full mute.
 
@@ -221,14 +217,13 @@ Play the fragment back by voice or pads, then program a first take with the char
 
 **Listen and echo.** Say the main triplet pulse while listening to the compact groups of tom and rim attacks. Try to imitate their slightly spread feel before checking the suggested offsets.
 
-Play the fragment back by voice or pads, then program a first take with the chart closed.
+Play the fragment back by voice or pads, then program a first take with the grid hidden.
 
 <details>
-<summary>Open the chart after recording your first take</summary>
+<summary>Open the study notes after recording your first take</summary>
 
-**Chart.**
 
-**Correct one thing and record a second pass.** Program an eighth-triplet excerpt with the cluster voices aligned. In B place the hits slightly apart around their charted nominal position. Use the same sounds and velocities and compare at a slower tempo first.
+**Correct one thing and record a second pass.** Program an eighth-triplet excerpt with the cluster voices aligned. In B place the hits slightly apart around their grid positions (as heard in Load B). Use the same sounds and velocities and compare at a slower tempo first.
 
 **Check your result.** The cluster should sound wider in B while keeping its musical location. Count the next triplet onset over both takes and verify it lines up.
 
@@ -242,16 +237,15 @@ Play the fragment back by voice or pads, then program a first take with the char
 
 **Listen to the recording.** [Kraftwerk - Radioactivity](https://www.youtube.com/watch?v=zae0PO87NvU)
 
-**Listen and echo.** Follow the right and left low hits separately as you listen to the percussion. Track where the chart introduces the segment associated with the Morse-code passage.
+**Listen and echo.** Follow the right and left low hits separately as you listen to the percussion. Track where the sparse percussion shifts around the Morse-code passage.
 
-Play the fragment back by voice or pads, then program a first take with the chart closed.
+Play the fragment back by voice or pads, then program a first take with the grid hidden.
 
 <details>
-<summary>Open the chart after recording your first take</summary>
+<summary>Open the study notes after recording your first take</summary>
 
-**Chart.**
 
-**Correct one thing and record a second pass.** Sequence the two low voices on separate tracks. First center them with slightly different tones. Then keep their timing and use the chart’s left/right separation as a reference for the wide mix. Add one section marker from the source study.
+**Correct one thing and record a second pass.** Sequence the two low voices on separate tracks. First center them with slightly different tones. Then keep their timing and use hard left/right separation for the wide mix. Add one section marker from the source study.
 
 **Check your result.** On a mono playback identify the two roles from tone or placement alone. Compare with the wide mix and decide whether the pan makes the phrase easier to follow.
 
@@ -267,12 +261,11 @@ Play the fragment back by voice or pads, then program a first take with the char
 
 **Listen and echo.** Hear the opening tom rhythm as a pickup into the main loop. Then locate a reverse percussion sound later in the recording.
 
-Play the fragment back by voice or pads, then program a first take with the chart closed.
+Play the fragment back by voice or pads, then program a first take with the grid hidden.
 
 <details>
-<summary>Open the chart after recording your first take</summary>
+<summary>Open the study notes after recording your first take</summary>
 
-**Chart.**
 
 **Correct one thing and record a second pass.** Build a short tom-only introduction from a small excerpt and cue the main groove after it. In a second pass add one reversed rim or clap before an arrival. Use your own hit or synth envelope to make the reverse swell.
 
@@ -288,14 +281,13 @@ Play the fragment back by voice or pads, then program a first take with the char
 
 **Listen to the recording.** [Kraftwerk - Trans-Europe Express](https://www.youtube.com/watch?v=i_85fUIRlmU)
 
-**Listen and echo.** Listen for the low regular motion and the chuffing layer. Read the chart’s three-noise treatment and identify a short, bright, and soft role.
+**Listen and echo.** Listen for the low regular motion and the chuffing layer. Listen for the three-layer train noise (Load A) and separate the short, bright, and soft roles.
 
-Play the fragment back by voice or pads, then program a first take with the chart closed.
+Play the fragment back by voice or pads, then program a first take with the grid hidden.
 
 <details>
-<summary>Open the chart after recording your first take</summary>
+<summary>Open the study notes after recording your first take</summary>
 
-**Chart.**
 
 **Correct one thing and record a second pass.** Create three original noise sounds using envelopes or trimmed one-shots. Sequence a composite line first, then add the second layer over it. Record each layer solo and together before changing the overall volume.
 
@@ -313,12 +305,11 @@ Play the fragment back by voice or pads, then program a first take with the char
 
 **Listen and echo.** Follow the shaker and odd foley sounds until you can identify an alternate-bar event, then hear how the metallic hits take over the low and backbeat roles.
 
-Play the fragment back by voice or pads, then program a first take with the chart closed.
+Play the fragment back by voice or pads, then program a first take with the grid hidden.
 
 <details>
-<summary>Open the chart after recording your first take</summary>
+<summary>Open the study notes after recording your first take</summary>
 
-**Chart.**
 
 **Correct one thing and record a second pass.** Record a short object hit and a quieter scraping sound. Make a two-bar clip with the scrape in one bar only. In B replace the kick and snare with two contrasting metal hits while preserving their slots.
 
@@ -336,12 +327,11 @@ Play the fragment back by voice or pads, then program a first take with the char
 
 **Listen and echo.** Listen for the older drum-box character, then mark when a modern layer enters. Trace the dry snare and first return of a chosen throw.
 
-Play the fragment back by voice or pads, then program a first take with the chart closed.
+Play the fragment back by voice or pads, then program a first take with the grid hidden.
 
 <details>
-<summary>Open the chart after recording your first take</summary>
+<summary>Open the study notes after recording your first take</summary>
 
-**Chart.**
 
 **Correct one thing and record a second pass.** Build an older-sounding base and a sharper second layer. In A bring in the modern layer at a phrase boundary. In B use the same boundary plus a dotted-eighth snare throw. Try a second, higher-pitched printed repeat if the delay lacks pitch control.
 
@@ -359,14 +349,13 @@ Play the fragment back by voice or pads, then program a first take with the char
 
 **Listen and echo.** Follow the deep drum and echo the higher/lower percussion dialogue. Keep the pulse when the deep drum leaves the middle section.
 
-Play the fragment back by voice or pads, then program a first take with the chart closed.
+Play the fragment back by voice or pads, then program a first take with the grid hidden.
 
 <details>
-<summary>Open the chart after recording your first take</summary>
+<summary>Open the study notes after recording your first take</summary>
 
-**Chart.**
 
-**Correct one thing and record a second pass.** Build a pitched low drum and a separate two-pitch agogo or tuned object pair. Record A with the low part throughout and B with that part removed under the two charted alternatives.
+**Correct one thing and record a second pass.** Build a pitched low drum and a separate two-pitch agogo or tuned object pair. Record A with the low part throughout and B with that part removed under the two Load A/B alternatives.
 
 **Check your result.** Keep counting in the B recording and identify which of the two upper pitches gives you the clearest reference for the next phrase.
 
@@ -380,14 +369,13 @@ Play the fragment back by voice or pads, then program a first take with the char
 
 **Listen to the recording.** [Orbital - Halcyon + On + On](https://www.youtube.com/watch?v=mNjmGuJY5OE)
 
-**Listen and echo.** Listen to the rimshot in Parts 4 and 6. Try to separate the original attack from each echo before looking at the chart’s written approximation.
+**Listen and echo.** Listen to the echoed rimshot phrase and separate the original dry attack from each repeat before revealing Load B.
 
-Play the fragment back by voice or pads, then program a first take with the chart closed.
+Play the fragment back by voice or pads, then program a first take with the grid hidden.
 
 <details>
-<summary>Open the chart after recording your first take</summary>
+<summary>Open the study notes after recording your first take</summary>
 
-**Chart.**
 
 **Correct one thing and record a second pass.** Make a dry rim pattern and program the return as extra quieter notes. Record a separate take with an effect. Match the delay time by tapping the interval from first strike to return.
 
@@ -405,12 +393,11 @@ Play the fragment back by voice or pads, then program a first take with the char
 
 **Listen and echo.** Follow the snare through a passage where the dotted-eighth return appears intermittently. Mark the bars without the extra rhythm.
 
-Play the fragment back by voice or pads, then program a first take with the chart closed.
+Play the fragment back by voice or pads, then program a first take with the grid hidden.
 
 <details>
-<summary>Open the chart after recording your first take</summary>
+<summary>Open the study notes after recording your first take</summary>
 
-**Chart.**
 
 **Correct one thing and record a second pass.** Build a four-bar sketch with a stable snare. Add two dotted-eighth repeats in bars 2 and 4 using an automated send, a separate wet sample, or explicit quieter hits. Record all four bars with the effect on every bar as the comparison.
 
@@ -428,12 +415,11 @@ Play the fragment back by voice or pads, then program a first take with the char
 
 **Listen and echo.** Follow the first cymbal attack and try counting its quarter-note returns. Keep the second type of cymbal out of the comparison until you can distinguish the voices.
 
-Play the fragment back by voice or pads, then program a first take with the chart closed.
+Play the fragment back by voice or pads, then program a first take with the grid hidden.
 
 <details>
-<summary>Open the chart after recording your first take</summary>
+<summary>Open the study notes after recording your first take</summary>
 
-**Chart.**
 
 **Correct one thing and record a second pass.** Program a single cymbal and eight decreasing quarter-note repeats over at least three bars. In a copy use a delay or bounce a wet tail and match the number of audible repeats. Keep the first dry hit the same level.
 
@@ -449,16 +435,15 @@ Play the fragment back by voice or pads, then program a first take with the char
 
 **Listen to the recording.** [Berlin - Take My Breath Away](https://www.youtube.com/watch?v=Bx51eegLTY8)
 
-**Listen and echo.** Follow the dry snare’s pulse and the space after it. Find the low conga and click as individual attacks before checking the chart’s layering suggestion.
+**Listen and echo.** Follow the dry snare’s pulse and the space after it. Find the low conga and click as individual attacks before checking Load B’s layered rim transient.
 
-Play the fragment back by voice or pads, then program a first take with the chart closed.
+Play the fragment back by voice or pads, then program a first take with the grid hidden.
 
 <details>
-<summary>Open the chart after recording your first take</summary>
+<summary>Open the study notes after recording your first take</summary>
 
-**Chart.**
 
-**Correct one thing and record a second pass.** Build a dry two-bar excerpt. In one copy layer a click with one conga and in another add the snare or clave reverb from the chart. Make a dry recording at the same perceived level for comparison.
+**Correct one thing and record a second pass.** Build a dry two-bar excerpt. In one copy layer a click with one conga and in another add spacious reverb to the snare or rim. Make a dry recording at the same perceived level for comparison.
 
 **Check your result.** Name the new attack created by layering, then distinguish it from the reverb’s diffuse tail. Count the first beat after a spacious transition.
 

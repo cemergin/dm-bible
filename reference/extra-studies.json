@@ -1,12 +1,5 @@
 [
   {
-    "title": "Daft Punk - Da Funk",
-    "bpm": "111",
-    "focus": "Arrangement",
-    "prompt": "Find where the machine pattern yields to an acoustic break. Echo both parts separately, then use one click to test the return into the main loop.",
-    "youtube": "https://www.youtube.com/results?search_query=Daft+Punk+-+Da+Funk+official+audio"
-  },
-  {
     "title": "Cardi B - On Fleek",
     "bpm": "74",
     "focus": "Sound and effects",
@@ -73,7 +66,7 @@
     "title": "Jean-Michel Jarre - Oxygène (Part IV)",
     "bpm": "126",
     "focus": "Timing",
-    "prompt": "Keep the same pulse when translating the eighth-triplet chart onto your machine. Recreate one tambourine omission or level change without moving the other hits.",
+    "prompt": "Keep the same pulse when translating the eighth-triplet feel onto your machine. Recreate one tambourine omission or level change without moving the other hits.",
     "youtube": "https://www.youtube.com/results?search_query=Jean-Michel+Jarre+-+Oxyg%C3%A8ne+%28Part+IV%29+official+audio"
   },
   {
@@ -164,7 +157,7 @@
     "title": "Thom Yorke - Cymbal Rush (Live 909 Version)",
     "bpm": "135.4",
     "focus": "Arrangement",
-    "prompt": "Start by reproducing only the live 909 kick. Add hats, rim, and snare by ear, then compare your order and the snare’s decay change with the chart.",
+    "prompt": "Start by reproducing only the live 909 kick. Add hats, rim, and snare by ear, then compare your order and the snare’s decay change against the recording.",
     "youtube": "https://www.youtube.com/results?search_query=Thom+Yorke+-+Cymbal+Rush+%28Live+909+Version%29+official+audio"
   },
   {
@@ -201,13 +194,6 @@
     "focus": "Pulse and phrasing",
     "prompt": "Echo one role for a full repeat before looking at the grid. Rebuild the opening phrase and compare its last beat with the recording.",
     "youtube": "https://www.youtube.com/results?search_query=Kraftwerk+-+The+Robots+official+audio"
-  },
-  {
-    "title": "Four Tet - Love Cry",
-    "bpm": "116",
-    "focus": "Sound and effects",
-    "prompt": "Listen for the three apparent rimshot pitches. Rebuild the placements with one sample at a fixed level and tune the notes individually.",
-    "youtube": "https://www.youtube.com/results?search_query=Four+Tet+-+Love+Cry+official+audio"
   },
   {
     "title": "Devo - Big Mess",
@@ -336,13 +322,6 @@
     "youtube": "https://www.youtube.com/results?search_query=Gorillaz+-+Kids+With+Guns+official+audio"
   },
   {
-    "title": "Nine Inch Nails - Only",
-    "bpm": "112.1",
-    "focus": "Articulation",
-    "prompt": "Echo the active strokes and listen through their tails. Rebuild the attacks, then change one hit’s length, level, or cutoff.",
-    "youtube": "https://www.youtube.com/results?search_query=Nine+Inch+Nails+-+Only+official+audio"
-  },
-  {
     "title": "Rick Astley - Never Gonna Give You Up",
     "bpm": "113.4",
     "focus": "Sound and effects",
@@ -444,7 +423,7 @@
     "title": "Phil Collins - Don't Lose My Number",
     "bpm": "162",
     "focus": "Sound and effects",
-    "prompt": "Count the loop at the chart’s eighth-note step scale. Echo the dry Linn-style attacks, then audition how much gated reverb changes their prominence.",
+    "prompt": "Count the loop at an eighth-note step scale. Echo the dry Linn-style attacks, then audition how much gated reverb changes their prominence.",
     "youtube": "https://www.youtube.com/results?search_query=Phil+Collins+-+Don%27t+Lose+My+Number+official+audio"
   },
   {

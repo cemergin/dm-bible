@@ -128,18 +128,18 @@ The 110 studies sit alongside the 25 BeatForge and classic groove chapters. For 
 | [93. Dominican Merengue](volume-6.md#lab-93) | [21](../lessons/21-cumbia-and-merengue.md) | Derecho drive vs. grounded majao chorus |
 | [94. Cuban Cha-Cha-Chá](volume-6.md#lab-94) | [22](../lessons/22-salsa-and-cha-cha-cha.md) | Cowbell quarter pulse and 4–&–1 conga lock |
 | [95. Argentine Tango](volume-6.md#lab-95) | [23](../lessons/23-tango-and-afro-caribbean-ensembles.md) | Marcato en 4 vs. Piazzolla 3–3–2 syncopation |
-| [96. Afro-Cuban Guaguancó & Candombe](volume-6.md#lab-96) | [23](../lessons/23-tango-and-afro-caribbean-ensembles.md) | Floating offbeat chico and bass dialogue |
+| [96. Afro-Cuban Guaguancó vs. Candombe](volume-6.md#lab-96) | [23](../lessons/23-tango-and-afro-caribbean-ensembles.md) | Rumba clave + palitos vs. madera + rolling chico |
 | [97. The Incredible Bongo Band, “Apache.”](volume-6.md#lab-97) | [24](../lessons/24-broken-techno-big-beat-and-generative-drums.md) | Classic breakbeat and bongo/tom conversation |
-| [98. The Honey Drippers, “Impeach the President.”](volume-6.md#lab-98) | [24](../lessons/24-broken-techno-big-beat-and-generative-drums.md) | Sparse boom-bap pocket and ghost-snare sway |
-| [99. The Meters, “Cissy Strut.”](volume-6.md#lab-99) | [24](../lessons/24-broken-techno-big-beat-and-generative-drums.md) | New Orleans step-8 kick anticipation |
-| [100. Lyn Collins, “Think (About It).”](volume-6.md#lab-100) | [24](../lessons/24-broken-techno-big-beat-and-generative-drums.md) | Rolling ghost snares and jungle break DNA |
-| [101. Melvin Bliss, “Synthetic Substitution.”](volume-6.md#lab-101) | [24](../lessons/24-broken-techno-big-beat-and-generative-drums.md) | Bernard Purdie 7-hit syncopated kick |
+| [98. The Honey Drippers, “Impeach the President.”](volume-6.md#lab-98) | [24](../lessons/24-broken-techno-big-beat-and-generative-drums.md) | Step-11 open-hat bark and 56% 8th-note sway |
+| [99. The Meters, “Cissy Strut.”](volume-6.md#lab-99) | [24](../lessons/24-broken-techno-big-beat-and-generative-drums.md) | New Orleans step-8 kick anticipation and open hats |
+| [100. Lyn Collins, “Think (About It).”](volume-6.md#lab-100) | [24](../lessons/24-broken-techno-big-beat-and-generative-drums.md) | Jabo Starks 16th tambourine and ghost-snare pocket |
+| [101. Melvin Bliss, “Synthetic Substitution.”](volume-6.md#lab-101) | [24](../lessons/24-broken-techno-big-beat-and-generative-drums.md) | Bernard Purdie syncopated kick and 8th-hat splash |
 | [102. Broken UK Techno](volume-6.md#lab-102) | [24](../lessons/24-broken-techno-big-beat-and-generative-drums.md) | Removing the 4/4 floor for industrial tension |
-| [103. Big Beat & Electro Hybrid](volume-6.md#lab-103) | [24](../lessons/24-broken-techno-big-beat-and-generative-drums.md) | Dry 808 electro vs. stomping layered big beat |
+| [103. Big Beat & Electro Hybrid](volume-6.md#lab-103) | [24](../lessons/24-broken-techno-big-beat-and-generative-drums.md) | Straight 808 electro vs. swung layered big beat |
 | [104. Generative Probabilistic IDM](volume-6.md#lab-104) | [24](../lessons/24-broken-techno-big-beat-and-generative-drums.md) | Ned Rush probabilistic ghost & fill mutation |
-| [105. Sleng Teng Riddim (1985)](volume-6.md#lab-105) | [25](../lessons/25-jamaican-riddims.md) | Stark digital dancehall Casio MT-40 space |
+| [105. Sleng Teng Riddim (1985)](volume-6.md#lab-105) | [25](../lessons/25-jamaican-riddims.md) | Stark digital Casio MT-40 space and bar-2 pickup |
 | [106. Dem Bow Riddim (1990)](volume-6.md#lab-106) | [25](../lessons/25-jamaican-riddims.md) | Steely & Clevie 3+3+2 snare knock |
-| [107. Diwali Riddim (Lenky Marsden)](volume-6.md#lab-107) | [25](../lessons/25-jamaican-riddims.md) | Five offbeat claps weaving around beats 1–4 |
-| [108. Bam Bam Riddim (1992)](volume-6.md#lab-108) | [25](../lessons/25-jamaican-riddims.md) | Spacious Sly & Robbie pocket and beat-4 kick push |
-| [109. Bookshelf Riddim (1998)](volume-6.md#lab-109) | [25](../lessons/25-jamaican-riddims.md) | Staccato ghost rim clusters around beats 2 & 4 |
-| [110. One-Drop & Stalag 17](volume-6.md#lab-110) | [25](../lessons/25-jamaican-riddims.md) | Empty beat 1 vs. four-on-the-floor Steppers |
+| [107. Diwali Riddim (Lenky Marsden)](volume-6.md#lab-107) | [25](../lessons/25-jamaican-riddims.md) | Five offbeat claps replacing beats 2 & 4 |
+| [108. Bam Bam Riddim (1992)](volume-6.md#lab-108) | [25](../lessons/25-jamaican-riddims.md) | Sly & Robbie Dem Bow bounce and step-12 kick push |
+| [109. Bookshelf Riddim (1998)](volume-6.md#lab-109) | [25](../lessons/25-jamaican-riddims.md) | Staccato offbeat rim stabs on 4, 7!, 12, 15! |
+| [110. One-Drop & Stalag 17](volume-6.md#lab-110) | [25](../lessons/25-jamaican-riddims.md) | Empty beat 1 vs. Steppers on 12-step triplet shuffle |

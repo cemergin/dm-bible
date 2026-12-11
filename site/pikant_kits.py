@@ -1,10 +1,13 @@
-"""Build local sample assets from the owner's Pikant archives."""
+"""Build local sample assets from the owner's sample archives when present."""
 import base64
 import json
 import os
 import re
+import shutil
 from pathlib import Path, PurePosixPath
 from zipfile import BadZipFile, ZipFile
+
+MAX_WAV_BYTES = 16 * 1024 * 1024
 
 
 def read_voices(archive, selections):
@@ -19,9 +22,10 @@ def read_voices(archive, selections):
             entries = files.get(filename, [])
             if len(entries) != 1:
                 raise ValueError(f"Expected one copy of {filename}")
-            if entries[0].file_size > 16 * 1024 * 1024:
+            with source.open(entries[0]) as fh:
+                wav = fh.read(MAX_WAV_BYTES + 1)
+            if len(wav) > MAX_WAV_BYTES:
                 raise ValueError(f"{filename} is too large for a drum one-shot")
-            wav = source.read(entries[0])
             if wav[:4] != b"RIFF" or wav[8:12] != b"WAVE":
                 raise ValueError(f"{filename} is not a WAV")
             rendered[role] = base64.b64encode(wav).decode("ascii")
@@ -29,15 +33,23 @@ def read_voices(archive, selections):
 
 
 def build_pikant_kits(root, out):
-    source = Path(os.environ.get("PIKANT_ROOT", "~/Desktop/Pikant")).expanduser()
+    source = Path(os.environ.get("PIKANT_ROOT", "~/Desktop/Pikant")).expanduser().resolve()
     packs = json.loads((root / "reference/pikant-kits.json").read_text())
     kit_folder = out / "local-kits"
-    kit_folder.mkdir(exist_ok=True)
+    if kit_folder.exists():
+        shutil.rmtree(kit_folder)
     entries = []
+    seen_ids = set()
     for pack in packs:
-        if not re.fullmatch(r"[a-z0-9-]+", pack["id"]):
-            raise ValueError(f"Invalid kit id: {pack['id']}")
-        archive = source / pack["archive"]
+        pack_id = pack["id"]
+        if not re.fullmatch(r"[a-z0-9-]+", pack_id):
+            raise ValueError(f"Invalid kit id: {pack_id}")
+        if pack_id in seen_ids:
+            raise ValueError(f"Duplicate kit id: {pack_id}")
+        seen_ids.add(pack_id)
+        archive = (source / pack["archive"]).resolve()
+        if not archive.is_relative_to(source):
+            raise ValueError(f"Kit archive escapes sample root: {pack['archive']}")
         if not archive.is_file():
             continue
         try:
@@ -45,13 +57,16 @@ def build_pikant_kits(root, out):
         except (BadZipFile, OSError, ValueError) as error:
             print(f"Skipped {pack['name']}: {error}")
             continue
-        output = kit_folder / f"{pack['id']}.js"
+        kit_folder.mkdir(exist_ok=True)
+        output = kit_folder / f"{pack_id}.js"
         output.write_text(
-            f"window.dmPikant.register({json.dumps(pack['id'])},{json.dumps(samples)});\n"
+            f"window.dmPikant.register({json.dumps(pack_id)},{json.dumps(samples)});\n"
         )
         entries.append({
-            "id": pack["id"], "name": pack["name"],
-            "source": f"local-kits/{output.name}", "voices": pack["voices"],
+            "id": pack_id,
+            "name": pack["name"],
+            "source": f"local-kits/{output.name}",
+            "count": len(samples),
         })
     (out / "local-kits.js").write_text(f"window.dmPikantKits = {json.dumps(entries)};\n")
-    print(f"Prepared {len(entries)} local Pikant kits with {sum(len(p['voices']) for p in entries)} one-shots.")
+    print(f"Prepared {len(entries)} local sample kits with {sum(p['count'] for p in entries)} one-shots.")

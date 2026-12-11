@@ -1,6 +1,6 @@
 01|111|16|4|K=1!,9!,15;S=5,7,13;H=3,7,11,15;O=1,13|H=3,7g,11,15g|Tap quarters while listening for the CR-78 offbeat hats and snare pickup.
 02|103|16|4|K=1,7,9,15;S=5,13;H=3,11|K=1,7,9,15,16g|Does the extra pickup change where the next bar begins?
-03|138|16|4|K=1,3,11g,12;S=5!,13!;H=1,3,5,7,9,11,13,15;G=-|G=8,10,16g|Hear the Amen Break ghost snares underneath the backbeat.
+03|138|16|4|K=1,3,11,12;S=5!,13!;H=1,3,5,7,9,11,13,15;G=-|G=8g,10g,16g|Hear the Amen Break ghost snares underneath the backbeat.
 04|71|16|4|K=1!,8!,11!,12;S=5!,13!;O=1,3,5,7,9,11,13,15;G=-|G=6g,14g|Clap the dry hits and hear the 16th-note snare echoes enter.
 05|146|16|4|K=1,9;S=5,13;H=3,7,11,15;C=-|C=8,16g|Hear the layer arrive without moving the backbeat.
 06|112|12|3|K=1!,3,4!,6,7!,9,10!,12;S=4!,10!;H=2!,4!,6!,8!,10!,12!;Q=1!,3!,5!,7!,9!,11!|H=1!,2!,4!,6!,8!,10!,12!;S=4!,10!,11!|Count all three triplet positions across the LinnDrum shuffle and hat pickup.
@@ -46,7 +46,7 @@
 46|150|32|8|K=1,15,17,26;S=9,25;H=5,13,21,29;R=-|K=1,15~-.22,16g,17,26;R=23g|Count the early double kick and still land on the next beat.
 47|88|32|8|K=1,17;C=9,25;H=5,13,21,29;T=-|T=26g,27g,29,30!,31!|Trace the rising fill and listen for its landing.
 48|89|32|8|K=1,12,17,25;S=9,25;O=5,21;H=-|H=14g,15,16g,28g,29,30g|Echo the short subdivision burst and keep the quarter pulse.
-49|135|16|4|K=1,9;T=4,12;B=7,15;H=3,11|T=4g,12g;B=7!,15!|Compare the relative weight of the two pitched voices. Shape gate lengths on hardware using the chart.
+49|135|16|4|K=1,9;T=4,12;B=7,15;H=3,11|T=4g,12g;B=7!,15!|Compare the relative weight of the two pitched voices, then shape gate lengths on hardware.
 50|124|16|4|K=1,9,12;S=5,13;O=4,12,16;H=7,15|O=4,12,16g;H=1g,7,15|Hear the last tail and the low tick at the new bar.
 51|90|16|4|K=1!,5!,9!,13!;S=5!,13!;H=1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16;O=-|O=3!,7!,11!,15!|Hear the open-hat layer enter over the 16th-note pulse without shifting the grid.
 52|138|16|4|K=1,5,9,13;S=5,13;H=4,8,12,16;Q=-|Q=2g,6g,10,14g;H=4g,8g,12g,16g|Pick out the clicks while the hat recedes.
@@ -89,22 +89,22 @@
 89|148|16|4|K=1!,4,7!,11,12,14,16;S=5!,10!,13!,14;H=1!,4,5!,9!,10!,11!,12,13!,14,15!,16;O=1!,4,7!,11!|K=1!,3,4,7!,11,12,16;S=5!,10!,13!;H=1!,3!,4!,5!,9!,10!,11!,12,13!,14!,15!,16;O=7!,15!|Hold a steady 148 BPM quarter pulse through the syncopated step-10 snare.
 90|116|16|4|K=1!,4,5!,8,9!,10,12,13!,16;R=5!,13!;H=3!,5,6,7!,9!,13!,14,15!,16;O=1,7!,10!;Q=3,7,11,15|H=1!,2,3!,4,5!,6!,7!,9,11!,12,13!,14,15!,16;O=7!,10!|Hear the soft pickup kicks push into each quarter note as the hat density shifts.
 91|96|16|4|K=1!,9!;T=3,7,11,15;R=5,8g,13,16g;Q=-;B=-|Q=1,3,4g,5,7,8g,9,11,12g,13,15,16g;B=1,4g,7!,9,12g,14,15!|Solo the offbeat llamador (Low tom), then bring in the full 4-instrument Cumbia composite.
-92|100|32|4|R=1!,7!,13!,21!,25!;Q=1,3,5,7,11,13,15,17,21,25,27,31;T=7!,13,15!,23!,29,31!;C=5!,11g,21!,27g;B=-|B=1!,7,9!,13,15!,17!,21,23,25!,29,31!|Feel beat 1 stay open under the 3–2 clave, cáscara, and conga tumbao before the syncopated campana enters.
-93|134|16|4|K=1!,5,9!,13;R=3,6,11,14;Q=1!,2g,3,4g,5!,6g,7,8g,9!,10g,11,12g,13!,14g,15,16g|K=1!,5!,9!,13!;R=5!,13!;Q=1!,3g,5!,7g,9!,11g,13!,15g|Hear Merengue shift from driving derecho into grounded majao without changing tempo.
-94|114|16|4|B=1!,5!,9!,13!;Q=1,3,5,7,9,11,13!,14,15!;T=-|T=7!,13!,15!|Speak one-two-three-cha-cha-cha as the conga locks onto 4-and-1 over the cowbell.
-95|120|16|4|K=1!,5!,9!,13!;R=3g,7g,11g,15g;Q=1,5,9,13|K=1!,7!,13!;R=4g,10g,15g|Switch from hammered marcato en 4 into Piazzolla’s 3+3+2 propulsion.
-96|116|16|4|R=1!,4!,8!,11!,13!;B=2,3!,6,7!,10,11!,14,15!;K=-;T=-|K=1!,9!;T=4g,7!,13!,15g|Keep quarter notes under the floating offbeat chico and 5-stroke rumba clave before the bass drums enter.
+92|180|32|4|R=1!,7!,13!,21!,25!;Q=1,5,7,11,15,17,21,25,27,31;T=7!,13,15!,23!,29,31!;C=5!,11g,21!,27g;B=-|B=1!,7,9!,13,15!,17!,21,23,25!,29,31!|Feel beat 1 stay open under the 3–2 clave, cáscara, and conga tumbao before the syncopated campana enters.
+93|144|16|4|K=1!,5,9!,13;R=3,6,11,14;Q=1!,3,4g,5!,7,8g,9!,11,12g,13!,15,16g|K=1!,5,7!,9!,13,15!;R=4g,5!,12g,13!;Q=1!,3g,4g,5!,7g,8g,9!,11g,12g,13!,15g,16g|Hear Merengue shift from driving derecho into grounded majao without changing tempo.
+94|114|16|4|B=1!,5!,9!,13!;Q=1!,5,7,9!,13!,15!;T=-;C=-|T=7!,13!,15!;C=5!|Speak one-two-three-cha-cha-cha as the conga locks onto 4-and-1 over the cowbell and güiro.
+95|120|16|4|K=1!,5,9!,13;R=3g,7g,11g,15g;Q=1,5,9,13|K=1!,7!,13!;R=4g,10g,15g|Switch from weighted marcato en 4 into Piazzolla’s 3+3+2 propulsion.
+96|116|16|4|R=1!,4!,8!,11!,13!;Q=1,3,4!,6,8!,10,11!,13,15,16;T=7!,8!,12,15!;K=-;B=-|R=1!,4!,7!,11!,13!;Q=-;B=2g,3!,4g,6g,7!,8g,10g,11!,12g,14g,15!,16g;K=1!,7,11,13!;T=4g,10g,15!|Compare Afro-Cuban Guaguancó (Load A: rumba clave + palitos) against Uruguayan Candombe (Load B: madera + 3-stroke chico).
 97|115|16|4|K=1!,7!,9!,15!;S=5!,13!,16g;H=1!,3,4,6,7,9!,11,12,14,15,16;T=-|T=3!,4,7!,10g,11!,14,15!|Lock into the Apache breakbeat and hear the bongo/tom layer lift the phrase.
-98|98|16|4|K=1!,7!,11!;S=5!,13!;H=1!,3,5!,7,9!,11,13!,15;G=-|G=8g,15g|Feel Impeach the President’s wide-open boom-bap space and ghost-snare sway.
-99|90|16|4|K=1!,9!;S=5!,13!;H=1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16|K=1!,4,8!,9!,15|Hold beats 1–4 cleanly through Cissy Strut’s syncopated step-8 kick anticipation.
-100|112|16|4|K=1!,7!,9!,14!;S=5!,13!;H=1!,3,5!,7,9!,11,13!,15;G=-|G=3g,4g,8g,11g,12g,15g,16!|Hear Think’s rolling ghost snares ignite the breakbeat (try 165 BPM for jungle!).
-101|92|16|4|K=1!,9!;S=5!,13!;G=8g;H=1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16|K=1!,3!,6!,9!,11!,14!,16!|Track Bernard Purdie’s 7-hit syncopated Synthetic Substitution kick over 16th hats.
+98|98|16|4|K=1!,8,9!,11;S=5!,13!;H=1!,3,5!,7,9!,11,13!,15;O=11!;G=-|K=1!,8,11!;G=8g,15g|Feel Impeach the President’s open-hat bark on 3-and, wide-open boom-bap space, and 56% 8th-note sway.
+99|90|16|4|K=1!,9!;S=5!,13!;H=1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16;O=-;G=-|K=1!,4,8!,9!,15;O=3g,7g,11g,15g;G=8g,16g|Hold beats 1–4 cleanly through Cissy Strut’s step-8 kick anticipation and upbeat open-hat barks.
+100|112|16|4|K=1!,3,7,11!;S=5,13!;H=1!,3,5!,7,9!,11,13!,15;Q=1,2g,3,4g,5,6g,7,8g,9,10g,11,12g,13,14g,15,16g;G=-|G=8g,10g,16g|Hear Jabo Starks’s tambourine and ghost-snare pocket ignite Think (try 165 BPM for jungle!).
+101|92|16|4|K=1!,9!;S=5!,13!;G=8g;H=1,3,5,7,9,11,13,15;O=11!|K=1!,3,8,9!,11,15,16g|Track Bernard Purdie’s syncopated Synthetic Substitution kick over crisp 8th hats and step-11 splash.
 102|132|16|4|K=1!,5!,9!,13!;S=5!,13!;H=3,7,11,15;R=-;T=-|K=1!,7!,11!,16g;R=4g,10!,14g;T=8g,12!|Drop the four-on-the-floor kick to feel Broken UK Techno’s off-grid tension.
-103|116|16|4|K=1!,7!,11!;S=5!,13!;H=1,3,5,7,9,11,13,15;C=-;O=-;B=1,4,7,11,13|K=1!,3,11!,14g;C=5!,13!;O=3!,7!,11!,15!;B=-|Compare dry 808 Electro against stomping layered Big Beat at the same tempo.
-104|144|16|4|K=1!,7!,11;S=5!,13!;H=1,3,5,7,9,11,13,15;G=-;R=-;T=-|G=4g,8g,10g,14g,15g,16g;R=2g,6g,12g;T=8g,16g|Lower Ghost chance to 40–65% on Load B to hear Ned Rush-style probabilistic variation.
-105|92|16|4|K=1!,9!;S=5!,13!;H=1,3,5,7,9,11,13,15;R=-|K=1!,7,9!,15g;R=4g,12g|Feel Sleng Teng’s stark 1985 digital dancehall space before the syncopated pickups enter.
-106|96|16|4|K=1!,5,9!,13;S=4!,7,12!,15;H=1,3,5,7,9,11,13,15;R=-;Q=-|R=4!,8g,12!,16g;Q=3,7,11,15|Hold steady quarters against Dem Bow’s 3+3+2 snare knock.
-107|100|16|4|K=1!,7,9!,15;S=5!,13!;H=1,3g,5,7g,9,11g,13,15g;C=-|C=3!,6!,10!,12!,15!|Notice all five Diwali claps weave around beats 1–4 without ever landing on a downbeat.
-108|92|16|4|K=1!,9!,12;S=5!,13!;H=1,3,5,7,9,11,13,15;R=-;Q=-|R=4g,11,16g;Q=3,7,11,15|Feel the heavy Bam Bam space and the step-12 kick push into beat 4.
-109|98|16|4|K=1!,5,9!,13;S=5!,13!;H=1,3,5,7,9,11,13,15;R=-|R=4g,5!,8g,12g,13!,16g;H=1,3,4g,5,7,9,11,12g,13,15|Keep the ghost rimshot clusters light so Bookshelf’s backbeat bounces cleanly.
-110|78|16|4|K=9!;R=9!;H=1,3g,5,7g,9,11g,13,15g;O=7g,15g|K=1!,5,9!,13|Compare One-Drop’s empty beat 1 against a four-on-the-floor Steppers groove.
+103|116|16|4|K=1!,7!,11!;S=5!,13!;H=1,3,5,7,9,11,13,15;C=-;O=-;B=1,4,7,11,13|K=1!,3,11!,14g;C=5!,13!;O=3!,7!,11!,15!;B=-|Compare straight 808 Electro (Load A) against swung layered Big Beat (Load B, 57% 8th swing).
+104|144|16|4|K=1!,7!,11;S=5!,13!;H=1,3,5,7,9,11,13,15;G=-;R=-;T=-|H=1,2g,3,4g,5,6g,7,8g,9,10g,11,12g,13,14g,15,16g;G=4g,8g,10g,14g,15g,16g;R=2g,6g,12g;T=8g,16g|Lower Ghost chance to 40–65% on Load B to hear Ned Rush-style probabilistic variation.
+105|86|16|4|K=1!,9!;S=5!,13!;H=1,3,5,7,9,11,13,15;R=-|K=1!,9!,15;R=15g|Feel Sleng Teng’s stark 1985 Casio MT-40 space before the turnaround kick pickup enters.
+106|96|16|4|K=1!,5,9!,13;S=4!,7,12!,15;H=1,3,5,7,9,11,13,15;R=-;Q=-|R=4!,7g,12!,15g;Q=3,7,11,15|Hold steady quarters against Dem Bow’s 3+3+2 snare knock.
+107|100|16|4|K=1!,7,9!,15;S=5!,13!;H=1,3g,5,7g,9,11g,13,15g;C=-|S=-;C=3!,6!,10!,12!,15!|Hear the five offbeat Diwali handclaps replace the straight snare without landing on beats 1–4.
+108|95|16|4|K=1!,5,9!,13;S=4!,7,12!,15;H=1,3,5,7,9,11,13,15;R=-;Q=-|K=1!,5,9!,12,13;R=4g,7!,12g,15!;Q=3,7,11,15|Feel Sly & Robbie’s Bam Bam Dem Bow bounce and step-12 kick push with 55% 8th-note swing.
+109|100|16|4|K=1!,4,9!,12;S=7!,15!;H=1,3,5,7,9,11,13,15;R=4!,7!,12!,15!|K=1!,4g,9!,12g,16g;R=3g,4!,7!,11g,12!,15!;H=1,3,4g,5,7,9,11,12g,13,15|Hear Tony Kelly’s Bookshelf rimshot stabs lock onto the dancehall offbeats (4, 7!, 12, 15!).
+110|78|12|3|K=7!;R=7!;H=1,3g,4,6g,7,9g,10,12g;O=3g,6g,9g,12g|K=1!,4,7!,10|Compare One-Drop’s empty beat 1 against a four-on-the-floor Steppers groove on a true 12-step triplet shuffle.
