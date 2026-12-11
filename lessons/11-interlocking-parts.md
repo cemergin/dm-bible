@@ -4,12 +4,12 @@
 
 ## Listen and transcribe
 
-- **Balinese kotekan.** Learn two complementary parts from a credited demonstration. Listen to each part alone before playing them together. Use `kotekan` as a simplified practice model. [Miami University kotekan patterns](https://albinwml.lib.miamioh.edu/items/show/42) · [Folkways Balinese recordings](https://folkways.si.edu/the-bali-sessions-living-art-sounding-spirit/world/music/album/smithsonian) · [BeatForge Southeast Asian studies](/Users/cemergin/lab/beatforge/app/src/patterns/seed/gamelan-southeast-asia.json)
-- **Floating Points, “Silhouettes (I, II & III).”** Use the six Pikant sections as a listening map. Mark what stays steady across a chosen transition and which part, register, or density changes. [Pikant chart](</Users/cemergin/Desktop/Pikant/Floating Points - Silhouettes (Drum Pattern).pdf>) · [Artist’s full recording](https://floatingpoints.bandcamp.com/track/silhouettes-i-ii-iii)
+- **Balinese kotekan.** Learn two complementary parts from a credited demonstration. Listen to each part alone before playing them together. Use `kotekan` as a simplified practice model. [Miami University kotekan patterns](https://albinwml.lib.miamioh.edu/items/show/42) · [Folkways Balinese recordings](https://folkways.si.edu/the-bali-sessions-living-art-sounding-spirit/world/music/album/smithsonian) · [BeatForge Southeast Asian studies](https://github.com/cemergin/beatforge/blob/main/app/src/patterns/seed/gamelan-southeast-asia.json)
+- **Floating Points, “Silhouettes (I, II & III).”** Use the six sections as a listening map. Mark what stays steady across a chosen transition and which part, register, or density changes. [Artist’s full recording](https://floatingpoints.bandcamp.com/track/silhouettes-i-ii-iii)
 
-Listen to an identified Balinese example and use the Miami University material to practice two complementary parts alone and together. In Floating Points’ full recording choose one transition. Use the six Pikant sections to identify where density or timbre changes, noting the track timestamp and the chart section separately.
+Listen to an identified Balinese example and use the Miami University material to practice two complementary parts alone and together. In Floating Points’ full recording choose one transition. Use the six sections to identify where density or timbre changes, noting the track timestamp and the chart section separately.
 
-Use the [Pikant legend](../practice/pikant-legend.md) to read the source chart. Write a short first pass before opening it. Note the part, first hit you could follow, and any symbol that changes your interpretation.
+Write a short first pass by ear before checking the worked grid. Note the part, the first hit you could follow, and any detail that changes your interpretation.
 
 ## Program the practice loop
 

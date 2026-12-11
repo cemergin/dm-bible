@@ -1,692 +1,485 @@
 [
   {
     "title": "Daft Punk - Da Funk",
-    "source": "/Users/cemergin/Desktop/Pikant/Daft Punk - Da Funk (Drum Pattern No. 1).pdf",
     "bpm": "111",
-    "pages": 2,
     "focus": "Arrangement",
     "prompt": "Find where the machine pattern yields to an acoustic break. Echo both parts separately, then use one click to test the return into the main loop.",
-    "audio": null,
     "youtube": "https://www.youtube.com/results?search_query=Daft+Punk+-+Da+Funk+official+audio"
   },
   {
     "title": "Cardi B - On Fleek",
-    "source": "/Users/cemergin/Desktop/Pikant/Cardi B - On Fleek (Drum Pattern No. 3).pdf",
     "bpm": "74",
-    "pages": 1,
     "focus": "Sound and effects",
     "prompt": "Tap the dry attacks first. Rebuild one lane and bring in its other layer or effect one change at a time.",
-    "audio": "/Users/cemergin/Desktop/Pikant/Cardi B - On Fleek (Drum Pattern No. 3).mp3",
     "youtube": "https://www.youtube.com/results?search_query=Cardi+B+-+On+Fleek+official+audio"
   },
   {
     "title": "Gorillaz - Clint Eastwood",
-    "source": "/Users/cemergin/Desktop/Pikant/Gorillaz - Clint Eastwood (Drum Pattern No. 9).pdf",
     "bpm": "84",
-    "pages": 4,
     "focus": "Timing",
     "prompt": "Echo the first swung figure. Rebuild the timing before adding the crescendo and the occasional missing closing hat.",
-    "audio": "/Users/cemergin/Desktop/Pikant/Gorillaz - Clint Eastwood (Drum Pattern No. 9).mp3",
     "youtube": "https://www.youtube.com/results?search_query=Gorillaz+-+Clint+Eastwood+official+audio"
   },
   {
     "title": "Radiohead - 15 Step (808 Version)",
-    "source": "/Users/cemergin/Desktop/Pikant/Radiohead - 15 Step (Drum Pattern No. 18, 808 Version).pdf",
     "bpm": "94.5",
-    "pages": 7,
     "focus": "Arrangement",
     "prompt": "Hum the layer that continues through a transition. Rebuild the base, then perform one entrance or omission at the same point.",
-    "audio": "/Users/cemergin/Desktop/Pikant/Radiohead - 15 Step (Drum Pattern No. 18, 808 Version).mp3",
     "youtube": "https://www.youtube.com/results?search_query=Radiohead+-+15+Step+%28808+Version%29+official+audio"
   },
   {
     "title": "Romano - Copyshop",
-    "source": "/Users/cemergin/Desktop/Pikant/Romano - Copyshop (Drum Pattern No. 19).pdf",
     "bpm": "155",
-    "pages": 16,
     "focus": "Timing",
     "prompt": "Echo the timing of one repeating voice. Rebuild it on a straight grid first, then correct one placement that you can hear.",
-    "audio": "/Users/cemergin/Desktop/Pikant/Romano - Copyshop (Drum Pattern No. 19).mp3",
     "youtube": "https://www.youtube.com/results?search_query=Romano+-+Copyshop+official+audio"
   },
   {
     "title": "Michael Sembello - Maniac",
-    "source": "/Users/cemergin/Desktop/Pikant/Michael Sembello - Maniac (Drum Pattern No. 22).pdf",
     "bpm": "155.2",
-    "pages": 5,
     "focus": "Sound and effects",
     "prompt": "Tap the dry attacks first. Rebuild one lane and bring in its other layer or effect one change at a time.",
-    "audio": "/Users/cemergin/Desktop/Pikant/Michael Sembello - Maniac (Drum Pattern No. 22).mp3",
     "youtube": "https://www.youtube.com/results?search_query=Michael+Sembello+-+Maniac+official+audio"
   },
   {
     "title": "Phil Collins - Take Me Home",
-    "source": "/Users/cemergin/Desktop/Pikant/Phil Collins - Take Me Home (Drum Pattern No. 27).pdf",
     "bpm": "118.84",
-    "pages": 1,
     "focus": "Sound and effects",
     "prompt": "Tap the dry attacks first. Rebuild one lane and bring in its other layer or effect one change at a time.",
-    "audio": "/Users/cemergin/Desktop/Pikant/Phil Collins - Take Me Home (Drum Pattern No. 27).mp3",
     "youtube": "https://www.youtube.com/results?search_query=Phil+Collins+-+Take+Me+Home+official+audio"
   },
   {
     "title": "Childish Gambino - Sweatpants",
-    "source": "/Users/cemergin/Desktop/Pikant/Childish Gambino - Sweatpants (Drum Pattern No. 36).pdf",
     "bpm": "80",
-    "pages": 3,
     "focus": "Sound and effects",
     "prompt": "Tap the dry attacks first. Rebuild one lane and bring in its other layer or effect one change at a time.",
-    "audio": "/Users/cemergin/Desktop/Pikant/Childish Gambino - Sweatpants (Drum Pattern No. 36).mp3",
     "youtube": "https://www.youtube.com/results?search_query=Childish+Gambino+-+Sweatpants+official+audio"
   },
   {
     "title": "Every Eurodance Song Ever (Extended Version)",
-    "source": "/Users/cemergin/Desktop/Pikant/Every Eurodance Song Ever (Extended Version) (Drum Pattern No. 37).pdf",
     "bpm": "140",
-    "pages": 5,
     "focus": "Arrangement",
     "prompt": "Hum the layer that continues through a transition. Rebuild the base, then perform one entrance or omission at the same point.",
-    "audio": "/Users/cemergin/Desktop/Pikant/Every Eurodance Song Ever (Drum Pattern).mp3",
     "youtube": "https://www.youtube.com/results?search_query=Every+Eurodance+Song+Ever+%28Extended+Version%29+official+audio"
   },
   {
     "title": "Harold Faltermeyer - Axel F",
-    "source": "/Users/cemergin/Desktop/Pikant/Harold Faltermeyer - Axel F (Drum Pattern No. 38).pdf",
     "bpm": "117",
-    "pages": 4,
     "focus": "Sound and effects",
     "prompt": "Hear the hat with three different weights and keep the cabasa distinct. Add the clap echo after you can reproduce the dry entrance.",
-    "audio": "/Users/cemergin/Desktop/Pikant/Harold Faltermeyer - Axel F (Drum Pattern No. 38).mp3",
     "youtube": "https://www.youtube.com/results?search_query=Harold+Faltermeyer+-+Axel+F+official+audio"
   },
   {
     "title": "Jean-Michel Jarre - Oxygène (Part IV)",
-    "source": "/Users/cemergin/Desktop/Pikant/Jean-Michel Jarre - Oxygène (Part IV) (Drum Pattern No. 40).pdf",
     "bpm": "126",
-    "pages": 1,
     "focus": "Timing",
     "prompt": "Keep the same pulse when translating the eighth-triplet chart onto your machine. Recreate one tambourine omission or level change without moving the other hits.",
-    "audio": "/Users/cemergin/Desktop/Pikant/Jean-Michel Jarre - Oxygène (Part IV) (Drum Pattern No. 40).mp3",
     "youtube": "https://www.youtube.com/results?search_query=Jean-Michel+Jarre+-+Oxyg%C3%A8ne+%28Part+IV%29+official+audio"
   },
   {
     "title": "Wham! - Last Christmas",
-    "source": "/Users/cemergin/Desktop/Pikant/Wham! - Last Christmas (Drum Pattern No. 41).pdf",
     "bpm": "107",
-    "pages": 9,
     "focus": "Pulse and phrasing",
     "prompt": "Echo one role for a full repeat before looking at the grid. Rebuild the opening phrase and compare its last beat with the recording.",
-    "audio": "/Users/cemergin/Desktop/Pikant/Wham! - Last Christmas (Drum Pattern No. 41).mp3",
     "youtube": "https://www.youtube.com/results?search_query=Wham%21+-+Last+Christmas+official+audio"
   },
   {
     "title": "Kavinsky - Zenith",
-    "source": "/Users/cemergin/Desktop/Pikant/Kavinsky - Zenith (Drum Pattern No. 45).pdf",
     "bpm": "94",
-    "pages": 2,
     "focus": "Pulse and phrasing",
     "prompt": "Echo one role for a full repeat before looking at the grid. Rebuild the opening phrase and compare its last beat with the recording.",
-    "audio": "/Users/cemergin/Desktop/Pikant/Kavinsky - Zenith (Drum Pattern No. 45).mp3",
     "youtube": "https://www.youtube.com/results?search_query=Kavinsky+-+Zenith+official+audio"
   },
   {
     "title": "Timecop1983 - On the Run",
-    "source": "/Users/cemergin/Desktop/Pikant/Timecop1983 - On the Run (Drum Pattern No. 46).pdf",
     "bpm": "90",
-    "pages": 3,
     "focus": "Sound and effects",
     "prompt": "Tap the dry attacks first. Rebuild one lane and bring in its other layer or effect one change at a time.",
-    "audio": null,
     "youtube": "https://www.youtube.com/results?search_query=Timecop1983+-+On+the+Run+official+audio"
   },
   {
     "title": "Jimi Hendrix - Voodoo Child",
-    "source": "/Users/cemergin/Desktop/Pikant/Jimi Hendrix - Voodoo Child (Drum Pattern No. 48).pdf",
     "bpm": "87",
-    "pages": 8,
     "focus": "Timing",
     "prompt": "Echo the timing of one repeating voice. Rebuild it on a straight grid first, then correct one placement that you can hear.",
-    "audio": "/Users/cemergin/Desktop/Pikant/Jimi Hendrix - Voodoo Child (Drum Pattern No. 48).mp3",
     "youtube": "https://www.youtube.com/results?search_query=Jimi+Hendrix+-+Voodoo+Child+official+audio"
   },
   {
     "title": "Radiohead - The Numbers",
-    "source": "/Users/cemergin/Desktop/Pikant/Radiohead - The Numbers (Drum Pattern No. 50).pdf",
     "bpm": "74.2",
-    "pages": 1,
     "focus": "Pulse and phrasing",
     "prompt": "Echo one role for a full repeat before looking at the grid. Rebuild the opening phrase and compare its last beat with the recording.",
-    "audio": "/Users/cemergin/Desktop/Pikant/Radiohead - The Numbers (Drum Pattern No. 50).mp3",
     "youtube": "https://www.youtube.com/results?search_query=Radiohead+-+The+Numbers+official+audio"
   },
   {
     "title": "Skinny Puppy - Dig It",
-    "source": "/Users/cemergin/Desktop/Pikant/Skinny Puppy - Dig It (Drum Pattern No. 51).pdf",
     "bpm": "91.8",
-    "pages": 8,
     "focus": "Pulse and phrasing",
     "prompt": "Echo one role for a full repeat before looking at the grid. Rebuild the opening phrase and compare its last beat with the recording.",
-    "audio": "/Users/cemergin/Desktop/Pikant/Skinny Puppy - Dig It (Drum Pattern No. 51).mp3",
     "youtube": "https://www.youtube.com/results?search_query=Skinny+Puppy+-+Dig+It+official+audio"
   },
   {
     "title": "Phil Collins - One More Night",
-    "source": "/Users/cemergin/Desktop/Pikant/Phil Collins - One More Night (Drum Pattern No. 53).pdf",
     "bpm": "68.2",
-    "pages": 2,
     "focus": "Pulse and phrasing",
     "prompt": "Echo one role for a full repeat before looking at the grid. Rebuild the opening phrase and compare its last beat with the recording.",
-    "audio": "/Users/cemergin/Desktop/Pikant/Phil Collins - One More Night (Drum Pattern No. 53).mp3",
     "youtube": "https://www.youtube.com/results?search_query=Phil+Collins+-+One+More+Night+official+audio"
   },
   {
     "title": "Mantronix - In Full Effect",
-    "source": "/Users/cemergin/Desktop/Pikant/Mantronix - In Full Effect (Drum Pattern No. 56).pdf",
     "bpm": "95.7",
-    "pages": 6,
     "focus": "Articulation",
     "prompt": "Echo the active strokes and listen through their tails. Rebuild the attacks, then change one hit’s length, level, or cutoff.",
-    "audio": null,
     "youtube": "https://www.youtube.com/results?search_query=Mantronix+-+In+Full+Effect+official+audio"
   },
   {
     "title": "tom_atom - Dusky Sky",
-    "source": "/Users/cemergin/Desktop/Pikant/tom_atom - Dusky Sky (Drum Pattern No. 60).pdf",
     "bpm": "122.66",
-    "pages": 9,
     "focus": "Arrangement",
     "prompt": "Hum the layer that continues through a transition. Rebuild the base, then perform one entrance or omission at the same point.",
-    "audio": "/Users/cemergin/Desktop/Pikant/tom_atom - Dusky Sky (Drum Pattern No. 60, Parts 1A-3D).mp3",
     "youtube": "https://www.youtube.com/results?search_query=tom_atom+-+Dusky+Sky+official+audio"
   },
   {
     "title": "Nine Inch Nails - Only",
-    "source": "/Users/cemergin/Desktop/Pikant/Nine Inch Nails - Only (Drum Pattern No. 63).pdf",
     "bpm": "112",
-    "pages": 3,
     "focus": "Timing",
     "prompt": "Echo the timing of one repeating voice. Rebuild it on a straight grid first, then correct one placement that you can hear.",
-    "audio": "/Users/cemergin/Desktop/Pikant/Nine Inch Nails - Only (Drum Pattern No. 63).mp3",
     "youtube": "https://www.youtube.com/results?search_query=Nine+Inch+Nails+-+Only+official+audio"
   },
   {
     "title": "The Cars - I'm Not The One",
-    "source": "/Users/cemergin/Desktop/Pikant/The Cars - I'm Not The One (Drum Pattern No. 66).pdf",
     "bpm": "79.1",
-    "pages": 2,
     "focus": "Articulation",
     "prompt": "Learn the continuous closed hat and the separate open/closed response by ear. Put them on two pads, then compare the length of the open and partly closed attacks.",
-    "audio": "/Users/cemergin/Desktop/Pikant/The Cars - I'm Not the One (Drum Pattern No. 66).mp3",
     "youtube": "https://www.youtube.com/results?search_query=The+Cars+-+I%27m+Not+The+One+official+audio"
   },
   {
     "title": "Deltron 3030 - Mastermind",
-    "source": "/Users/cemergin/Desktop/Pikant/Deltron 3030 - Mastermind (Drum Pattern No. 67).pdf",
     "bpm": "94",
-    "pages": 4,
     "focus": "Sound and effects",
     "prompt": "Tap the dry attacks first. Rebuild one lane and bring in its other layer or effect one change at a time.",
-    "audio": "/Users/cemergin/Desktop/Pikant/Deltron 3030 - Mastermind (Drum Pattern No. 67, Part 1-6 Humanized).mp3",
     "youtube": "https://www.youtube.com/results?search_query=Deltron+3030+-+Mastermind+official+audio"
   },
   {
     "title": "Thom Yorke - Cymbal Rush (Live 909 Version)",
-    "source": "/Users/cemergin/Desktop/Pikant/Thom Yorke - Cymbal Rush (Live 909 Version) (Drum Pattern No. 69).pdf",
     "bpm": "135.4",
-    "pages": 1,
     "focus": "Arrangement",
     "prompt": "Start by reproducing only the live 909 kick. Add hats, rim, and snare by ear, then compare your order and the snare’s decay change with the chart.",
-    "audio": null,
     "youtube": "https://www.youtube.com/results?search_query=Thom+Yorke+-+Cymbal+Rush+%28Live+909+Version%29+official+audio"
   },
   {
     "title": "Skinny Puppy - Smothered Hope",
-    "source": "/Users/cemergin/Desktop/Pikant/Skinny Puppy - Smothered Hope (Drum Pattern No. 70) (1).pdf",
     "bpm": "119.2",
-    "pages": 2,
     "focus": "Pulse and phrasing",
     "prompt": "Echo one role for a full repeat before looking at the grid. Rebuild the opening phrase and compare its last beat with the recording.",
-    "audio": "/Users/cemergin/Desktop/Pikant/Skinny Puppy - Smothered Hope (Drum Pattern No. 70) (1).mp3",
     "youtube": "https://www.youtube.com/results?search_query=Skinny+Puppy+-+Smothered+Hope+official+audio"
   },
   {
     "title": "Björk - Hunter",
-    "source": "/Users/cemergin/Desktop/Pikant/Björk - Hunter (Drum Pattern No. 73).pdf",
     "bpm": "160",
-    "pages": 9,
     "focus": "Articulation",
     "prompt": "Mark three audible dynamic levels, then rebuild one short fragment. Compare louder hits with a longer or noisier snare to hear the difference.",
-    "audio": "/Users/cemergin/Desktop/Pikant/Björk - Hunter (Drum Pattern No. 73).mp3",
     "youtube": "https://www.youtube.com/results?search_query=Bj%C3%B6rk+-+Hunter+official+audio"
   },
   {
     "title": "Stu Phillips - Knight Rider",
-    "source": "/Users/cemergin/Desktop/Pikant/Stu Phillips - Knight Rider (Drum Pattern No. 78).pdf",
     "bpm": "115",
-    "pages": 4,
     "focus": "Articulation",
     "prompt": "Recreate the theme’s accent hierarchy with three velocity levels and check how a global accent plus an individual accent can be written as one control.",
-    "audio": "/Users/cemergin/Desktop/Pikant/Stu Phillips - Knight Rider (Drum Pattern No. 78).mp3",
     "youtube": "https://www.youtube.com/results?search_query=Stu+Phillips+-+Knight+Rider+official+audio"
   },
   {
     "title": "Kraftwerk - The Model",
-    "source": "/Users/cemergin/Desktop/Pikant/Kraftwerk - The Model (Drum Pattern No. 84).pdf",
     "bpm": "124",
-    "pages": 1,
     "focus": "Pulse and phrasing",
     "prompt": "Echo one role for a full repeat before looking at the grid. Rebuild the opening phrase and compare its last beat with the recording.",
-    "audio": "/Users/cemergin/Desktop/Pikant/Kraftwerk - The Model (Drum Pattern No. 84).mp3",
     "youtube": "https://www.youtube.com/results?search_query=Kraftwerk+-+The+Model+official+audio"
   },
   {
     "title": "Kraftwerk - The Robots",
-    "source": "/Users/cemergin/Desktop/Pikant/Kraftwerk - The Robots (Drum Pattern No. 86).pdf",
     "bpm": "115",
-    "pages": 1,
     "focus": "Pulse and phrasing",
     "prompt": "Echo one role for a full repeat before looking at the grid. Rebuild the opening phrase and compare its last beat with the recording.",
-    "audio": "/Users/cemergin/Desktop/Pikant/Kraftwerk - The Robots (Drum Pattern No. 86).mp3",
     "youtube": "https://www.youtube.com/results?search_query=Kraftwerk+-+The+Robots+official+audio"
   },
   {
     "title": "Four Tet - Love Cry",
-    "source": "/Users/cemergin/Desktop/Pikant/Four Tet - Love Cry (Drum Pattern No. 88).pdf",
     "bpm": "116",
-    "pages": 1,
     "focus": "Sound and effects",
     "prompt": "Listen for the three apparent rimshot pitches. Rebuild the placements with one sample at a fixed level and tune the notes individually.",
-    "audio": "/Users/cemergin/Desktop/Pikant/Four Tet - Love Cry (Drum Pattern No. 88).mp3",
     "youtube": "https://www.youtube.com/results?search_query=Four+Tet+-+Love+Cry+official+audio"
   },
   {
     "title": "Devo - Big Mess",
-    "source": "/Users/cemergin/Desktop/Pikant/Devo - Big Mess  (Drum Pattern No. 91).pdf",
     "bpm": "164",
-    "pages": 6,
     "focus": "Pulse and phrasing",
     "prompt": "Echo one role for a full repeat before looking at the grid. Rebuild the opening phrase and compare its last beat with the recording.",
-    "audio": "/Users/cemergin/Desktop/Pikant/Devo - Big Mess  (Drum Pattern No. 91).mp3",
     "youtube": "https://www.youtube.com/results?search_query=Devo+-+Big+Mess+official+audio"
   },
   {
     "title": "Kimbra - Cameo Lover",
-    "source": "/Users/cemergin/Desktop/Pikant/Kimbra - Cameo Lover (Drum Pattern No. 97).pdf",
     "bpm": "127",
-    "pages": 3,
     "focus": "Sound and effects",
     "prompt": "Tap the dry attacks first. Rebuild one lane and bring in its other layer or effect one change at a time.",
-    "audio": "/Users/cemergin/Desktop/Pikant/Kimbra - Cameo Lover (Drum Pattern No. 97).mp3",
     "youtube": "https://www.youtube.com/results?search_query=Kimbra+-+Cameo+Lover+official+audio"
   },
   {
     "title": "Daft Punk - Technologic",
-    "source": "/Users/cemergin/Desktop/Pikant/Daft Punk - Technologic (Drum Pattern No. 100).pdf",
     "bpm": "127.5",
-    "pages": 1,
     "focus": "Pulse and phrasing",
     "prompt": "Echo one role for a full repeat before looking at the grid. Rebuild the opening phrase and compare its last beat with the recording.",
-    "audio": "/Users/cemergin/Desktop/Pikant/Daft Punk - Technologic (Drum Pattern No. 100).mp3",
     "youtube": "https://www.youtube.com/results?search_query=Daft+Punk+-+Technologic+official+audio"
   },
   {
     "title": "Daft Punk - Aerodynamic",
-    "source": "/Users/cemergin/Desktop/Pikant/Daft Punk - Aerodynamic (Drum Pattern No. 106).pdf",
     "bpm": "122.9",
-    "pages": 3,
     "focus": "Sound and effects",
     "prompt": "Tap the dry attacks first. Rebuild one lane and bring in its other layer or effect one change at a time.",
-    "audio": "/Users/cemergin/Desktop/Pikant/Daft Punk - Aerodynamic (Drum Pattern No. 106).mp3",
     "youtube": "https://www.youtube.com/results?search_query=Daft+Punk+-+Aerodynamic+official+audio"
   },
   {
     "title": "Daft Punk - Digital Love",
-    "source": "/Users/cemergin/Desktop/Pikant/Daft Punk - Digital Love (Drum Pattern No. 107).pdf",
     "bpm": "124.7",
-    "pages": 2,
     "focus": "Arrangement",
     "prompt": "Find the transition between acoustic drums and the DMX-style part. Keep time through the switch and build the tambourine into one section after the drum layer is in place.",
-    "audio": "/Users/cemergin/Desktop/Pikant/Daft Punk - Digital Love (Drum Pattern No. 107).mp3",
     "youtube": "https://www.youtube.com/results?search_query=Daft+Punk+-+Digital+Love+official+audio"
   },
   {
     "title": "New Order - True Faith",
-    "source": "/Users/cemergin/Desktop/Pikant/New Order - True Faith (Drum Pattern No. 113).pdf",
     "bpm": "117.25",
-    "pages": 5,
     "focus": "Articulation",
     "prompt": "Find the longer, brighter hat that rings through other hat hits. Build a short pass with both hats choking and another with the long voice independent.",
-    "audio": "/Users/cemergin/Desktop/Pikant/New Order - True Faith (Drum Pattern No. 113).mp3",
     "youtube": "https://www.youtube.com/results?search_query=New+Order+-+True+Faith+official+audio"
   },
   {
     "title": "Soft Cell - Tainted Love",
-    "source": "/Users/cemergin/Desktop/Pikant/Soft Cell - Tainted Love (Drum Pattern No. 117).pdf",
     "bpm": "72.3",
-    "pages": 4,
     "focus": "Timing",
     "prompt": "Echo the timing of one repeating voice. Rebuild it on a straight grid first, then correct one placement that you can hear.",
-    "audio": "/Users/cemergin/Desktop/Pikant/Soft Cell - Tainted Love (Drum Pattern No. 117).mp3",
     "youtube": "https://www.youtube.com/results?search_query=Soft+Cell+-+Tainted+Love+official+audio"
   },
   {
     "title": "The Beach Boys - Do It Again, Air - Remember",
-    "source": "/Users/cemergin/Desktop/Pikant/The Beach Boys - Do It Again, Air - Remember (Drum Pattern No. 120).pdf",
     "bpm": "117",
-    "pages": 1,
     "focus": "Timing",
     "prompt": "Echo the timing of one repeating voice. Rebuild it on a straight grid first, then correct one placement that you can hear.",
-    "audio": "/Users/cemergin/Desktop/Pikant/The Beach Boys - Do It Again, Air - Remember (Drum Pattern No. 120).mp3",
     "youtube": "https://www.youtube.com/results?search_query=The+Beach+Boys+-+Do+It+Again%2C+Air+-+Remember+official+audio"
   },
   {
     "title": "Depeche Mode - Just Can't Get Enough",
-    "source": "/Users/cemergin/Desktop/Pikant/Depeche Mode - Just Can't Get Enough (Drum Pattern No. 129).pdf",
     "bpm": "128.1",
-    "pages": 2,
     "focus": "Arrangement",
     "prompt": "Hum the layer that continues through a transition. Rebuild the base, then perform one entrance or omission at the same point.",
-    "audio": "/Users/cemergin/Desktop/Pikant/Depeche Mode - Just Can't Get Enough (Drum Pattern No. 129).mp3",
     "youtube": "https://www.youtube.com/results?search_query=Depeche+Mode+-+Just+Can%27t+Get+Enough+official+audio"
   },
   {
     "title": "Kraftwerk - The Man Machine",
-    "source": "/Users/cemergin/Desktop/Pikant/Kraftwerk - The Man Machine (Drum Pattern No. 130).pdf",
     "bpm": "89.5",
-    "pages": 1,
     "focus": "Timing",
     "prompt": "Echo the timing of one repeating voice. Rebuild it on a straight grid first, then correct one placement that you can hear.",
-    "audio": "/Users/cemergin/Desktop/Pikant/Kraftwerk - The Man Machine (Drum Pattern No. 130).mp3",
     "youtube": "https://www.youtube.com/results?search_query=Kraftwerk+-+The+Man+Machine+official+audio"
   },
   {
     "title": "Depeche Mode - Enjoy the Silence",
-    "source": "/Users/cemergin/Desktop/Pikant/Depeche Mode - Enjoy the Silence (Drum Pattern No. 131).pdf",
     "bpm": "112.9",
-    "pages": 3,
     "focus": "Arrangement",
     "prompt": "Hum the layer that continues through a transition. Rebuild the base, then perform one entrance or omission at the same point.",
-    "audio": "/Users/cemergin/Desktop/Pikant/Depeche Mode - Enjoy the Silence (Drum Pattern No. 131).mp3",
     "youtube": "https://www.youtube.com/results?search_query=Depeche+Mode+-+Enjoy+the+Silence+official+audio"
   },
   {
     "title": "Róisín Murphy - Overpowered",
-    "source": "/Users/cemergin/Desktop/Pikant/Róisín Murphy - Overpowered (Drum Pattern No. 137).pdf",
     "bpm": "117",
-    "pages": 1,
     "focus": "Pulse and phrasing",
     "prompt": "Echo one role for a full repeat before looking at the grid. Rebuild the opening phrase and compare its last beat with the recording.",
-    "audio": "/Users/cemergin/Desktop/Pikant/Róisín Murphy - Overpowered (Drum Pattern No. 137).mp3",
     "youtube": "https://www.youtube.com/results?search_query=R%C3%B3is%C3%ADn+Murphy+-+Overpowered+official+audio"
   },
   {
     "title": "hubbabubbaklubb - Mopedbart",
-    "source": "/Users/cemergin/Desktop/Pikant/hubbabubbaklubb - Mopedbart (Drum Pattern No. 139).pdf",
     "bpm": "108.1",
-    "pages": 2,
     "focus": "Timing",
     "prompt": "Echo the timing of one repeating voice. Rebuild it on a straight grid first, then correct one placement that you can hear.",
-    "audio": null,
     "youtube": "https://www.youtube.com/results?search_query=hubbabubbaklubb+-+Mopedbart+official+audio"
   },
   {
     "title": "Captain Sky - Super Sporm",
-    "source": "/Users/cemergin/Desktop/Pikant/Captain Sky - Super Sporm (Drum Pattern No. 143).pdf",
     "bpm": "115.5",
-    "pages": 2,
     "focus": "Pulse and phrasing",
     "prompt": "Echo one role for a full repeat before looking at the grid. Rebuild the opening phrase and compare its last beat with the recording.",
-    "audio": "/Users/cemergin/Desktop/Pikant/Captain Sky - Super Sporm (Drum Pattern No. 143).mp3",
     "youtube": "https://www.youtube.com/results?search_query=Captain+Sky+-+Super+Sporm+official+audio"
   },
   {
     "title": "Cliff Richard & The Shadows - Do You Wanna Dance",
-    "source": "/Users/cemergin/Desktop/Pikant/Cliff Richard & The Shadows - Do You Wanna Dance (Drum Pattern No. 144).pdf",
     "bpm": "169.4",
-    "pages": 1,
     "focus": "Arrangement",
     "prompt": "Hum the layer that continues through a transition. Rebuild the base, then perform one entrance or omission at the same point.",
-    "audio": "/Users/cemergin/Desktop/Pikant/Cliff Richard & The Shadows - Do You Wanna Dance (Drum Pattern No. 144).mp3",
     "youtube": "https://www.youtube.com/results?search_query=Cliff+Richard+%26+The+Shadows+-+Do+You+Wanna+Dance+official+audio"
   },
   {
     "title": "Radiohead - Burn the Witch",
-    "source": "/Users/cemergin/Desktop/Pikant/Radiohead - Burn the Witch (Drum Pattern No. 145).pdf",
     "bpm": "148.9",
-    "pages": 2,
     "focus": "Timing",
     "prompt": "Echo the timing of one repeating voice. Rebuild it on a straight grid first, then correct one placement that you can hear.",
-    "audio": "/Users/cemergin/Desktop/Pikant/Radiohead - Burn the Witch (Drum Pattern No. 145).mp3",
     "youtube": "https://www.youtube.com/results?search_query=Radiohead+-+Burn+the+Witch+official+audio"
   },
   {
     "title": "Radiohead - Kid A",
-    "source": "/Users/cemergin/Desktop/Pikant/Radiohead - Kid A (Drum Pattern No. 147).pdf",
     "bpm": "112.9",
-    "pages": 4,
     "focus": "Timing",
     "prompt": "Echo a short electronic drum phrase and then a short acoustic phrase. Compare what changes about the swing and which of the two low drum attacks carries the longer tail.",
-    "audio": null,
     "youtube": "https://www.youtube.com/results?search_query=Radiohead+-+Kid+A+official+audio"
   },
   {
     "title": "Gorillaz - Kids With Guns",
-    "source": "/Users/cemergin/Desktop/Pikant/Gorillaz - Kids With Guns (Drum Pattern No. 149).pdf",
     "bpm": "106.3",
-    "pages": 10,
     "focus": "Timing",
     "prompt": "Echo the timing of one repeating voice. Rebuild it on a straight grid first, then correct one placement that you can hear.",
-    "audio": "/Users/cemergin/Desktop/Pikant/Gorillaz - Kids With Guns (Drum Pattern No. 149).mp3",
     "youtube": "https://www.youtube.com/results?search_query=Gorillaz+-+Kids+With+Guns+official+audio"
   },
   {
     "title": "Nine Inch Nails - Only",
-    "source": "/Users/cemergin/Desktop/Pikant/Nine Inch Nails - Only (Drum Pattern No. 152).pdf",
     "bpm": "112.1",
-    "pages": 2,
     "focus": "Articulation",
     "prompt": "Echo the active strokes and listen through their tails. Rebuild the attacks, then change one hit’s length, level, or cutoff.",
-    "audio": "/Users/cemergin/Desktop/Pikant/Nine Inch Nails - Only (Drum Pattern No. 152).mp3",
     "youtube": "https://www.youtube.com/results?search_query=Nine+Inch+Nails+-+Only+official+audio"
   },
   {
     "title": "Rick Astley - Never Gonna Give You Up",
-    "source": "/Users/cemergin/Desktop/Pikant/Rick Astley - Never Gonna Give You Up (Drum Pattern No. 162).pdf",
     "bpm": "113.4",
-    "pages": 5,
     "focus": "Sound and effects",
     "prompt": "Tap the dry attacks first. Rebuild one lane and bring in its other layer or effect one change at a time.",
-    "audio": "/Users/cemergin/Desktop/Pikant/Rick Astley - Never Gonna Give You Up (Drum Pattern No. 162).mp3",
     "youtube": "https://www.youtube.com/results?search_query=Rick+Astley+-+Never+Gonna+Give+You+Up+official+audio"
   },
   {
     "title": "Plastics - Delicious",
-    "source": "/Users/cemergin/Desktop/Pikant/Plastics - Delicious (Drum Pattern No. 163).pdf",
     "bpm": "124.3",
-    "pages": 11,
     "focus": "Pulse and phrasing",
     "prompt": "Echo one role for a full repeat before looking at the grid. Rebuild the opening phrase and compare its last beat with the recording.",
-    "audio": "/Users/cemergin/Desktop/Pikant/Plastics - Delicious (Drum Pattern No. 163).mp3",
     "youtube": "https://www.youtube.com/results?search_query=Plastics+-+Delicious+official+audio"
   },
   {
     "title": "Gorillaz - Dirty Harry",
-    "source": "/Users/cemergin/Desktop/Pikant/Gorillaz - Dirty Harry (Drum Pattern No. 166).pdf",
     "bpm": "96.2",
-    "pages": 16,
     "focus": "Sound and effects",
     "prompt": "Echo the snare fill and match its changing pitch contour. Bring the crowd clap up under the main clap and compare the entrance with an abrupt mute change.",
-    "audio": "/Users/cemergin/Desktop/Pikant/Gorillaz - Dirty Harry (Drum Pattern No. 166).mp3",
     "youtube": "https://www.youtube.com/results?search_query=Gorillaz+-+Dirty+Harry+official+audio"
   },
   {
     "title": "Gorillaz - O Green World",
-    "source": "/Users/cemergin/Desktop/Pikant/Gorillaz - O Green World (Drum Pattern No. 168).pdf",
     "bpm": "122.6",
-    "pages": 6,
     "focus": "Timing",
     "prompt": "Capture the spacing and length of a fast noise fragment. Compare a grid using short explicit notes at 2X to a printed clip you can launch at the same place.",
-    "audio": "/Users/cemergin/Desktop/Pikant/Gorillaz - O Green World (Drum Pattern No. 168, example arrangement).mp3",
     "youtube": "https://www.youtube.com/results?search_query=Gorillaz+-+O+Green+World+official+audio"
   },
   {
     "title": "Ray Parker Jr. - Ghostbusters",
-    "source": "/Users/cemergin/Desktop/Pikant/Ray Parker Jr. - Ghostbusters (Drum Pattern No. 174).pdf",
     "bpm": "115",
-    "pages": 10,
     "focus": "Sound and effects",
     "prompt": "Tap the dry attacks first. Rebuild one lane and bring in its other layer or effect one change at a time.",
-    "audio": "/Users/cemergin/Desktop/Pikant/Ray Parker Jr. - Ghostbusters (Drum Pattern No. 174).mp3",
     "youtube": "https://www.youtube.com/results?search_query=Ray+Parker+Jr.+-+Ghostbusters+official+audio"
   },
   {
     "title": "The Human League - Don't You Want Me",
-    "source": "/Users/cemergin/Desktop/Pikant/The Human League - Don't You Want Me (Drum Pattern No. 177).pdf",
     "bpm": "117.5",
-    "pages": 6,
     "focus": "Pulse and phrasing",
     "prompt": "Echo one role for a full repeat before looking at the grid. Rebuild the opening phrase and compare its last beat with the recording.",
-    "audio": "/Users/cemergin/Desktop/Pikant/The Human League - Don't You Want Me (Drum Pattern No. 177).mp3",
     "youtube": "https://www.youtube.com/results?search_query=The+Human+League+-+Don%27t+You+Want+Me+official+audio"
   },
   {
     "title": "Yellow Magic Orchestra - Rydeen",
-    "source": "/Users/cemergin/Desktop/Pikant/Yellow Magic Orchestra - Rydeen (Drum Pattern No. 179).pdf",
     "bpm": "142.9",
-    "pages": 4,
     "focus": "Sound and effects",
     "prompt": "Keep the electronic pulse while echoing one acoustic kick/snare figuration. A/B the stack with the acoustic layer held out and check the effect of the slight flam.",
-    "audio": "/Users/cemergin/Desktop/Pikant/Yellow Magic Orchestra - Rydeen (Drum Pattern No. 179).mp3",
     "youtube": "https://www.youtube.com/results?search_query=Yellow+Magic+Orchestra+-+Rydeen+official+audio"
   },
   {
     "title": "Alexander Robotnick - Problèmes D'Amour",
-    "source": "/Users/cemergin/Desktop/Pikant/Alexander Robotnick - Problèmes D'Amour (Drum Pattern).pdf",
     "bpm": "120.8",
-    "pages": 5,
     "focus": "Sound and effects",
     "prompt": "Tap the dry attacks first. Rebuild one lane and bring in its other layer or effect one change at a time.",
-    "audio": "/Users/cemergin/Desktop/Pikant/Alexander Robotnick - Problèmes D'Amour (Drum Pattern).mp3",
     "youtube": "https://www.youtube.com/results?search_query=Alexander+Robotnick+-+Probl%C3%A8mes+D%27Amour+official+audio"
   },
   {
     "title": "Daniel Bell - Rhodes 2",
-    "source": "/Users/cemergin/Desktop/Pikant/Daniel Bell - Rhodes 2 (Drum Pattern).pdf",
     "bpm": "126",
-    "pages": 3,
     "focus": "Timing",
     "prompt": "Echo one swung Rim or hat figure while tapping quarters. Enter explicit triplet positions, then recreate the placement by ear using your hardware’s swing scale.",
-    "audio": "/Users/cemergin/Desktop/Pikant/Daniel Bell - Rhodes 2 (Drum Pattern).mp3",
     "youtube": "https://www.youtube.com/results?search_query=Daniel+Bell+-+Rhodes+2+official+audio"
   },
   {
     "title": "Die Fantastischen Vier - Die Da",
-    "source": "/Users/cemergin/Desktop/Pikant/Die Fantastischen Vier - Die Da (Drum Pattern).pdf",
     "bpm": "97.84",
-    "pages": 2,
     "focus": "Timing",
     "prompt": "Echo the timing of one repeating voice. Rebuild it on a straight grid first, then correct one placement that you can hear.",
-    "audio": "/Users/cemergin/Desktop/Pikant/Die Fantastischen Vier - Die Da (Drum Pattern).mp3",
     "youtube": "https://www.youtube.com/results?search_query=Die+Fantastischen+Vier+-+Die+Da+official+audio"
   },
   {
     "title": "Eminem - Fall",
-    "source": "/Users/cemergin/Desktop/Pikant/Eminem - Fall (Drum Pattern).pdf",
     "bpm": "91.42",
-    "pages": 6,
     "focus": "Arrangement",
     "prompt": "Hum the layer that continues through a transition. Rebuild the base, then perform one entrance or omission at the same point.",
-    "audio": "/Users/cemergin/Desktop/Pikant/Eminem - Fall (Drum Pattern).mp3",
     "youtube": "https://www.youtube.com/results?search_query=Eminem+-+Fall+official+audio"
   },
   {
     "title": "Every Eurodance Song Ever",
-    "source": "/Users/cemergin/Desktop/Pikant/Every Eurodance Song Ever (Drum Pattern).pdf",
     "bpm": "150",
-    "pages": 5,
     "focus": "Pulse and phrasing",
     "prompt": "Echo one role for a full repeat before looking at the grid. Rebuild the opening phrase and compare its last beat with the recording.",
-    "audio": "/Users/cemergin/Desktop/Pikant/Every Eurodance Song Ever (Drum Pattern).mp3",
     "youtube": "https://www.youtube.com/results?search_query=Every+Eurodance+Song+Ever+official+audio"
   },
   {
     "title": "Her's - Cool With You",
-    "source": "/Users/cemergin/Desktop/Pikant/Her's - Cool With You (Drum Pattern).pdf",
     "bpm": "68.2",
-    "pages": 2,
     "focus": "Pulse and phrasing",
     "prompt": "Echo one role for a full repeat before looking at the grid. Rebuild the opening phrase and compare its last beat with the recording.",
-    "audio": "/Users/cemergin/Desktop/Pikant/Her's - Cool With You (Drum Pattern).mp3",
     "youtube": "https://www.youtube.com/results?search_query=Her%27s+-+Cool+With+You+official+audio"
   },
   {
     "title": "Justice - On'n'On",
-    "source": "/Users/cemergin/Desktop/Pikant/Justice - On'n'On (Drum Pattern).pdf",
     "bpm": "92",
-    "pages": 10,
     "focus": "Articulation",
     "prompt": "Echo the active strokes and listen through their tails. Rebuild the attacks, then change one hit’s length, level, or cutoff.",
-    "audio": "/Users/cemergin/Desktop/Pikant/Justice - On'n'On (Drum Pattern).mp3",
     "youtube": "https://www.youtube.com/results?search_query=Justice+-+On%27n%27On+official+audio"
   },
   {
     "title": "Phil Collins - Don't Lose My Number",
-    "source": "/Users/cemergin/Desktop/Pikant/Phil Collins - Don't Lose My Number (Drum Pattern).pdf",
     "bpm": "162",
-    "pages": 1,
     "focus": "Sound and effects",
     "prompt": "Count the loop at the chart’s eighth-note step scale. Echo the dry Linn-style attacks, then audition how much gated reverb changes their prominence.",
-    "audio": "/Users/cemergin/Desktop/Pikant/Phil Collins - Don't Lose My Number (Drum Pattern).mp3",
     "youtube": "https://www.youtube.com/results?search_query=Phil+Collins+-+Don%27t+Lose+My+Number+official+audio"
   },
   {
     "title": "Queen - Radio GaGa",
-    "source": "/Users/cemergin/Desktop/Pikant/Queen - Radio GaGa (Drum Pattern).pdf",
     "bpm": "112.4",
-    "pages": 3,
     "focus": "Sound and effects",
     "prompt": "Tap the dry attacks first. Rebuild one lane and bring in its other layer or effect one change at a time.",
-    "audio": "/Users/cemergin/Desktop/Pikant/Queen - Radio GaGa (Drum Pattern).mp3",
     "youtube": "https://www.youtube.com/results?search_query=Queen+-+Radio+GaGa+official+audio"
   },
   {
     "title": "Starcadian - HE^RT",
-    "source": "/Users/cemergin/Desktop/Pikant/Starcadian - HE^RT (Drum Pattern).pdf",
     "bpm": "95",
-    "pages": 8,
     "focus": "Arrangement",
     "prompt": "Hum the layer that continues through a transition. Rebuild the base, then perform one entrance or omission at the same point.",
-    "audio": null,
     "youtube": "https://www.youtube.com/results?search_query=Starcadian+-+HE%5ERT+official+audio"
   },
   {
     "title": "Stevie Wonder - Part Time Lover",
-    "source": "/Users/cemergin/Desktop/Pikant/Stevie Wonder - Part Time Lover (Drum Pattern).pdf",
     "bpm": "87.3",
-    "pages": 18,
     "focus": "Timing",
     "prompt": "Translate the 1/16-triplet feel to an appropriate tempo multiplier or triplet grid. Rebuild the selected Linn-style beat and compare the early pass with and without the cymbal.",
-    "audio": "/Users/cemergin/Desktop/Pikant/Stevie Wonder - Part Time Lover (Drum Pattern 1).mp3",
     "youtube": "https://www.youtube.com/results?search_query=Stevie+Wonder+-+Part+Time+Lover+official+audio"
   },
   {
     "title": "The Egyptian Lover - Egypt, Egypt",
-    "source": "/Users/cemergin/Desktop/Pikant/The Egyptian Lover - Egypt, Egypt (Drum Pattern).pdf",
     "bpm": "127",
-    "pages": 7,
     "focus": "Sound and effects",
     "prompt": "Listen for the 808 sync click as a musical voice. Reproduce its timing with a dry click on its own pad, and compare how it reads when replaced by a rim or a hat.",
-    "audio": "/Users/cemergin/Desktop/Pikant/The Egyptian Lover - Egypt, Egypt (Drum Pattern).mp3",
     "youtube": "https://www.youtube.com/results?search_query=The+Egyptian+Lover+-+Egypt%2C+Egypt+official+audio"
   },
   {
     "title": "The Weeknd - Blinding Lights",
-    "source": "/Users/cemergin/Desktop/Pikant/The Weeknd - Blinding Lights (Drum Pattern).pdf",
     "bpm": "171",
-    "pages": 5,
     "focus": "Pulse and phrasing",
     "prompt": "Echo one role for a full repeat before looking at the grid. Rebuild the opening phrase and compare its last beat with the recording.",
-    "audio": "/Users/cemergin/Desktop/Pikant/The Weeknd - Blinding Lights (Drum Pattern).mp3",
     "youtube": "https://www.youtube.com/results?search_query=The+Weeknd+-+Blinding+Lights+official+audio"
   }
 ]

@@ -4,12 +4,12 @@
 
 ## Listen and transcribe
 
-- **Carnatic solkattu and khanda chapu.** Mark a cycle with the hand and speak a short lesson from David Nelson. Compare a syllable grouping with the BeatForge `khanda-chapu` sketch after checking the counting conventions. [Solkattu lessons](https://www.weslpress.org/9780819574480/solkattu-manual/) · [BeatForge India studies](/Users/cemergin/lab/beatforge/app/src/patterns/seed/india.json)
-- **Aphex Twin, “minipops 67” and “1st 44.”** Hear one long or short decay as an accent, then follow the velocity contour of a fast hat burst. [Pikant No. 111](</Users/cemergin/Desktop/Pikant/Aphex Twin - minipops 67 (Drum Pattern No. 111).pdf>) · [Pikant No. 112](</Users/cemergin/Desktop/Pikant/Aphex Twin - 1st 44 (Drum Pattern No. 112).pdf>)
+- **Carnatic solkattu and khanda chapu.** Mark a cycle with the hand and speak a short lesson from David Nelson. Compare a syllable grouping with the BeatForge `khanda-chapu` sketch after checking the counting conventions. [Solkattu lessons](https://www.weslpress.org/9780819574480/solkattu-manual/) · [BeatForge India studies](https://github.com/cemergin/beatforge/blob/main/app/src/patterns/seed/india.json)
+- **Aphex Twin, “minipops 67” and “1st 44.”** Hear one long or short decay as an accent, then follow the velocity contour of a fast hat burst.
 
 Take a short spoken lesson from David Nelson, mark the cycle by hand, and say the figure while keeping the hands steady. In “minipops 67” listen to the way a longer or shorter tail emphasizes a note. In “1st 44,” track the rising and falling apparent energy of a fast hat burst through the chart and recording.
 
-Use the [Pikant legend](../practice/pikant-legend.md) to read the source chart. Write a short first pass before opening it. Note the part, first hit you could follow, and any symbol that changes your interpretation.
+Write a short first pass by ear before checking the worked grid. Note the part, the first hit you could follow, and any detail that changes your interpretation.
 
 ## Program the practice loop
 

@@ -4,12 +4,12 @@
 
 ## Listen and transcribe
 
-- **The 3+3+2 tresillo family.** From Cuban habanera and West African timelines to Jamaican dancehall, reggaetón, Brazilian baile funk, and modern Afrobeats, the `3+3+2` grouping (`E(3,8)` in Euclidean notation) is one of the most widely traveled rhythmic cells on earth. Rehearse `reggaeton-dembow`, `baile-funk-tamborzao`, and `amapiano-groove` in the drum machine, and notice how the same three-attack skeleton shifts feel depending on which voice carries it. [Tresillo rhythm overview](https://en.wikipedia.org/wiki/Tresillo_(rhythm)) · [Godfried Toussaint, *The Euclidean Algorithm Generates Traditional Musical Rhythms* (PDF)](https://www.bridgesmathart.org/2005/bridges2005-47.pdf) · [BeatForge Caribbean studies](/Users/cemergin/lab/beatforge/app/src/patterns/seed/caribbean.json)
-- **Marvin Gaye, “Sexual Healing.”** Study how a sparse Roland TR-808 clave, rim, and kick carve out a hypnotic tresillo-inflected pocket without ever rushing the tempo. [Pikant No. 35](</Users/cemergin/Desktop/Pikant/Marvin Gaye - Sexual Healing (Drum Pattern No. 35).pdf>) · [Pikant practice audio](</Users/cemergin/Desktop/Pikant/Marvin Gaye - Sexual Healing (Drum Pattern No. 35).mp3>) · [Recording](https://www.youtube.com/watch?v=rjlSiASsUIs)
+- **The 3+3+2 tresillo family.** From Cuban habanera and West African timelines to Jamaican dancehall, reggaetón, Brazilian baile funk, and modern Afrobeats, the `3+3+2` grouping (`E(3,8)` in Euclidean notation) is one of the most widely traveled rhythmic cells on earth. Rehearse `reggaeton-dembow`, `baile-funk-tamborzao`, and `amapiano-groove` in the drum machine, and notice how the same three-attack skeleton shifts feel depending on which voice carries it. [Tresillo rhythm overview](https://en.wikipedia.org/wiki/Tresillo_(rhythm)) · [Godfried Toussaint, *The Euclidean Algorithm Generates Traditional Musical Rhythms* (PDF)](https://www.bridgesmathart.org/2005/bridges2005-47.pdf) · [BeatForge Caribbean studies](https://github.com/cemergin/beatforge/blob/main/app/src/patterns/seed/caribbean.json)
+- **Marvin Gaye, “Sexual Healing.”** Study how a sparse Roland TR-808 clave, rim, and kick carve out a hypnotic tresillo-inflected pocket without ever rushing the tempo. [Recording](https://www.youtube.com/watch?v=rjlSiASsUIs)
 
 Tap a steady four-on-the-floor quarter note with your foot while clapping `1 · · 4 · · 7 ·` across every eight steps (`1, 4, 7` and `9, 12, 15` in a 16-step bar). Compare `reggaeton-dembow` (where the snare answers the kick on `4, 7, 12, 15`) with `baile-funk-tamborzao` (where the low tom/kick drives the 3+3+2 contour).
 
-Use the [Pikant legend](../practice/pikant-legend.md) when checking Marvin Gaye’s 808 chart. Notice how little is actually playing on beats 2 and 4 compared to a standard rock backbeat.
+Write a short first pass by ear before checking the worked grid. Notice how little is actually playing on beats 2 and 4 in Marvin Gaye’s 808 groove compared to a standard rock backbeat.
 
 ## Program the practice loop
 

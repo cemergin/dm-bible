@@ -4,7 +4,7 @@ Copy this checklist for each lesson or [listen and rebuild session](listen-and-r
 
 - **Lesson and date**
 - **Recording, performer, version, and timestamp**
-- **Pikant chart part or BeatForge pattern**
+- **chart part or BeatForge pattern**
 - **Pulse and subdivision I could say or tap**
 - **Device and OS**
 - **Tempo and beat unit**

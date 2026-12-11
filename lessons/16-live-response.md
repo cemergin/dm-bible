@@ -4,12 +4,12 @@
 
 ## Listen and transcribe
 
-- **Afro-Puerto Rican bomba cuembé.** Study the dancer and lead drummer’s exchange in a credited bomba performance. Use `bomba-cuembe` to rehearse a supporting part while a second person cues changes. [Folkways bomba lesson](https://folkways.si.edu/bomba/music/tools-for-teaching/smithsonian) · [Los Pleneros de la 21 recordings](https://folkways.si.edu/los-pleneros-de-la-21/para-todos-ustedes/latin-world/music/album/smithsonian) · [BeatForge Caribbean studies](/Users/cemergin/lab/beatforge/app/src/patterns/seed/caribbean.json)
-- **Jeff Mills, “Exhibitionist Mix 3,”** with **Autechre, “Bike,”** as a contrasting arrangement study. Follow when Mills enters parts live, holds layers in reserve, and changes the pattern. Draw an entrance-and-exit map for Bike’s sections. [Mills Pikant chart](</Users/cemergin/Desktop/Pikant/Jeff Mills - Exhibitionist Mix 3 (Drum Pattern).pdf>) · [Autechre Pikant No. 165](</Users/cemergin/Desktop/Pikant/Autechre - Bike (Drum Pattern No. 165).pdf>)
+- **Afro-Puerto Rican bomba cuembé.** Study the dancer and lead drummer’s exchange in a credited bomba performance. Use `bomba-cuembe` to rehearse a supporting part while a second person cues changes. [Folkways bomba lesson](https://folkways.si.edu/bomba/music/tools-for-teaching/smithsonian) · [Los Pleneros de la 21 recordings](https://folkways.si.edu/los-pleneros-de-la-21/para-todos-ustedes/latin-world/music/album/smithsonian) · [BeatForge Caribbean studies](https://github.com/cemergin/beatforge/blob/main/app/src/patterns/seed/caribbean.json)
+- **Jeff Mills, “Exhibitionist Mix 3,”** with **Autechre, “Bike,”** as a contrasting arrangement study. Follow when Mills enters parts live, holds layers in reserve, and changes the pattern. Draw an entrance-and-exit map for Bike’s sections.
 
 Watch the dancer and lead drummer in a credited bomba example while clapping a recurring support part. In the Mills chart identify the layer that acts as his reference while he enters the next part. Look through “Bike” and mark two moments where a layer is introduced, replaced, or removed.
 
-Use the [Pikant legend](../practice/pikant-legend.md) to read the source chart. Write a short first pass before opening it. Note the part, first hit you could follow, and any symbol that changes your interpretation.
+Write a short first pass by ear before checking the worked grid. Note the part, the first hit you could follow, and any detail that changes your interpretation.
 
 ## Program the practice loop
 

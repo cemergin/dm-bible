@@ -4,12 +4,12 @@
 
 ## Listen and transcribe
 
-- **Ewe Atsiagbekor.** Keep the foot pulse while tracing one bell or supporting part. Use `agbekor` and the separate `hemiola-3-2` exercise to practice breaking the listening task into two voices. [Folkways performance and liner notes](https://folkways.si.edu/roots-of-black-music-in-america/african-american-music/album/smithsonian) · [BeatForge cross-rhythm exercises](/Users/cemergin/lab/beatforge/app/src/patterns/seed/exercise.json)
-- **Kraftwerk, “Numbers.”** Keep the kick and snare base recognizable across the hi-hat variations. [Pikant No. 142](</Users/cemergin/Desktop/Pikant/Kraftwerk - Numbers (Drum Pattern No. 142).pdf>)
+- **Ewe Atsiagbekor.** Keep the foot pulse while tracing one bell or supporting part. Use `agbekor` and the separate `hemiola-3-2` exercise to practice breaking the listening task into two voices. [Folkways performance and liner notes](https://folkways.si.edu/roots-of-black-music-in-america/african-american-music/album/smithsonian) · [BeatForge cross-rhythm exercises](https://github.com/cemergin/beatforge/blob/main/app/src/patterns/seed/exercise.json)
+- **Kraftwerk, “Numbers.”** Keep the kick and snare base recognizable across the hi-hat variations.
 
 Track your foot pulse through the Atsiagbekor recording before focusing on the bell or another named part. Treat the three-over-two grid below as a counting drill. In the Kraftwerk chart, find the repeated kick/snare base and two contrasting hat variations. Listen for the element that makes the groove identifiable through both.
 
-Use the [Pikant legend](../practice/pikant-legend.md) to read the source chart. Write a short first pass before opening it. Note the part, first hit you could follow, and any symbol that changes your interpretation.
+Write a short first pass by ear before checking the worked grid. Note the part, the first hit you could follow, and any detail that changes your interpretation.
 
 ## Program the practice loop
 

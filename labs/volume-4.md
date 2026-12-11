@@ -8,9 +8,7 @@ Machine character and live sequencing. Pick two studies for the volume assignmen
 
 ## 17. Afrika Bambaataa & the Soulsonic Force, “Planet Rock,” and Cybotron, “Clear,” alongside Missy Elliott, “Lose Control.”
 
-[Chapter 13](../lessons/13-layered-backbeat.md) · [Pikant legend](../practice/pikant-legend.md)
-
-**Pikant practice audio.** [Afrika Bambaataa & The Soulsonic Force - Planet Rock](</Users/cemergin/Desktop/Pikant/Afrika Bambaataa & The Soulsonic Force - Planet Rock (Drum Pattern No. 49).mp3>) · [Cybotron - Clear, Missy Elliott - Lose Control](</Users/cemergin/Desktop/Pikant/Cybotron - Clear, Missy Elliott - Lose Control (Drum Pattern No. 98).mp3>)
+[Chapter 13](../lessons/13-layered-backbeat.md)
 
 **Listen to the recording.** [Afrika Bambaataa & The Soulsonic Force - Planet Rock](https://www.youtube.com/watch?v=9J3lwZjHenA) · [Cybotron - Clear](https://www.youtube.com/watch?v=Bh9I5k8NeeE) · [Missy Elliott - Lose Control](https://www.youtube.com/watch?v=na7lIb09898)
 
@@ -21,7 +19,7 @@ Play the fragment back by voice or pads, then program a first take with the char
 <details>
 <summary>Open the chart after recording your first take</summary>
 
-**Source study.** Blend a clap and snare in the “Planet Rock” study and hear where they read as one sound. For the Cybotron and Missy Elliott chart, compare how the two versions handle the clap/snare layer and vocal-space cut. Reproduce the cut with explicit mutes and listen through the gap to the return. [Pikant No. 49](</Users/cemergin/Desktop/Pikant/Afrika Bambaataa & The Soulsonic Force - Planet Rock (Drum Pattern No. 49).pdf>) · [Pikant No. 98](</Users/cemergin/Desktop/Pikant/Cybotron - Clear, Missy Elliott - Lose Control (Drum Pattern No. 98).pdf>)
+**Source study.** Blend a clap and snare in the “Planet Rock” study and hear where they read as one sound. For the Cybotron and Missy Elliott chart, compare how the two versions handle the clap/snare layer and vocal-space cut. Reproduce the cut with explicit mutes and listen through the gap to the return.
 
 **Correct one thing and record a second pass.** On two tracks blend one set of attacks at matched timing. Then build a short mute-based gap and a second version made by deleting hits.
 
@@ -33,9 +31,7 @@ Play the fragment back by voice or pads, then program a first take with the char
 
 ## 18. Joe Smooth, “Promised Land,” and Hardrive, “Deep Inside.”
 
-[Chapter 13](../lessons/13-layered-backbeat.md) · [Pikant legend](../practice/pikant-legend.md)
-
-**Pikant practice audio.** [Hardrive - Deep Inside](</Users/cemergin/Desktop/Pikant/Hardrive - Deep Inside (Drum Pattern No. 102).mp3>)
+[Chapter 13](../lessons/13-layered-backbeat.md)
 
 **Listen to the recording.** [Joe Smooth - Promised Land](https://www.youtube.com/watch?v=stCIGL6ZcDo) · [Hardrive - Deep Inside](https://www.youtube.com/watch?v=r-rEeoge8XQ)
 
@@ -46,7 +42,7 @@ Play the fragment back by voice or pads, then program a first take with the char
 <details>
 <summary>Open the chart after recording your first take</summary>
 
-**Source study.** Compare Joe Smooth’s built-up clap accent with a simple louder clap. Then program Hardrive’s two different swing feels using selective microtiming on the appropriate voices. At the same tempo, listen for whether the snare and hats feel like one locked phrase. [Pikant No. 59](</Users/cemergin/Desktop/Pikant/Joe Smooth - Promised Land (Drum Pattern No. 59).pdf>) · [Pikant No. 102](</Users/cemergin/Desktop/Pikant/Hardrive - Deep Inside (Drum Pattern No. 102).pdf>)
+**Source study.** Compare Joe Smooth’s built-up clap accent with a simple louder clap. Then program Hardrive’s two different swing feels using selective microtiming on the appropriate voices. At the same tempo, listen for whether the snare and hats feel like one locked phrase.
 
 **Correct one thing and record a second pass.** Use velocity alone for one clap version and two source sounds for the other. In a separate pair keep the hats unchanged while adjusting only the snare offset to match the groove.
 
@@ -58,9 +54,7 @@ Play the fragment back by voice or pads, then program a first take with the char
 
 ## 19. Marshall Jefferson, “Move Your Body,” and Phuture, “Acid Tracks.”
 
-[Chapter 14](../lessons/14-techno-floor.md) · [Pikant legend](../practice/pikant-legend.md)
-
-**Pikant practice audio.** [Marshall Jefferson - Move Your Body](</Users/cemergin/Desktop/Pikant/Marshall Jefferson - Move Your Body (Drum Pattern No. 62 Updated).mp3>) · [Phuture - Acid Tracks](</Users/cemergin/Desktop/Pikant/Phuture - Acid Tracks (Drum Pattern No. 134).mp3>)
+[Chapter 14](../lessons/14-techno-floor.md)
 
 **Listen to the recording.** [Marshall Jefferson - Move Your Body](https://www.youtube.com/watch?v=_yusSEeZu04) · [Phuture - Acid Tracks](https://www.youtube.com/watch?v=yKHGv6Es610)
 
@@ -71,7 +65,7 @@ Play the fragment back by voice or pads, then program a first take with the char
 <details>
 <summary>Open the chart after recording your first take</summary>
 
-**Source study.** Program Jefferson’s alternating tambourine accent using a deterministic condition or two alternating clips. Then give Phuture’s agogo and whistle their own levels and entrances over a steady base. Make an eight-bar build from these two ideas and record the order of the mutes. [Pikant No. 62](</Users/cemergin/Desktop/Pikant/Marshall Jefferson - Move Your Body (Drum Pattern No. 62 Updated).pdf>) · [Pikant No. 134](</Users/cemergin/Desktop/Pikant/Phuture - Acid Tracks (Drum Pattern No. 134).pdf>) · [DJ Pierre and Phuture on “Acid Tracks”](https://articles.roland.com/lifetime-achievement-dj-pierre-and-phuture/)
+**Source study.** Program Jefferson’s alternating tambourine accent using a deterministic condition or two alternating clips. Then give Phuture’s agogo and whistle their own levels and entrances over a steady base. Make an eight-bar build from these two ideas and record the order of the mutes. [DJ Pierre and Phuture on “Acid Tracks”](https://articles.roland.com/lifetime-achievement-dj-pierre-and-phuture/)
 
 **Correct one thing and record a second pass.** Write two Jefferson-style passes with the accent on alternating turns. Put the agogo and whistle on separate tracks in your original build and keep their entrances reversible during a take.
 
@@ -83,9 +77,7 @@ Play the fragment back by voice or pads, then program a first take with the char
 
 ## 20. Inner City, “Big Fun,” and Robin S., “Show Me Love.”
 
-[Chapter 14](../lessons/14-techno-floor.md) · [Pikant legend](../practice/pikant-legend.md)
-
-**Pikant practice audio.** [Inner City - Big Fun](</Users/cemergin/Desktop/Pikant/Inner City - Big Fun (Drum Pattern No. 122).mp3>) · [Robin S. - Show Me Love](</Users/cemergin/Desktop/Pikant/Robin S. - Show Me Love (Drum Pattern No. 176).mp3>)
+[Chapter 14](../lessons/14-techno-floor.md)
 
 **Listen to the recording.** [Inner City - Big Fun](https://www.youtube.com/watch?v=cx1A9QHC0Ro) · [Robin S. - Show Me Love](https://www.youtube.com/watch?v=Ps2Jc28tQrw)
 
@@ -96,7 +88,7 @@ Play the fragment back by voice or pads, then program a first take with the char
 <details>
 <summary>Open the chart after recording your first take</summary>
 
-**Source study.** Follow the first-entry hat omission and percussion layering in “Big Fun.” In “Show Me Love,” alternate the base with different answers and leave the small percussion hit out on its specified pass. Keep the fixed events distinct from your live choices when you play the form. [Pikant No. 122](</Users/cemergin/Desktop/Pikant/Inner City - Big Fun (Drum Pattern No. 122).pdf>) · [Pikant No. 176](</Users/cemergin/Desktop/Pikant/Robin S. - Show Me Love (Drum Pattern No. 176).pdf>)
+**Source study.** Follow the first-entry hat omission and percussion layering in “Big Fun.” In “Show Me Love,” alternate the base with different answers and leave the small percussion hit out on its specified pass. Keep the fixed events distinct from your live choices when you play the form.
 
 **Correct one thing and record a second pass.** Play one cold start and two returns with the one-time omission programmed separately. For the answering phrases, build three copies you can cue by hand.
 
@@ -108,9 +100,7 @@ Play the fragment back by voice or pads, then program a first take with the char
 
 ## 21. Drexciya, “Andreaen Sand Dunes,” Joey Beltram, “Energy Flash,” and LFO, “LFO.”
 
-[Chapter 16](../lessons/16-live-response.md) · [Pikant legend](../practice/pikant-legend.md)
-
-**Pikant practice audio.** [Drexciya - Andreaen Sand Dunes](</Users/cemergin/Desktop/Pikant/Drexciya - Andreaen Sand Dunes (Drum Pattern No. 96).mp3>) · [Joey Beltram - Energy Flash](</Users/cemergin/Desktop/Pikant/Joey Beltram - Energy Flash (Drum Pattern No. 156).mp3>) · [LFO - LFO](</Users/cemergin/Desktop/Pikant/LFO - LFO (Drum Pattern No. 164).mp3>)
+[Chapter 16](../lessons/16-live-response.md)
 
 **Listen to the recording.** [Drexciya - Andreaen Sand Dunes](https://www.youtube.com/watch?v=tF9rKnOqWfk) · [Joey Beltram - Energy Flash](https://www.youtube.com/watch?v=BDj73pGQ6pE) · [LFO - LFO](https://www.youtube.com/watch?v=s-1Y2EqThyQ)
 
@@ -121,7 +111,7 @@ Play the fragment back by voice or pads, then program a first take with the char
 <details>
 <summary>Open the chart after recording your first take</summary>
 
-**Source study.** Try three DJ-style transitions in your own material. Fade a hat layer or remove the kick as in Drexciya, throw one clap into reverb as in Beltram, and audition the zapping low kick from Pikant’s LFO chart as a layered or standalone hit. Record the downbeat before and after each transition. [Pikant No. 96](</Users/cemergin/Desktop/Pikant/Drexciya - Andreaen Sand Dunes (Drum Pattern No. 96).pdf>) · [Pikant No. 156](</Users/cemergin/Desktop/Pikant/Joey Beltram - Energy Flash (Drum Pattern No. 156).pdf>) · [Pikant No. 164](</Users/cemergin/Desktop/Pikant/LFO - LFO (Drum Pattern No. 164).pdf>)
+**Source study.** Try three DJ-style transitions in your own material. Fade a hat layer or remove the kick as in Drexciya, throw one clap into reverb as in Beltram, and audition the zapping low kick from the study’s LFO chart as a layered or standalone hit. Record the downbeat before and after each transition.
 
 **Correct one thing and record a second pass.** Prepare three short takes of your own loop. Fade a high layer, send a single attack into reverb, or replace a kick with a zapping layer. Give each take the same three-bar lead-in and final downbeat.
 
@@ -133,9 +123,7 @@ Play the fragment back by voice or pads, then program a first take with the char
 
 ## 65. Logic, “Wake Up”
 
-[Chapter 13](../lessons/13-layered-backbeat.md) · [Pikant legend](../practice/pikant-legend.md)
-
-**Pikant practice audio.** [Logic - Wake Up](</Users/cemergin/Desktop/Pikant/Logic - Wake Up (Drum Pattern No. 119).mp3>)
+[Chapter 13](../lessons/13-layered-backbeat.md)
 
 **Listen to the recording.** [Logic - Wake Up](https://www.youtube.com/watch?v=MhbrAkMBa5g)
 
@@ -146,7 +134,7 @@ Play the fragment back by voice or pads, then program a first take with the char
 <details>
 <summary>Open the chart after recording your first take</summary>
 
-**Chart.** [Pikant No. 119](</Users/cemergin/Desktop/Pikant/Logic - Wake Up (Drum Pattern No. 119).pdf>)
+**Chart.**
 
 **Correct one thing and record a second pass.** Keep kick and snare fixed. Record the hats in a straight copy and a uniformly late copy at similar levels. On a third take add different hat velocities without changing their offset.
 
@@ -158,9 +146,7 @@ Play the fragment back by voice or pads, then program a first take with the char
 
 ## 66. Mantronix, “Bassline”
 
-[Chapter 13](../lessons/13-layered-backbeat.md) · [Pikant legend](../practice/pikant-legend.md)
-
-**Pikant practice audio.** [Mantronix - Bassline](</Users/cemergin/Desktop/Pikant/Mantronix - Bassline (Drum Pattern No. 121).mp3>)
+[Chapter 13](../lessons/13-layered-backbeat.md)
 
 **Listen to the recording.** [Mantronix - Bassline](https://www.youtube.com/watch?v=TpXkptCMJhI)
 
@@ -171,7 +157,7 @@ Play the fragment back by voice or pads, then program a first take with the char
 <details>
 <summary>Open the chart after recording your first take</summary>
 
-**Chart.** [Pikant No. 121](</Users/cemergin/Desktop/Pikant/Mantronix - Bassline (Drum Pattern No. 121).pdf>)
+**Chart.**
 
 **Correct one thing and record a second pass.** Use one dry clap track and two quieter return lanes with interleaving attacks. Leave the first clap dry. Compare the hand-written version with a resampled or routed delay if your setup makes both returns practical.
 
@@ -183,9 +169,7 @@ Play the fragment back by voice or pads, then program a first take with the char
 
 ## 67. Newcleus, “Jam On It”
 
-[Chapter 13](../lessons/13-layered-backbeat.md) · [Pikant legend](../practice/pikant-legend.md)
-
-**Pikant practice audio.** [Newcleus - Jam On It](</Users/cemergin/Desktop/Pikant/Newcleus - Jam On It (Drum Pattern No. 150).mp3>)
+[Chapter 13](../lessons/13-layered-backbeat.md)
 
 **Listen to the recording.** [Newcleus - Jam On It](https://www.youtube.com/watch?v=Q1Qdcl4ja1Y)
 
@@ -196,7 +180,7 @@ Play the fragment back by voice or pads, then program a first take with the char
 <details>
 <summary>Open the chart after recording your first take</summary>
 
-**Chart.** [Pikant No. 150](</Users/cemergin/Desktop/Pikant/Newcleus - Jam On It (Drum Pattern No. 150).pdf>)
+**Chart.**
 
 **Correct one thing and record a second pass.** Program the two pairs on distinct tracks or pads. Start centered and compare the rhythmic roles. For B move each pair to its own side, then vary one rim accent without moving it.
 
@@ -208,9 +192,7 @@ Play the fragment back by voice or pads, then program a first take with the char
 
 ## 68. Bronski Beat, “Smalltown Boy”
 
-[Chapter 13](../lessons/13-layered-backbeat.md) · [Pikant legend](../practice/pikant-legend.md)
-
-**Pikant practice audio.** [Bronski Beat - Smalltown Boy](</Users/cemergin/Desktop/Pikant/Bronski Beat - Smalltown Boy (Drum Pattern No. 173).mp3>)
+[Chapter 13](../lessons/13-layered-backbeat.md)
 
 **Listen to the recording.** [Bronski Beat - Smalltown Boy](https://www.youtube.com/watch?v=E5i2Wa7daDA)
 
@@ -221,7 +203,7 @@ Play the fragment back by voice or pads, then program a first take with the char
 <details>
 <summary>Open the chart after recording your first take</summary>
 
-**Chart.** [Pikant No. 173](</Users/cemergin/Desktop/Pikant/Bronski Beat - Smalltown Boy (Drum Pattern No. 173).pdf>)
+**Chart.**
 
 **Correct one thing and record a second pass.** Write a short conga phrase from memory over a fixed kick, then compare with the chart. For A use the first orientation. For B shift just the congas by half a bar and keep their internal spacings.
 
@@ -233,9 +215,7 @@ Play the fragment back by voice or pads, then program a first take with the char
 
 ## 69. The Controllers, “Stay”
 
-[Chapter 13](../lessons/13-layered-backbeat.md) · [Pikant legend](../practice/pikant-legend.md)
-
-**Pikant practice audio.** [The Controllers - Stay](</Users/cemergin/Desktop/Pikant/The Controllers - Stay (Drum Pattern No. 167).mp3>)
+[Chapter 13](../lessons/13-layered-backbeat.md)
 
 **Listen to the recording.** [The Controllers - Stay](https://www.youtube.com/watch?v=wflWPB9Jllw)
 
@@ -246,7 +226,7 @@ Play the fragment back by voice or pads, then program a first take with the char
 <details>
 <summary>Open the chart after recording your first take</summary>
 
-**Chart.** [Pikant No. 167](</Users/cemergin/Desktop/Pikant/The Controllers - Stay (Drum Pattern No. 167).pdf>)
+**Chart.**
 
 **Correct one thing and record a second pass.** Build a short playback of the charted groove. Compare a pair of full-length clap and cowbell hits with a second take using shorter gates or trimmed one-shots. Keep pitch and velocity fixed.
 
@@ -258,9 +238,7 @@ Play the fragment back by voice or pads, then program a first take with the char
 
 ## 70. John Tejada, “Stabilizer”
 
-[Chapter 14](../lessons/14-techno-floor.md) · [Pikant legend](../practice/pikant-legend.md)
-
-**Pikant practice audio.** [John Tejada - Stabilizer](</Users/cemergin/Desktop/Pikant/John Tejada - Stabilizer (Drum Pattern No. 125).mp3>)
+[Chapter 14](../lessons/14-techno-floor.md)
 
 **Listen to the recording.** [John Tejada - Stabilizer · artist recording](https://johntejada.bandcamp.com/track/stabilizer) · [Search YouTube](https://www.youtube.com/results?search_query=John+Tejada+-+Stabilizer+official+audio)
 
@@ -271,7 +249,7 @@ Play the fragment back by voice or pads, then program a first take with the char
 <details>
 <summary>Open the chart after recording your first take</summary>
 
-**Chart.** [Pikant No. 125](</Users/cemergin/Desktop/Pikant/John Tejada - Stabilizer (Drum Pattern No. 125).pdf>)
+**Chart.**
 
 **Correct one thing and record a second pass.** Build a foundation and set up the tom-to-hats swap. Record a four-stage performance with the swap, one decay change, and one return. In B replay the same order with hat decay fixed.
 
@@ -283,7 +261,7 @@ Play the fragment back by voice or pads, then program a first take with the char
 
 ## 71. Circuit Breaker, “Trac-X”
 
-[Chapter 14](../lessons/14-techno-floor.md) · [Pikant legend](../practice/pikant-legend.md)
+[Chapter 14](../lessons/14-techno-floor.md)
 
 **Listen to the recording.** [Circuit Breaker - Trac-X](https://www.youtube.com/watch?v=NjJIQunQwUg)
 
@@ -294,7 +272,7 @@ Play the fragment back by voice or pads, then program a first take with the char
 <details>
 <summary>Open the chart after recording your first take</summary>
 
-**Chart.** [Pikant No. 127](</Users/cemergin/Desktop/Pikant/Circuit Breaker - Trac-X (Drum Pattern No. 127).pdf>)
+**Chart.**
 
 **Correct one thing and record a second pass.** Make a full base on separate tracks or pads and try the chart’s different mute states. Use the same steps for each state. Perform a separate original sequence of four states with a clear arrival and release.
 
@@ -306,9 +284,7 @@ Play the fragment back by voice or pads, then program a first take with the char
 
 ## 72. The Pump Panel, “Confusion” (Reconstruction Mix)
 
-[Chapter 14](../lessons/14-techno-floor.md) · [Pikant legend](../practice/pikant-legend.md)
-
-**Pikant practice audio.** [The Pump Panel - Confusion (Reconstruction Mix)](</Users/cemergin/Desktop/Pikant/The Pump Panel - Confusion (Reconstruction Mix) (Drum Pattern No. 136).mp3>)
+[Chapter 14](../lessons/14-techno-floor.md)
 
 **Listen to the recording.** [The Pump Panel - Confusion (Reconstruction Mix)](https://www.youtube.com/watch?v=-9dsrmGG4_o)
 
@@ -319,7 +295,7 @@ Play the fragment back by voice or pads, then program a first take with the char
 <details>
 <summary>Open the chart after recording your first take</summary>
 
-**Chart.** [Pikant No. 136](</Users/cemergin/Desktop/Pikant/The Pump Panel - Confusion (Reconstruction Mix) (Drum Pattern No. 136).pdf>)
+**Chart.**
 
 **Correct one thing and record a second pass.** Prepare the four roles so they can enter independently. Record the chart’s suggested order, then let clap precede open hat in an alternate arrangement of your own. Keep level and tempos matched.
 
@@ -331,9 +307,7 @@ Play the fragment back by voice or pads, then program a first take with the char
 
 ## 73. Technotronic, “Pump Up the Jam”
 
-[Chapter 14](../lessons/14-techno-floor.md) · [Pikant legend](../practice/pikant-legend.md)
-
-**Pikant practice audio.** [Technotronic - Pump Up The Jam](</Users/cemergin/Desktop/Pikant/Technotronic - Pump Up The Jam (Drum Pattern No. 123).mp3>)
+[Chapter 14](../lessons/14-techno-floor.md)
 
 **Listen to the recording.** [Technotronic - Pump Up The Jam](https://www.youtube.com/watch?v=9EcjWd-O4jI)
 
@@ -344,7 +318,7 @@ Play the fragment back by voice or pads, then program a first take with the char
 <details>
 <summary>Open the chart after recording your first take</summary>
 
-**Chart.** [Pikant No. 123](</Users/cemergin/Desktop/Pikant/Technotronic - Pump Up The Jam (Drum Pattern No. 123).pdf>)
+**Chart.**
 
 **Correct one thing and record a second pass.** Use an intro clip and a repeat clip or an Elektron first-pass condition on the hat. Make a copy with explicit velocities on snare accents. Compare with a pass that accents everything on those steps.
 
@@ -356,9 +330,7 @@ Play the fragment back by voice or pads, then program a first take with the char
 
 ## 74. Hardfloor, “Acperience 1”
 
-[Chapter 14](../lessons/14-techno-floor.md) · [Pikant legend](../practice/pikant-legend.md)
-
-**Pikant practice audio.** [Hardfloor - Acperience 1](</Users/cemergin/Desktop/Pikant/Hardfloor - Acperience 1 (Drum Pattern No. 47).mp3>)
+[Chapter 14](../lessons/14-techno-floor.md)
 
 **Listen to the recording.** [Hardfloor - Acperience 1](https://www.youtube.com/watch?v=Un4CeV_l3pI)
 
@@ -369,7 +341,7 @@ Play the fragment back by voice or pads, then program a first take with the char
 <details>
 <summary>Open the chart after recording your first take</summary>
 
-**Chart.** [Pikant No. 47](</Users/cemergin/Desktop/Pikant/Hardfloor - Acperience 1 (Drum Pattern No. 47).pdf>)
+**Chart.**
 
 **Correct one thing and record a second pass.** Use two kits or two groups of pads. Record a short build with distinct hat layers and a bass drum that shortens over the phrase. Compare with a version using one set of hats and fixed kick decay.
 
@@ -381,9 +353,7 @@ Play the fragment back by voice or pads, then program a first take with the char
 
 ## 75. Roy of the Ravers, “Emotinium”
 
-[Chapter 14](../lessons/14-techno-floor.md) · [Pikant legend](../practice/pikant-legend.md)
-
-**Pikant practice audio.** [Roy of the Ravers - Emotinium](</Users/cemergin/Desktop/Pikant/Roy of the Ravers - Emotinium (Drum Pattern No. 133).mp3>)
+[Chapter 14](../lessons/14-techno-floor.md)
 
 **Listen to the recording.** [Roy of the Ravers - Emotinium](https://www.youtube.com/watch?v=ko8cJucsbBU)
 
@@ -394,7 +364,7 @@ Play the fragment back by voice or pads, then program a first take with the char
 <details>
 <summary>Open the chart after recording your first take</summary>
 
-**Chart.** [Pikant No. 133](</Users/cemergin/Desktop/Pikant/Roy of the Ravers - Emotinium (Drum Pattern No. 133).pdf>)
+**Chart.**
 
 **Correct one thing and record a second pass.** Build the first kit and a second percussion layer on independent tracks. Play A with the agogo, claves, and cabasa as indicated. In B leave off the final agogo strike and then try muting the percussion group on one later turn.
 
@@ -406,9 +376,7 @@ Play the fragment back by voice or pads, then program a first take with the char
 
 ## 76. Adamski, “Killer”
 
-[Chapter 15](../lessons/15-rapid-figures.md) · [Pikant legend](../practice/pikant-legend.md)
-
-**Pikant practice audio.** [Adamski - Killer](</Users/cemergin/Desktop/Pikant/Adamski - Killer (Drum Pattern No. 126).mp3>)
+[Chapter 15](../lessons/15-rapid-figures.md)
 
 **Listen to the recording.** [Adamski - Killer](https://www.youtube.com/watch?v=GS220Pu2C_c)
 
@@ -419,7 +387,7 @@ Play the fragment back by voice or pads, then program a first take with the char
 <details>
 <summary>Open the chart after recording your first take</summary>
 
-**Chart.** [Pikant No. 126](</Users/cemergin/Desktop/Pikant/Adamski - Killer (Drum Pattern No. 126).pdf>)
+**Chart.**
 
 **Correct one thing and record a second pass.** Write a local drill containing twelve sixteenths followed by eight thirty-seconds. Compare two scales across a chain with one expanded thirty-second grid: put each of the first twelve sixteenth-note events on alternate steps in the first 24 positions, then use all eight final positions if needed.
 
@@ -431,9 +399,7 @@ Play the fragment back by voice or pads, then program a first take with the char
 
 ## 77. Darude, “Sandstorm”
 
-[Chapter 15](../lessons/15-rapid-figures.md) · [Pikant legend](../practice/pikant-legend.md)
-
-**Pikant practice audio.** [Darude - Sandstorm](</Users/cemergin/Desktop/Pikant/Darude - Sandstorm (Drum Pattern No. 128).mp3>)
+[Chapter 15](../lessons/15-rapid-figures.md)
 
 **Listen to the recording.** [Darude - Sandstorm](https://www.youtube.com/watch?v=erb4n8PW2qw)
 
@@ -444,7 +410,7 @@ Play the fragment back by voice or pads, then program a first take with the char
 <details>
 <summary>Open the chart after recording your first take</summary>
 
-**Chart.** [Pikant No. 128](</Users/cemergin/Desktop/Pikant/Darude - Sandstorm (Drum Pattern No. 128).pdf>)
+**Chart.**
 
 **Correct one thing and record a second pass.** Enter eight even sixteenth-note hits in a short original roll. Add quieter intervening thirty-second notes and raise those intervening velocities toward the ending while holding the main hits steady. Compare with one uniform retrig ramp.
 
@@ -456,9 +422,7 @@ Play the fragment back by voice or pads, then program a first take with the char
 
 ## 78. Peggy Gou, “I Go”
 
-[Chapter 16](../lessons/16-live-response.md) · [Pikant legend](../practice/pikant-legend.md)
-
-**Pikant practice audio.** [Peggy Gou - I Go](</Users/cemergin/Desktop/Pikant/Peggy Gou - I Go (Drum Pattern No. 124).mp3>)
+[Chapter 16](../lessons/16-live-response.md)
 
 **Listen to the recording.** [Peggy Gou - I Go](https://www.youtube.com/watch?v=XKJgVg7Eux0)
 
@@ -469,7 +433,7 @@ Play the fragment back by voice or pads, then program a first take with the char
 <details>
 <summary>Open the chart after recording your first take</summary>
 
-**Chart.** [Pikant No. 124](</Users/cemergin/Desktop/Pikant/Peggy Gou - I Go (Drum Pattern No. 124).pdf>)
+**Chart.**
 
 **Correct one thing and record a second pass.** Create three clips or patterns for the three states and perform a short A/B sequence with one substitution. Keep the relevant hats on independent tracks or pads and save a copy with choke for comparison.
 
@@ -481,9 +445,7 @@ Play the fragment back by voice or pads, then program a first take with the char
 
 ## 79. Model 500, “Night Drive (Thru-Babylon)”
 
-[Chapter 16](../lessons/16-live-response.md) · [Pikant legend](../practice/pikant-legend.md)
-
-**Pikant practice audio.** [Model 500 - Night Drive (Thru-Babylon)](</Users/cemergin/Desktop/Pikant/Model 500 - Night Drive (Thru-Babylon) (Drum Pattern No. 158).mp3>)
+[Chapter 16](../lessons/16-live-response.md)
 
 **Listen to the recording.** [Model 500 - Night Drive (Thru-Babylon)](https://www.youtube.com/watch?v=Hs5uqACOY1E)
 
@@ -494,7 +456,7 @@ Play the fragment back by voice or pads, then program a first take with the char
 <details>
 <summary>Open the chart after recording your first take</summary>
 
-**Chart.** [Pikant No. 158](</Users/cemergin/Desktop/Pikant/Model 500 - Night Drive (Thru-Babylon) (Drum Pattern No. 158).pdf>)
+**Chart.**
 
 **Correct one thing and record a second pass.** Prepare a dry snare and a version with about three dotted-eighth repeats. In a live take trigger the wet version only on chosen hits. Use a separate wet sample or per-step send to keep the remaining snare hits dry.
 
@@ -506,9 +468,7 @@ Play the fragment back by voice or pads, then program a first take with the char
 
 ## 80. Kraftwerk, “Computer Love”
 
-[Chapter 16](../lessons/16-live-response.md) · [Pikant legend](../practice/pikant-legend.md)
-
-**Pikant practice audio.** [Kraftwerk - Computer Love](</Users/cemergin/Desktop/Pikant/Kraftwerk - Computer Love (Drum Pattern No. 87).mp3>)
+[Chapter 16](../lessons/16-live-response.md)
 
 **Listen to the recording.** [Kraftwerk - Computer Love](https://www.youtube.com/watch?v=r6XElAPENe4)
 
@@ -519,7 +479,7 @@ Play the fragment back by voice or pads, then program a first take with the char
 <details>
 <summary>Open the chart after recording your first take</summary>
 
-**Chart.** [Pikant No. 87](</Users/cemergin/Desktop/Pikant/Kraftwerk - Computer Love (Drum Pattern No. 87).pdf>)
+**Chart.**
 
 **Correct one thing and record a second pass.** Make a base and two of the later kick variations in separate patterns or clips. Keep the other parts unchanged. Play a short sequence where you alternate returns to the base with one kick variation.
 

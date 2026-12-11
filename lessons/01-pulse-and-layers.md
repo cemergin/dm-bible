@@ -4,12 +4,12 @@
 
 ## Listen and transcribe
 
-- **Hindustani keherwa.** Speak the bols from a tabla demonstration, then keep counting while a stroke drops out. Use the `keherwa` seed for rehearsal. [Keherwa demonstration and bols](https://www.tablafocus.com/studio/taal-guide/keherwa) · [BeatForge India studies](/Users/cemergin/lab/beatforge/app/src/patterns/seed/india.json)
-- **Charanjit Singh, “Raga Bhairav.”** Compare the drum intro with the recurring 808 layers under the melody. Discuss rāga as melodic organization and study keherwa independently as a rhythmic cycle. [Pikant No. 74](</Users/cemergin/Desktop/Pikant/Charanjit Singh - Raga Bhairav (Drum Pattern No. 74).pdf>) · [Recording](https://www.youtube.com/watch?v=NUqnPYwoiF4)
+- **Hindustani keherwa.** Speak the bols from a tabla demonstration, then keep counting while a stroke drops out. Use the `keherwa` seed for rehearsal. [Keherwa demonstration and bols](https://www.tablafocus.com/studio/taal-guide/keherwa) · [BeatForge India studies](https://github.com/cemergin/beatforge/blob/main/app/src/patterns/seed/india.json)
+- **Charanjit Singh, “Raga Bhairav.”** Compare the drum intro with the recurring 808 layers under the melody. Discuss rāga as melodic organization and study keherwa independently as a rhythmic cycle. [Recording](https://www.youtube.com/watch?v=NUqnPYwoiF4)
 
-Listen to the keherwa demonstration until you can mark each counted beat while saying just the first stroke of each half. Then follow Singh’s recording from the intro into the repeating groove. Tap through the first layer change and note what your foot is following. Open Pikant No. 74 and use the intro and Part 1 to check which sounds enter and which pulse cues survive.
+Listen to the keherwa demonstration until you can mark each counted beat while saying just the first stroke of each half. Then follow Singh’s recording from the intro into the repeating groove. Tap through the first layer change and note what your foot is following. Compare the intro and main groove to check which sounds enter and which pulse cues survive.
 
-Use the [Pikant legend](../practice/pikant-legend.md) to read the source chart. Write a short first pass before opening it. Note the part, first hit you could follow, and any symbol that changes your interpretation.
+Write a short first pass by ear before checking the worked grid. Note the part, the first hit you could follow, and any detail that changes your interpretation.
 
 ## Program the practice loop
 

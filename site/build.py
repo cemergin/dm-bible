@@ -15,7 +15,7 @@ from pikant_kits import build_pikant_kits
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "dist"
-VOLUMES = ("Pulse and phrasing", "Subdivision and swing", "Touch and arrangement", "Machine performance", "Global club and microtiming")
+VOLUMES = ("Pulse and phrasing", "Subdivision and swing", "Touch and arrangement", "Machine performance", "Global club and microtiming", "Interlocking Latin and club")
 LESSON = re.compile(r"^# (\d+)\. (.+)$", re.M)
 LAB = re.compile(r'^<a id="(lab-\d+)"></a>\s+## \d+\. (.+)$', re.M)
 STEP = re.compile(r"`(\d+)([!g]?)`")
@@ -24,6 +24,9 @@ STEP = re.compile(r"`(\d+)([!g]?)`")
 def link(label, href, css=""):
     redirection = ' target="_blank" rel="noopener noreferrer"' if href.startswith("https://") else ""
     return f'<a class="{escape(css)}" href="{escape(href)}"{redirection}>{escape(label)}</a>'
+
+
+STATIC_ASSETS = {"BEATFORGE-LICENSE.txt", "ZOD-LICENSE.txt"}
 
 
 def markdown(text, source, routes):
@@ -42,8 +45,8 @@ def markdown(text, source, routes):
         if path in routes:
             anchor = location.fragment or routes[path]
             return f'href="#{escape(anchor)}"'
-        if path.is_absolute() and path.exists():
-            return f'href="{escape(path.as_uri())}"'
+        if path.parent == ROOT / "site" and path.name in STATIC_ASSETS:
+            return f'href="{escape(path.name)}" target="_blank" rel="noopener noreferrer"'
         return match[0]
 
     return re.sub(r'href="([^"]+)"', resolve, html)
@@ -62,7 +65,7 @@ def voice_for(label):
     label = label.lower()
     for token, voice in (
         ("ghost", "G"), ("open hat", "O"), ("hat", "H"), ("shaker", "Q"),
-        ("clap", "C"), ("snare", "S"), ("backbeat", "S"), ("main drum", "S"),
+        ("clap", "C"), ("slap", "C"), ("snare", "S"), ("backbeat", "S"), ("main drum", "S"),
         ("kick", "K"), ("foot", "K"), ("low pulse", "K"),
         ("high conga", "B"), ("high three", "B"), ("ending tone", "B"),
         ("interlock a", "B"), ("call", "B"), ("open tone", "B"), ("cowbell", "B"),
@@ -113,7 +116,8 @@ LAB_SAMPLE_KITS = {
     "54": "depeche", "57": "kraft", "60": "sweet",
     "83": "rd8", "84": "dafx", "86": "rd8",
 }
-LAB_DEFAULT_SWING = {"85": 0.66}
+LAB_DEFAULT_SWING = {"85": 0.66, "98": 0.56, "103": 0.57}
+LAB_DEFAULT_CHANCE = {"104": 0.55}
 
 
 def lab_grooves():
@@ -132,6 +136,7 @@ def lab_grooves():
             "group": [subdivisions] * (count // subdivisions),
             "sampleKit": LAB_SAMPLE_KITS.get(number),
             "swing": LAB_DEFAULT_SWING.get(number, 0.5),
+            "ghostChance": LAB_DEFAULT_CHANCE.get(number, 1.0),
             "tracks": [
                 {"id": voice, "label": VOICE_LABELS[voice], "subdivisions": count, **row}
                 for voice, row in first.items()
@@ -227,8 +232,6 @@ def lab_html(record, routes, groove, nav_html=""):
     text = text.replace(f'<a id="{key}"></a>', "", 1).lstrip()
     text = re.sub(r"^## \d+\. ", "# ", text, count=1)
     first, rest = after_opening(text, "<details>")
-    first = re.sub(r"(\*\*Pikant practice audio\.\*\*[^\n]+\n\n)(\*\*Listen to the recording\.\*\*[^\n]+\n\n)",
-                   r"\2\1", first)
     answer = rest.split("</summary>", 1)[1].rsplit("</details>", 1)[0].strip()
     source, check = after_opening(answer, "**Check your result.**")
     crumb = f'<p class="crumb"><a href="#labs">Groove labs</a> / <a href="#labs-volume-{volume}">Volume {volume}</a></p>'
@@ -236,7 +239,7 @@ def lab_html(record, routes, groove, nav_html=""):
         crumb
         + markdown(first, path, routes)
         + player(groove, expandable=True)
-        + '<details class="answer"><summary>Open the chart and second take</summary>'
+        + '<details class="answer"><summary>Open the study notes and second take</summary>'
         + markdown(source, path, routes)
         + "</details>"
         + '<details class="answer"><summary>Reveal the listening check</summary>'
@@ -276,56 +279,68 @@ def extras():
     categories = sorted({r["focus"] for r in rows})
     options = "".join(f'<option>{escape(c)}</option>' for c in categories)
     parts = [
-        '<h1>Extra transcriptions</h1><p>Choose a short passage and reconstruct one voice. '
-        'The local chart opens after the first take. YouTube search links are labeled separately from lab recordings.</p>',
+        '<h1>Extra listening studies</h1><p>Choose a short passage, echo one voice by ear, and rebuild it on your drum machine. '
+        'YouTube search links open in a new tab.</p>',
         '<div class="filters" data-filter><label>Find a track <input type="search" placeholder="Artist, title, or technique"></label>'
         f'<label>Focus <select><option value="">All techniques</option>{options}</select></label><p role="status" data-results></p></div>'
         '<div class="cards">',
     ]
     for index, row in enumerate(rows, 1):
-        bpm = f' · {escape(row["bpm"])} BPM in chart' if row["bpm"] else ""
-        audio = link("Local practice audio", Path(row["audio"]).as_uri(), "button") if row["audio"] else ""
-        chart = link(f"Open chart · {row['pages']} pages", Path(row["source"]).as_uri())
+        bpm = f' · {escape(row["bpm"])} BPM' if row.get("bpm") else ""
         parts.append(
             f'<article class="card" id="extra-{index}" data-card data-volume="{escape(row["focus"])}">'
             f'<p class="tag">{escape(row["focus"])}{bpm}</p><h2>{escape(row["title"])}</h2>'
-            f'<p>{escape(row["prompt"])}</p><div class="actions">{link("Search YouTube", row["youtube"], "button")}{audio}</div>'
-            f'<details class="answer"><summary>Check the original chart</summary>{chart}</details></article>'
+            f'<p>{escape(row["prompt"])}</p><div class="actions">{link("Search YouTube", row["youtube"], "button")}</div>'
+            f'</article>'
         )
-    return view("extras", "Extra transcriptions", "".join(parts) + "</div>", "library"), len(rows)
+    return view("extras", "Extra listening studies", "".join(parts) + "</div>", "library"), len(rows)
 
 
 def bundle_beatforge():
     checkout = Path(os.environ.get("BEATFORGE_ROOT", "~/lab/beatforge")).expanduser().resolve()
     source = checkout / "app/src"
-    if not (source / "patterns/seed").is_dir():
-        raise FileNotFoundError("Set BEATFORGE_ROOT to your local BeatForge checkout.")
-    paths = sorted((source / "patterns/seed").glob("*.json"))
-    patterns = [row for path in paths for row in json.loads(path.read_text())]
-    keys = ("id", "name", "origin", "tradition", "timeSig", "grouping", "steps", "stepUnit",
-            "bpm", "tracks", "mnemonics", "defaultKit", "swingable", "swingDefault", "grooveOffsets", "story", "sources")
-    library = [{key: row[key] for key in keys if key in row} for row in patterns]
-    library.sort(key=lambda row: row["name"].casefold())
-    (OUT / "beatforge-patterns.js").write_text("window.dmBeatForgePatterns = " + json.dumps(library) + ";\n")
-    entry = (ROOT / "site/beatforge.ts").read_text().replace("@beatforge/", source.as_posix() + "/")
-    with tempfile.TemporaryDirectory(prefix="dm-beatforge-") as temporary:
-        path = Path(temporary) / "beatforge.ts"
-        path.write_text(entry)
-        subprocess.run(
-            ["bun", "build", str(path), "--target=browser", "--minify", "--outfile", str(OUT / "beatforge.js")],
-            check=True,
-        )
+    vendor = ROOT / "site/vendor"
+    if (source / "patterns/seed").is_dir() and shutil.which("bun"):
+        paths = sorted((source / "patterns/seed").glob("*.json"))
+        patterns = [row for path in paths for row in json.loads(path.read_text())]
+        keys = ("id", "name", "origin", "tradition", "timeSig", "grouping", "steps", "stepUnit",
+                "bpm", "tracks", "mnemonics", "defaultKit", "swingable", "swingDefault", "grooveOffsets", "story", "sources")
+        library = [{key: row[key] for key in keys if key in row} for row in patterns]
+        library.sort(key=lambda row: row["name"].casefold())
+        patterns_js = "window.dmBeatForgePatterns = " + json.dumps(library) + ";\n"
+        (OUT / "beatforge-patterns.js").write_text(patterns_js)
+        entry = (ROOT / "site/beatforge.ts").read_text().replace("@beatforge/", source.as_posix() + "/")
+        with tempfile.TemporaryDirectory(prefix="dm-beatforge-") as temporary:
+            path = Path(temporary) / "beatforge.ts"
+            path.write_text(entry)
+            subprocess.run(
+                ["bun", "build", str(path), "--target=browser", "--minify", "--outfile", str(OUT / "beatforge.js")],
+                check=True,
+            )
+        vendor.mkdir(exist_ok=True)
+        shutil.copyfile(OUT / "beatforge.js", vendor / "beatforge.js")
+        shutil.copyfile(OUT / "beatforge-patterns.js", vendor / "beatforge-patterns.js")
+        print(f"Bundled BeatForge drum voices and {len(library)} source patterns (synced site/vendor/).")
+    elif (vendor / "beatforge.js").is_file() and (vendor / "beatforge-patterns.js").is_file():
+        shutil.copyfile(vendor / "beatforge.js", OUT / "beatforge.js")
+        shutil.copyfile(vendor / "beatforge-patterns.js", OUT / "beatforge-patterns.js")
+        print("Copied pre-bundled BeatForge assets from site/vendor/.")
+    else:
+        raise FileNotFoundError("Set BEATFORGE_ROOT to your local BeatForge checkout or commit site/vendor/ assets.")
     for name in ("BEATFORGE-LICENSE.txt", "ZOD-LICENSE.txt"):
         shutil.copyfile(ROOT / "site" / name, OUT / name)
-    print(f"Bundled BeatForge drum voices and {len(library)} source patterns.")
 
 
 def load_beatforge_seed_ids():
     checkout = Path(os.environ.get("BEATFORGE_ROOT", "~/lab/beatforge")).expanduser().resolve()
     seed_dir = checkout / "app/src/patterns/seed"
-    if not seed_dir.is_dir():
-        return set()
-    return {row["id"] for path in sorted(seed_dir.glob("*.json")) for row in json.loads(path.read_text())}
+    if seed_dir.is_dir():
+        return {row["id"] for path in sorted(seed_dir.glob("*.json")) for row in json.loads(path.read_text())}
+    vendor_patterns = ROOT / "site/vendor/beatforge-patterns.js"
+    if vendor_patterns.is_file():
+        raw = vendor_patterns.read_text().removeprefix("window.dmBeatForgePatterns = ").rstrip(";\n")
+        return {row["id"] for row in json.loads(raw)}
+    return set()
 
 
 def build():
@@ -373,7 +388,7 @@ def build():
       <div class="home-map">
         <a href="#lessons"><strong>{len(lessons)} lessons</strong><span>BeatForge rhythms and classic tracks side by side</span></a>
         <a href="#labs"><strong>{len(labs)} groove labs</strong><span>Listen, reproduce, and check your take</span></a>
-        <a href="#extras"><strong>{extra_count} extra transcriptions</strong><span>Pick a track and build a short excerpt</span></a>
+        <a href="#extras"><strong>{extra_count} extra listening studies</strong><span>Pick a track and build a short excerpt</span></a>
         <p aria-live="polite" data-total-progress>0 practiced from memory</p>
       </div></div>
       <div class="quick-start"><h2>Three ways to start</h2><ul><li><a href="#lesson-01">Keep a pulse through a change</a></li>
@@ -383,8 +398,7 @@ def build():
     pages = [view("home", "Workbook", home, "home", visible=True),
              cards(lessons, "Lessons", "lessons"), cards(labs, "Groove labs", "labs", complete=True, topics=topics), extras_page,
              view("drum-machine", "Drum machine",
-                  '<h1>Drum machine</h1><p>Load a BeatForge study or start with an empty kit. '
-                  'Pikant transcriptions stay in the listening library.</p>'
+                  '<h1>Drum machine</h1><p>Load a BeatForge study or start with an empty 16-step kit.</p>'
                   '<div class="pattern-picker" data-pattern-picker><label>Find a BeatForge pattern '
                   '<input type="search" placeholder="Karşılama, gahu, son clave"></label><label>Pattern <select></select></label>'
                   '<div class="actions"><button type="button" class="button accent" data-load-pattern>Load pattern</button>'
@@ -434,8 +448,8 @@ def validate(document):
                 self.ids.add(ident)
             if (href := attrs.get("href", "")).startswith("#"):
                 self.fragments.append(href[1:].split("?", 1)[0])
-            if href.startswith("file:") and not Path(unquote(urlsplit(href).path)).is_file():
-                raise ValueError(f"Missing local file: {href}")
+            if href.startswith("file:"):
+                raise ValueError(f"Local file:// link not allowed in public site: {href}")
 
     parser = Links()
     parser.feed(document)

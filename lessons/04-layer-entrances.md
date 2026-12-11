@@ -4,12 +4,12 @@
 
 ## Listen and transcribe
 
-- **Ewe Gahu, Ghana.** Follow the bell and one response part in the Tadzewu Gahu Group demonstration. Rehearse the parts individually with `gahu`. [Performance](https://www.youtube.com/watch?v=cNyvmtSHYlk) · [BeatForge West Africa studies](/Users/cemergin/lab/beatforge/app/src/patterns/seed/west-africa.json)
-- **A Guy Called Gerald, “Voodoo Ray.”** Trace the arrangement from kick and congas through the rimshot, hats, and clap entrances. [Pikant No. 75](</Users/cemergin/Desktop/Pikant/A Guy Called Gerald - Voodoo Ray (Drum Pattern No. 75).pdf>)
+- **Ewe Gahu, Ghana.** Follow the bell and one response part in the Tadzewu Gahu Group demonstration. Rehearse the parts individually with `gahu`. [Performance](https://www.youtube.com/watch?v=cNyvmtSHYlk) · [BeatForge West Africa studies](https://github.com/cemergin/beatforge/blob/main/app/src/patterns/seed/west-africa.json)
+- **A Guy Called Gerald, “Voodoo Ray.”** Trace the arrangement from kick and congas through the rimshot, hats, and clap entrances.
 
 Follow the timekeeping part in the Gahu performance, then switch your attention to one answering part while continuing to step. In “Voodoo Ray,” mark the entrances of the kick and conga texture, rim, then hats and clap. Start your notes with the order of changes, then use the chart to inspect the attacks.
 
-Use the [Pikant legend](../practice/pikant-legend.md) to read the source chart. Write a short first pass before opening it. Note the part, first hit you could follow, and any symbol that changes your interpretation.
+Write a short first pass by ear before checking the worked grid. Note the part, the first hit you could follow, and any detail that changes your interpretation.
 
 ## Program the practice loop
 

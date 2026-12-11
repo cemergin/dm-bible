@@ -131,6 +131,10 @@
       const step = lane.next % track.hits.length;
       const hit = track.hits[step];
       if (hit) {
+        if (hit === 1 && (model.ghostChance ?? 1) < 1 && Math.random() > (model.ghostChance ?? 1)) {
+          lane.next++;
+          continue;
+        }
         const atMainRate = track.subdivisions === model.mainSteps;
         const swing = atMainRate && lane.next % 2 ? ((model.swing ?? 0.5) - 0.5) * 2 : 0;
         const groove = atMainRate && model.groove?.length ? model.groove[step % model.groove.length] : 0;
@@ -587,6 +591,12 @@
     player.swingValue.textContent = swing === 50 ? "50% (straight)" : `${swing}%`;
   }
 
+  function syncChanceUI(player) {
+    const chance = Math.round((player.model.ghostChance ?? 1) * 100);
+    player.chance.value = String(chance);
+    player.chanceValue.textContent = `${chance}%`;
+  }
+
   function load(player, preset) {
     stop();
     if (!player.preset && samples.packs.some(pack => pack.id === preset.sampleKit)) {
@@ -596,6 +606,7 @@
     player.model = structuredClone(preset);
     player.tempo.value = player.model.tempo;
     syncSwingUI(player);
+    syncChanceUI(player);
     player.a.hidden = player.b.hidden = !preset.variation;
     showTake(player, "A");
     player.heading.textContent = player.model.label || (preset.variation ? "Configured practice groove" : "Practice loop");
@@ -680,6 +691,7 @@
         <div class="loop-controls secondary-bar">
           <label>Sound kit <select data-sound-kit></select></label>
           <label>Swing <input type="range" min="50" max="75" step="1" value="50" data-swing> <span class="muted mono" data-swing-value>50% (straight)</span></label>
+          <label>Ghost chance <input type="range" min="15" max="100" step="5" value="100" data-chance> <span class="muted mono" data-chance-value>100%</span></label>
           <button type="button" class="button" data-hide-grid aria-pressed="false" title="Listen by ear without seeing the step grid">Hide grid</button>
           <button type="button" class="button" data-restore>Reset</button>
         </div>
@@ -708,6 +720,7 @@
         half: panel.querySelector("[data-half]"), click: panel.querySelector("[data-click]"),
         hideGrid: panel.querySelector("[data-hide-grid]"),
         swing: panel.querySelector("[data-swing]"), swingValue: panel.querySelector("[data-swing-value]"),
+        chance: panel.querySelector("[data-chance]"), chanceValue: panel.querySelector("[data-chance-value]"),
         euclidTrack: panel.querySelector("[data-euclid-track]"),
         euclidK: panel.querySelector("[data-euclid-k]"),
         euclidR: panel.querySelector("[data-euclid-r]"),
@@ -716,6 +729,7 @@
       };
       mounted.set(panel, player);
       player.kit.append(new Option("BeatForge synth", ""), ...samples.packs.map(pack => new Option(pack.name, pack.id)));
+      if (samples.packs.length === 0) player.kit.closest("label").hidden = true;
       player.kit.addEventListener("change", () => {
         if (playing?.player === player || loading === player) {
           stop();
@@ -767,6 +781,10 @@
         player.model.swing = Number(player.swing.value) / 100;
         syncSwingUI(player);
       });
+      player.chance.addEventListener("input", () => {
+        player.model.ghostChance = Number(player.chance.value) / 100;
+        syncChanceUI(player);
+      });
       player.a.addEventListener("click", () => selectTake(player, "A"));
       player.b.addEventListener("click", () => selectTake(player, "B"));
       panel.querySelector("[data-restore]").addEventListener("click", () => {
@@ -774,7 +792,9 @@
         player.tempo.value = player.preset.tempo;
         player.model.tempo = player.preset.tempo;
         player.model.swing = player.preset.swing ?? 0.5;
+        player.model.ghostChance = player.preset.ghostChance ?? 1;
         syncSwingUI(player);
+        syncChanceUI(player);
         applyTake(player, player.take);
       });
       player.grid.addEventListener("click", event => {

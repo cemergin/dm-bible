@@ -4,12 +4,12 @@
 
 ## Listen and transcribe
 
-- **Central Javanese ketawang.** Follow the phrase punctuation in “Puspawarna,” then rehearse with BeatForge’s `ketawang` sketch. Track the gong’s return before assigning a machine voice to each role. [University of Michigan study and performance](https://ii.umich.edu/cseas/news-events/news/search-news/vanderbeek-on-ketawang-puspawarma.html) · [BeatForge Southeast Asian studies](/Users/cemergin/lab/beatforge/app/src/patterns/seed/gamelan-southeast-asia.json)
-- **Kraftwerk, “Spacelab.”** Build a plain phrase followed by one of the alternate conclusions. Compare a recurring ending with the change into the middle section. [Pikant No. 85](</Users/cemergin/Desktop/Pikant/Kraftwerk - Spacelab (Drum Pattern No. 85).pdf>)
+- **Central Javanese ketawang.** Follow the phrase punctuation in “Puspawarna,” then rehearse with BeatForge’s `ketawang` sketch. Track the gong’s return before assigning a machine voice to each role. [University of Michigan study and performance](https://ii.umich.edu/cseas/news-events/news/search-news/vanderbeek-on-ketawang-puspawarma.html) · [BeatForge Southeast Asian studies](https://github.com/cemergin/beatforge/blob/main/app/src/patterns/seed/gamelan-southeast-asia.json)
+- **Kraftwerk, “Spacelab.”** Build a plain phrase followed by one of the alternate conclusions. Compare a recurring ending with the change into the middle section.
 
 In “Puspawarna,” listen for the recurring gong and try tapping through a full phrase without counting equal Western bars over the performance. Separate the sound’s length from the sound’s placement. In the “Spacelab” chart identify the base and the alternate endings, then listen through one ending and the transition into a different section.
 
-Use the [Pikant legend](../practice/pikant-legend.md) to read the source chart. Write a short first pass before opening it. Note the part, first hit you could follow, and any symbol that changes your interpretation.
+Write a short first pass by ear before checking the worked grid. Note the part, the first hit you could follow, and any detail that changes your interpretation.
 
 ## Program the practice loop
 

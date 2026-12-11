@@ -4,12 +4,12 @@
 
 ## Listen and transcribe
 
-- **Cuban son clave.** Clap 3–2 and 2–3 while stepping a steady beat. Follow the phrasing in Sexteto Nacional’s “Sutileza.” Rehearse `son-clave` and `son-clave-2-3`. [Recording](https://folkways.si.edu/sexteto-nacional/cuba-sutileza-son/central-asia-islamica-world/music/track/smithsonian) · [BeatForge Cuba studies](/Users/cemergin/lab/beatforge/app/src/patterns/seed/cuba-afrocaribbean.json)
-- **Marvin Gaye, “Sexual Healing.”** Start with the 808 skeleton. Map the other drum roles, then hear how the little answers and gaps sit around the vocal. [Pikant No. 35](</Users/cemergin/Desktop/Pikant/Marvin Gaye - Sexual Healing (Drum Pattern No. 35).pdf>) · [Roland’s TR-808 account](https://www.rolandus.com/blog/2014/02/13/tr-808/)
+- **Cuban son clave.** Clap 3–2 and 2–3 while stepping a steady beat. Follow the phrasing in Sexteto Nacional’s “Sutileza.” Rehearse `son-clave` and `son-clave-2-3`. [Recording](https://folkways.si.edu/sexteto-nacional/cuba-sutileza-son/central-asia-islamica-world/music/track/smithsonian) · [BeatForge Cuba studies](https://github.com/cemergin/beatforge/blob/main/app/src/patterns/seed/cuba-afrocaribbean.json)
+- **Marvin Gaye, “Sexual Healing.”** Start with the 808 skeleton. Map the other drum roles, then hear how the little answers and gaps sit around the vocal. [Roland’s TR-808 account](https://www.rolandus.com/blog/2014/02/13/tr-808/)
 
-Step quarters while clapping each orientation of son clave. Give yourself two full bars before changing orientation. Listen to Sexteto Nacional for the points where singing, bass, or percussion confirm the turn. In Pikant No. 35 isolate the backbeat and one answering voice, then compare their space with the vocal line in Marvin Gaye’s recording.
+Step quarters while clapping each orientation of son clave. Give yourself two full bars before changing orientation. Listen to Sexteto Nacional for the points where singing, bass, or percussion confirm the turn. In No. 35 isolate the backbeat and one answering voice, then compare their space with the vocal line in Marvin Gaye’s recording.
 
-Use the [Pikant legend](../practice/pikant-legend.md) to read the source chart. Write a short first pass before opening it. Note the part, first hit you could follow, and any symbol that changes your interpretation.
+Write a short first pass by ear before checking the worked grid. Note the part, the first hit you could follow, and any detail that changes your interpretation.
 
 ## Program the practice loop
 

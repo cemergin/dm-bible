@@ -4,12 +4,12 @@
 
 ## Listen and transcribe
 
-- **Andalusian flamenco, bulerías.** Clap a chosen compás with the Tomás Pavón recording and mark where you hear a return or closing gesture. Use `buleria` as a practice sketch. [Tomás Pavón recording](https://folkways.si.edu/tomas-pavon/bulerias/latin-world/music/track/smithsonian) · [BeatForge flamenco studies](/Users/cemergin/lab/beatforge/app/src/patterns/seed/iberia-flamenco.json)
-- **Daft Punk, “Around the World” and “One More Time.”** Hear a quiet closed hat reshaping an open-hat tail, then study how a hat accent and timing changes affect the other record’s momentum. [Pikant No. 104](</Users/cemergin/Desktop/Pikant/Daft Punk - Around the World (Drum Pattern No. 104).pdf>) · [Pikant No. 105](</Users/cemergin/Desktop/Pikant/Daft Punk - One More Time (Drum Pattern No. 105).pdf>)
+- **Andalusian flamenco, bulerías.** Clap a chosen compás with the Tomás Pavón recording and mark where you hear a return or closing gesture. Use `buleria` as a practice sketch. [Tomás Pavón recording](https://folkways.si.edu/tomas-pavon/bulerias/latin-world/music/track/smithsonian) · [BeatForge flamenco studies](https://github.com/cemergin/beatforge/blob/main/app/src/patterns/seed/iberia-flamenco.json)
+- **Daft Punk, “Around the World” and “One More Time.”** Hear a quiet closed hat reshaping an open-hat tail, then study how a hat accent and timing changes affect the other record’s momentum.
 
-Listen to Tomás Pavón for a closing gesture and try the bulerías compás with a counted reference. Track the phrase even as the voice stretches out. In “Around the World,” solo the mental image of the open hat and the quieter hat that interrupts it. Then hear the additional hat accent in the “One More Time” study and check the two Pikant notes on articulation.
+Listen to Tomás Pavón for a closing gesture and try the bulerías compás with a counted reference. Track the phrase even as the voice stretches out. In “Around the World,” solo the mental image of the open hat and the quieter hat that interrupts it. Then hear the additional hat accent in the “One More Time” study and check the two notes on articulation.
 
-Use the [Pikant legend](../practice/pikant-legend.md) to read the source chart. Write a short first pass before opening it. Note the part, first hit you could follow, and any symbol that changes your interpretation.
+Write a short first pass by ear before checking the worked grid. Note the part, the first hit you could follow, and any detail that changes your interpretation.
 
 ## Program the practice loop
 

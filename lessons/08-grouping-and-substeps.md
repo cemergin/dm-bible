@@ -4,12 +4,12 @@
 
 ## Listen and transcribe
 
-- **Bulgarian kopanitsa.** Clap the short and long groups through the Kopanitza opening of the Koutev ensemble’s suite. Rehearse `kopanitsa` with a steady small subdivision. [Koutev ensemble recording](https://folkways.si.edu/koutev-bulgarian-national-ensemble/bulgarska-suita-bulgarian-suite-kopanitza-round-dance/rodopska-pesen-rhodope-song/paidushko-horo-haiduk-round-dance-medley/world/music/track/smithsonian) · [BeatForge Balkan studies](/Users/cemergin/lab/beatforge/app/src/patterns/seed/balkans.json)
-- **Aphex Twin, “Flim.”** Follow a selected flam, a substep figure, and the eighth-note-triplet hat moment. Identify the pulse through each local change. [Pikant No. 4](</Users/cemergin/Desktop/Pikant/Aphex Twin - Flim (Drum Pattern No. 4).pdf>)
+- **Bulgarian kopanitsa.** Clap the short and long groups through the Kopanitza opening of the Koutev ensemble’s suite. Rehearse `kopanitsa` with a steady small subdivision. [Koutev ensemble recording](https://folkways.si.edu/koutev-bulgarian-national-ensemble/bulgarska-suita-bulgarian-suite-kopanitza-round-dance/rodopska-pesen-rhodope-song/paidushko-horo-haiduk-round-dance-medley/world/music/track/smithsonian) · [BeatForge Balkan studies](https://github.com/cemergin/beatforge/blob/main/app/src/patterns/seed/balkans.json)
+- **Aphex Twin, “Flim.”** Follow a selected flam, a substep figure, and the eighth-note-triplet hat moment. Identify the pulse through each local change.
 
-Listen to the Kopanitza opening of the Koutev ensemble suite. Trace the short and long groups, then try the common 2+2+3+2+2 count as a practice reading. In “Flim,” tap the stable pulse through the hat or flam detail. Read only the relevant paragraph of Pikant’s chart before deciding how you will program those attacks.
+Listen to the Kopanitza opening of the Koutev ensemble suite. Trace the short and long groups, then try the common 2+2+3+2+2 count as a practice reading. In “Flim,” tap the stable pulse through the hat or flam detail. Read only the relevant paragraph of the study’s chart before deciding how you will program those attacks.
 
-Use the [Pikant legend](../practice/pikant-legend.md) to read the source chart. Write a short first pass before opening it. Note the part, first hit you could follow, and any symbol that changes your interpretation.
+Write a short first pass by ear before checking the worked grid. Note the part, the first hit you could follow, and any detail that changes your interpretation.
 
 ## Program the practice loop
 

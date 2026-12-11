@@ -1,14 +1,14 @@
 # DM Bible
 
-A private drum-machine workbook for Digitakt II, Syntakt, and Ableton Move, with 20 lessons and [90 groove labs](labs/README.md). Each lesson pairs a BeatForge rhythm tradition with a classic recording studied by Captain Pikant, then gives you an original practice grid, three hardware routes, a listening check, and a variation to write.
+A drum-machine workbook for Digitakt II, Syntakt, and Ableton Move, with 24 lessons and [104 groove labs](labs/README.md). Each lesson pairs a BeatForge rhythm tradition with a classic groove, then gives you an original practice grid, three hardware routes, a listening check, and a variation to write.
 
 ## Open the local workbook
 
-[Open the website](dist/index.html) in a browser. The website runs from this folder and keeps practice completion in that browser. YouTube links open when you choose them. The workbook also links to your original Pikant files in their existing folder.
+[Open the website](dist/index.html) in a browser. The website runs from this folder and keeps practice completion in that browser. YouTube links open when you choose them. 
 
-Every groove lab comes with an original, editable A/B practice pattern. Start from the recording and try to echo one voice, then open the configured groove and compare. The [drum machine](dist/index.html#drum-machine) can load all 551 patterns from the local BeatForge library, including separate subdivisions where the source defines them. Use **Sound kit** to audition the same sequence with BeatForge synthesis or a kit built from your local Captain Pikant WAVs. Labs with a matching pack start with that kit. Tracks with no matching sample use BeatForge voices. Each voice has **Mute** and **Solo** buttons. During playback, **Load A** and **Load B** switch at the next available loop boundary while keeping the tempo and channel settings.
+Every groove lab comes with an original, editable A/B practice pattern. Start from the recording and try to echo one voice, then open the configured groove and compare. The [drum machine](dist/index.html#drum-machine) can load all 551 patterns from the local BeatForge library, including separate subdivisions where the source defines them. Use **Sound kit** to audition the same sequence with BeatForge synthesis or a local WAV drum kit. Labs with a matching pack start with that kit. Tracks with no matching sample use BeatForge voices. Each voice has **Mute** and **Solo** buttons. During playback, **Load A** and **Load B** switch at the next available loop boundary while keeping the tempo and channel settings.
 
-To rebuild the website from the repository, use Python 3.9+, Bun, and the local BeatForge checkout at `~/lab/beatforge` with its app dependencies installed.
+To rebuild the website from the repository, use Python 3.9+ (pre-bundled BeatForge assets live in `site/vendor/`; if a local BeatForge checkout and Bun are present, the build refreshes them automatically):
 
 ```sh
 python3 -m venv .venv
@@ -16,17 +16,16 @@ python3 -m venv .venv
 .venv/bin/python site/build.py
 ```
 
-Set `BEATFORGE_ROOT` before building if the checkout lives elsewhere. The build reads selected WAVs from your ZIPs in `~/Desktop/Pikant` or the folder set by `PIKANT_ROOT`. It writes the offline kit assets to the Git-ignored `dist/` folder. With no ZIPs present, the synth remains available. [How the workbook teaches and credits its sources](reference/learning-design.md).
+Set `BEATFORGE_ROOT` before building if the checkout lives elsewhere. The build can also package local WAV drum kits into the Git-ignored `dist/` folder; with no local kits present, the BeatForge synth remains available. [How the workbook teaches and credits its sources](reference/learning-design.md).
 
 ## Start here
 
 1. [Listen, echo, and rebuild](practice/listen-and-rebuild.md). Hear and reproduce a short phrase before opening the chart.
-2. [Learn to read a Pikant chart](practice/pikant-legend.md). Keep the original legend open when following a transcription.
-3. [Set up the same musical grid on each device](practice/setup.md).
-4. Try the pilot in this order: [Pulse and layers](lessons/01-pulse-and-layers.md), [Ghost notes and hat closure](lessons/03-ghost-notes-and-hats.md), and [Karşılama and additive meter](lessons/07-additive-meter.md).
-5. Keep a [practice log](practice/session-log.md) and compare recordings by ear.
+2. [Set up the same musical grid on each device](practice/setup.md).
+3. Try the pilot in this order: [Pulse and layers](lessons/01-pulse-and-layers.md), [Ghost notes and hat closure](lessons/03-ghost-notes-and-hats.md), and [Karşılama and additive meter](lessons/07-additive-meter.md).
+4. Keep a [practice log](practice/session-log.md) and compare recordings by ear.
 
-Read the [curriculum and volume assignments](CURRICULUM.md) for the complete route. The [local reference library](/Users/cemergin/Documents/ChatGPT/rhythm-workbook-references/index.html) contains offline manuals and research, while source links open Pikant and BeatForge materials in their existing folders.
+Read the [curriculum and volume assignments](CURRICULUM.md) for the complete route.
 
 ## Lessons
 
@@ -74,3 +73,12 @@ Read the [curriculum and volume assignments](CURRICULUM.md) for the complete rou
 20. [Open up space with 2-step, broken beat, and half-time tension](lessons/20-two-step-and-half-time.md)
 
 [10 classic groove labs](labs/volume-5.md)
+
+### Volume 6 · Interlocking Latin, Afro-Caribbean, and club architecture
+
+21. [Interlock Cumbia and Merengue composite layers](lessons/21-cumbia-and-merengue.md)
+22. [Stack Salsa and Cha-Cha-Chá around an open beat 1](lessons/22-salsa-and-cha-cha-cha.md)
+23. [Explore Tango, Milonga, and Afro-Caribbean ensembles](lessons/23-tango-and-afro-caribbean-ensembles.md)
+24. [Program broken techno, big beat, and generative probability](lessons/24-broken-techno-big-beat-and-generative-drums.md)
+
+[14 classic groove labs](labs/volume-6.md)

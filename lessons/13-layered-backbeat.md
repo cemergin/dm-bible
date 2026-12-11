@@ -4,12 +4,12 @@
 
 ## Listen and transcribe
 
-- **Iqa‘ maqsum.** Say and play the low and high strokes, leaving space for optional embellishment. Use `maqsoum` as the BeatForge practice version. [MaqamWorld audio and notation](https://maqamworld.com/en/iqaa/maqsum.php) · [BeatForge Arabic rhythm studies](/Users/cemergin/lab/beatforge/app/src/patterns/seed/arabic-swana.json)
-- **Frankie Knuckles, “The Whistle Song.”** Transcribe the house pulse and the snare/clap roles separately. Hear what the two layers do together and how the shuffle sits against the kick. [Pikant No. 170](</Users/cemergin/Desktop/Pikant/Frankie Knuckles - The Whistle Song (Drum Pattern No. 170).pdf>) · [Released recording](https://www.youtube.com/watch?v=jH2nU1spf_g)
+- **Iqa‘ maqsum.** Say and play the low and high strokes, leaving space for optional embellishment. Use `maqsoum` as the BeatForge practice version. [MaqamWorld audio and notation](https://maqamworld.com/en/iqaa/maqsum.php) · [BeatForge Arabic rhythm studies](https://github.com/cemergin/beatforge/blob/main/app/src/patterns/seed/arabic-swana.json)
+- **Frankie Knuckles, “The Whistle Song.”** Transcribe the house pulse and the snare/clap roles separately. Hear what the two layers do together and how the shuffle sits against the kick. [Released recording](https://www.youtube.com/watch?v=jH2nU1spf_g)
 
-Recite the *sade* (structural skeleton) of *iqa‘ maqsum* aloud using **`Dum · Tak · · · Tak · Dum · · · Tak · · ·`** (right knee on *Dum* and *Tak*, lifted hand on *es* silences), then hear how adding *velvele* (ornamental *ka* ghost strokes in the gaps) increases surface density without moving the structural pillars. Open `maqsoum` in the drum machine to practice with the recited syllable lane before moving to Frankie Knuckles’ “The Whistle Song.” In “The Whistle Song” follow the kick first, then the snare and clap, and check Pikant’s note on layering against what you hear in the recorded mix.
+Recite the *sade* (structural skeleton) of *iqa‘ maqsum* aloud using **`Dum · Tak · · · Tak · Dum · · · Tak · · ·`** (right knee on *Dum* and *Tak*, lifted hand on *es* silences), then hear how adding *velvele* (ornamental *ka* ghost strokes in the gaps) increases surface density without moving the structural pillars. Open `maqsoum` in the drum machine to practice with the recited syllable lane before moving to Frankie Knuckles’ “The Whistle Song.” In “The Whistle Song” follow the kick first, then the snare and clap, and check the study’s note on layering against what you hear in the recorded mix.
 
-Use the [Pikant legend](../practice/pikant-legend.md) to read the source chart. Write a short first pass before opening it. Note the part, first hit you could follow, and any symbol that changes your interpretation.
+Write a short first pass by ear before checking the worked grid. Note the part, the first hit you could follow, and any detail that changes your interpretation.
 
 ## Program the practice loop
 

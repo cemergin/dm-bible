@@ -4,12 +4,12 @@
 
 ## Listen and transcribe
 
-- **Jamaican one drop and dub.** Step the pulse over a sparse one-drop sketch and track dry hits and returns in Augustus Pablo’s “King Tubby Meets Rockers Uptown.” Rehearse `jamaica-one-drop`. [Recording](https://www.youtube.com/watch?v=EgB0jr7Sz0U) · [BeatForge Caribbean studies](/Users/cemergin/lab/beatforge/app/src/patterns/seed/caribbean.json) · [BeatForge reggae and dub listening notes](/Users/cemergin/lab/beatforge/docs/topics/rhythm-traditions/electronic-hiphop-funk-reggae.md)
-- **Massive Attack, “Teardrop,”** and **Autechre, “Bike.”** Compare Teardrop’s alternating rimshot repeat spacing with Bike’s two tom delay times. Trace the dry parts before the repeats. [Pikant No. 77](</Users/cemergin/Desktop/Pikant/Massive Attack - Teardrop (Drum Pattern No. 77).pdf>) · [Pikant No. 165](</Users/cemergin/Desktop/Pikant/Autechre - Bike (Drum Pattern No. 165).pdf>)
+- **Jamaican one drop and dub.** Step the pulse over a sparse one-drop sketch and track dry hits and returns in Augustus Pablo’s “King Tubby Meets Rockers Uptown.” Rehearse `jamaica-one-drop`. [Recording](https://www.youtube.com/watch?v=EgB0jr7Sz0U) · [BeatForge Caribbean studies](https://github.com/cemergin/beatforge/blob/main/app/src/patterns/seed/caribbean.json) · [BeatForge reggae and dub listening notes](https://github.com/cemergin/beatforge/blob/main/docs/topics/rhythm-traditions/electronic-hiphop-funk-reggae.md)
+- **Massive Attack, “Teardrop,”** and **Autechre, “Bike.”** Compare Teardrop’s alternating rimshot repeat spacing with Bike’s two tom delay times. Trace the dry parts before the repeats.
 
 Use the one-drop sketch to practice keeping a pulse when the low beat is sparse, and follow dry strikes and echoes in “King Tubby Meets Rockers Uptown.” Compare the rimshot repeats in “Teardrop” with the tom repeats in “Bike.” Read the charts and decide which sounds you can trace to a played attack.
 
-Use the [Pikant legend](../practice/pikant-legend.md) to read the source chart. Write a short first pass before opening it. Note the part, first hit you could follow, and any symbol that changes your interpretation.
+Write a short first pass by ear before checking the worked grid. Note the part, the first hit you could follow, and any detail that changes your interpretation.
 
 ## Program the practice loop
 

@@ -8,9 +8,7 @@ Touch, space, and arrangement. Pick two studies for the volume assignment. Echo 
 
 ## 12. New Order, “Blue Monday.”
 
-[Chapter 9](../lessons/09-accents-and-tails.md) · [Pikant legend](../practice/pikant-legend.md)
-
-**Pikant practice audio.** [New Order - Blue Monday](</Users/cemergin/Desktop/Pikant/New Order - Blue Monday (Drum Pattern No. 20).mp3>)
+[Chapter 9](../lessons/09-accents-and-tails.md)
 
 **Listen to the recording.** [New Order - Blue Monday](https://www.youtube.com/watch?v=c1GxjzHm5us)
 
@@ -21,7 +19,7 @@ Play the fragment back by voice or pads, then program a first take with the char
 <details>
 <summary>Open the chart after recording your first take</summary>
 
-**Source study.** Recreate the cut from crash tail into open hat. Then give the closed and open hats different processing. Compare that treatment with a dry run so you can hear which effect is due to the handoff in the envelope. [Pikant No. 20](</Users/cemergin/Desktop/Pikant/New Order - Blue Monday (Drum Pattern No. 20).pdf>)
+**Source study.** Recreate the cut from crash tail into open hat. Then give the closed and open hats different processing. Compare that treatment with a dry run so you can hear which effect is due to the handoff in the envelope.
 
 **Correct one thing and record a second pass.** Program a long crash, then shorten it or cut it with a choke. Add closed-hat processing only after testing the dry handoff in two copies.
 
@@ -33,9 +31,7 @@ Play the fragment back by voice or pads, then program a first take with the char
 
 ## 13. Prince, “When Doves Cry.”
 
-[Chapter 9](../lessons/09-accents-and-tails.md) · [Pikant legend](../practice/pikant-legend.md)
-
-**Pikant practice audio.** [Prince - When Doves Cry](</Users/cemergin/Desktop/Pikant/Prince - When Doves Cry (Drum Pattern No. 76).mp3>)
+[Chapter 9](../lessons/09-accents-and-tails.md)
 
 **Listen to the recording.** [Prince - When Doves Cry](https://www.youtube.com/watch?v=UG3VcCAlUgE)
 
@@ -46,7 +42,7 @@ Play the fragment back by voice or pads, then program a first take with the char
 <details>
 <summary>Open the chart after recording your first take</summary>
 
-**Source study.** Build the Linn LM-1-style pulse and match the relative pitch of the voices by ear. Hear the difference between the dry core and the pass with the subtle tambourine. Keep that layer quiet enough for the main pulse to stay clear. [Pikant No. 76](</Users/cemergin/Desktop/Pikant/Prince - When Doves Cry (Drum Pattern No. 76).pdf>)
+**Source study.** Build the Linn LM-1-style pulse and match the relative pitch of the voices by ear. Hear the difference between the dry core and the pass with the subtle tambourine. Keep that layer quiet enough for the main pulse to stay clear.
 
 **Correct one thing and record a second pass.** Build the main pulse with plain drum sounds, then tune each role by ear in a copy. Add the tambourine as a separate quiet layer for the final pass.
 
@@ -58,9 +54,7 @@ Play the fragment back by voice or pads, then program a first take with the char
 
 ## 14. Yellow Magic Orchestra, “1000 Knives.”
 
-[Chapter 10](../lessons/10-phrase-endings.md) · [Pikant legend](../practice/pikant-legend.md)
-
-**Pikant practice audio.** [Yellow Magic Orchestra - 1000 Knives](</Users/cemergin/Desktop/Pikant/Yellow Magic Orchestra - 1000 Knives (Drum Pattern No. 94).mp3>)
+[Chapter 10](../lessons/10-phrase-endings.md)
 
 **Listen to the recording.** [Yellow Magic Orchestra - 1000 Knives](https://www.youtube.com/watch?v=G2d37oySCfk)
 
@@ -71,7 +65,7 @@ Play the fragment back by voice or pads, then program a first take with the char
 <details>
 <summary>Open the chart after recording your first take</summary>
 
-**Source study.** Compare an 808-style skeleton with a pass that layers acoustic kick and snare. Make the quiet tuning of the toms audible on solo, then use one alternate conclusion as a fourth-bar cue. [Pikant No. 94](</Users/cemergin/Desktop/Pikant/Yellow Magic Orchestra - 1000 Knives (Drum Pattern No. 94).pdf>)
+**Source study.** Compare an 808-style skeleton with a pass that layers acoustic kick and snare. Make the quiet tuning of the toms audible on solo, then use one alternate conclusion as a fourth-bar cue.
 
 **Correct one thing and record a second pass.** Add acoustic kick and snare under one machine version at a low level. Write alternating third-to-fourth-bar endings, with the same core rhythm in each copy.
 
@@ -83,9 +77,7 @@ Play the fragment back by voice or pads, then program a first take with the char
 
 ## 15. Phil Collins, “In the Air Tonight,” and Radiohead, “Videotape” (Scotch Mist version)
 
-[Chapter 11](../lessons/11-interlocking-parts.md) · [Pikant legend](../practice/pikant-legend.md)
-
-**Pikant practice audio.** [Phil Collins - In The Air Tonight](</Users/cemergin/Desktop/Pikant/Phil Collins - In The Air Tonight (Drum Pattern).mp3>) · [Radiohead - Videotape](</Users/cemergin/Desktop/Pikant/Radiohead - Videotape (Scotch Mist Version, Drum Pattern No. 146).mp3>)
+[Chapter 11](../lessons/11-interlocking-parts.md)
 
 **Listen to the recording.** [Phil Collins - In The Air Tonight](https://www.youtube.com/watch?v=v7x32gwqEAc) · [Radiohead - Videotape Scotch Mist](https://www.youtube.com/watch?v=isETL6R7x2w)
 
@@ -96,7 +88,7 @@ Play the fragment back by voice or pads, then program a first take with the char
 <details>
 <summary>Open the chart after recording your first take</summary>
 
-**Source study.** Mark when the CR-78 recedes for the acoustic fill in the Collins study. Then follow the buildup and thinning of the 909 layers in Pikant’s “Videotape” chart. Build two transitions of your own, one by bringing in a new sound and one by changing the decay and level of the existing hats. [Pikant chart](</Users/cemergin/Desktop/Pikant/Phil Collins - In The Air Tonight (Drum Pattern).pdf>) · [Pikant No. 146](</Users/cemergin/Desktop/Pikant/Radiohead - Videotape (Scotch Mist Version, Drum Pattern No. 146).pdf>)
+**Source study.** Mark when the CR-78 recedes for the acoustic fill in the Collins study. Then follow the buildup and thinning of the 909 layers in the study’s “Videotape” chart. Build two transitions of your own, one by bringing in a new sound and one by changing the decay and level of the existing hats.
 
 **Correct one thing and record a second pass.** Make two original two-bar transitions into the same groove. One introduces a new voice. The other keeps the hit grid and changes a hat’s level and decay.
 
@@ -108,18 +100,18 @@ Play the fragment back by voice or pads, then program a first take with the char
 
 ## 16. Beastie Boys, “Paul Revere.”
 
-[Chapter 12](../lessons/12-delay-and-space.md) · [Pikant legend](../practice/pikant-legend.md)
+[Chapter 12](../lessons/12-delay-and-space.md)
 
 **Listen to the recording.** [Beastie Boys - Paul Revere](https://www.youtube.com/watch?v=kdfF0cOC50w)
 
-**Listen and echo.** Clap a steady count through the forward and reversed Pikant takes. On the reversed take mark swell peaks separately from the original transient positions.
+**Listen and echo.** Clap a steady count through the forward and reversed takes. On the reversed take mark swell peaks separately from the original transient positions.
 
 Play the fragment back by voice or pads, then program a first take with the chart closed.
 
 <details>
 <summary>Open the chart after recording your first take</summary>
 
-**Source study.** Compare Pikant’s forward and reversed takes. Program an original short beat, record it, reverse that recording, and locate each new attack and swell against the same count. Mark the original and reversed loop boundaries. [Pikant No. 64](</Users/cemergin/Desktop/Pikant/Beastie Boys - Paul Revere (Drum Pattern No. 64).pdf>)
+**Source study.** Compare the study’s forward and reversed takes. Program an original short beat, record it, reverse that recording, and locate each new attack and swell against the same count. Mark the original and reversed loop boundaries.
 
 **Correct one thing and record a second pass.** Record an original two-bar beat and reverse that audio. Keep the surrounding pulse independent. Trim the loop so its return lands exactly where the forward version returned.
 
@@ -131,20 +123,18 @@ Play the fragment back by voice or pads, then program a first take with the char
 
 ## 50. How to Destroy Angels, “Fur Lined”
 
-[Chapter 9](../lessons/09-accents-and-tails.md) · [Pikant legend](../practice/pikant-legend.md)
-
-**Pikant practice audio.** [How to Destroy Angels - Fur Lined](</Users/cemergin/Desktop/Pikant/How to Destroy Angels - Fur Lined (Drum Pattern No. 61).mp3>)
+[Chapter 9](../lessons/09-accents-and-tails.md)
 
 **Listen to the recording.** [How to Destroy Angels - Fur Lined](https://www.youtube.com/watch?v=k2V2f_SuNro)
 
-**Listen and echo.** Hear the open hat ring toward the downbeat. Find the bar where Pikant calls for cutting it and listen for the extra closed hat at the chorus.
+**Listen and echo.** Hear the open hat ring toward the downbeat. Find the bar where calls for cutting it and listen for the extra closed hat at the chorus.
 
 Play the fragment back by voice or pads, then program a first take with the chart closed.
 
 <details>
 <summary>Open the chart after recording your first take</summary>
 
-**Chart.** [Pikant No. 61](</Users/cemergin/Desktop/Pikant/How to Destroy Angels - Fur Lined (Drum Pattern No. 61).pdf>)
+**Chart.**
 
 **Correct one thing and record a second pass.** Let the tail cross the boundary in A. In B cut it at the start of the next bar using a gate, shortened envelope, or very quiet choke. Leave the next bar’s other hits unchanged.
 
@@ -156,9 +146,7 @@ Play the fragment back by voice or pads, then program a first take with the char
 
 ## 51. Nine Inch Nails, “Closer”
 
-[Chapter 9](../lessons/09-accents-and-tails.md) · [Pikant legend](../practice/pikant-legend.md)
-
-**Pikant practice audio.** [Nine Inch Nails - Closer](</Users/cemergin/Desktop/Pikant/Nine Inch Nails - Closer (Drum Pattern No. 155).mp3>)
+[Chapter 9](../lessons/09-accents-and-tails.md)
 
 **Listen to the recording.** [Nine Inch Nails - Closer](https://www.youtube.com/watch?v=JTvNVxk1WnU)
 
@@ -169,7 +157,7 @@ Play the fragment back by voice or pads, then program a first take with the char
 <details>
 <summary>Open the chart after recording your first take</summary>
 
-**Chart.** [Pikant No. 155](</Users/cemergin/Desktop/Pikant/Nine Inch Nails - Closer (Drum Pattern No. 155).pdf>)
+**Chart.**
 
 **Correct one thing and record a second pass.** Build an original two-bar rhythm. Use a short synthetic kit for A and substitute more acoustic-sounding kick and snare for B while retaining the same positions. Try layering one low drum under the transition instead of replacing the whole kit.
 
@@ -181,9 +169,7 @@ Play the fragment back by voice or pads, then program a first take with the char
 
 ## 52. Nine Inch Nails, “Copy of A”
 
-[Chapter 9](../lessons/09-accents-and-tails.md) · [Pikant legend](../practice/pikant-legend.md)
-
-**Pikant practice audio.** [Nine Inch Nails - Copy of A](</Users/cemergin/Desktop/Pikant/Nine Inch Nails - Copy of A (Drum Pattern No. 157).mp3>)
+[Chapter 9](../lessons/09-accents-and-tails.md)
 
 **Listen to the recording.** [Nine Inch Nails - Copy of A](https://www.youtube.com/watch?v=qRW-h6v84jY)
 
@@ -194,7 +180,7 @@ Play the fragment back by voice or pads, then program a first take with the char
 <details>
 <summary>Open the chart after recording your first take</summary>
 
-**Chart.** [Pikant No. 157](</Users/cemergin/Desktop/Pikant/Nine Inch Nails - Copy of A (Drum Pattern No. 157).pdf>)
+**Chart.**
 
 **Correct one thing and record a second pass.** Start from a shaker or maraca sample. Shorten it, then high-pass it in a separate pass to make a distinct click. Position the closed hat so its tail clears the next kick. Try a wider pan only after comparing in mono.
 
@@ -206,9 +192,7 @@ Play the fragment back by voice or pads, then program a first take with the char
 
 ## 53. Kavinsky, “Nightcall”
 
-[Chapter 9](../lessons/09-accents-and-tails.md) · [Pikant legend](../practice/pikant-legend.md)
-
-**Pikant practice audio.** [Kavinsky - Nightcall](</Users/cemergin/Desktop/Pikant/Kavinsky - Nightcall (Drum Pattern No. 44).mp3>)
+[Chapter 9](../lessons/09-accents-and-tails.md)
 
 **Listen to the recording.** [Kavinsky - Nightcall](https://www.youtube.com/watch?v=46qo_V1zcOM)
 
@@ -219,7 +203,7 @@ Play the fragment back by voice or pads, then program a first take with the char
 <details>
 <summary>Open the chart after recording your first take</summary>
 
-**Chart.** [Pikant No. 44](</Users/cemergin/Desktop/Pikant/Kavinsky - Nightcall (Drum Pattern No. 44).pdf>)
+**Chart.**
 
 **Correct one thing and record a second pass.** Build one short LinnDrum-style practice loop. Duplicate it, move the filter across the same sequence, and close with a quiet low drum tail in a separate stop. Compare that with a full mute.
 
@@ -231,9 +215,7 @@ Play the fragment back by voice or pads, then program a first take with the char
 
 ## 54. Depeche Mode, “Personal Jesus”
 
-[Chapter 9](../lessons/09-accents-and-tails.md) · [Pikant legend](../practice/pikant-legend.md)
-
-**Pikant practice audio.** [Depeche Mode - Personal Jesus](</Users/cemergin/Desktop/Pikant/Depeche Mode - Personal Jesus (Drum Pattern No. 132).mp3>)
+[Chapter 9](../lessons/09-accents-and-tails.md)
 
 **Listen to the recording.** [Depeche Mode - Personal Jesus](https://www.youtube.com/watch?v=u1xrNaTO1bI)
 
@@ -244,7 +226,7 @@ Play the fragment back by voice or pads, then program a first take with the char
 <details>
 <summary>Open the chart after recording your first take</summary>
 
-**Chart.** [Pikant No. 132](</Users/cemergin/Desktop/Pikant/Depeche Mode - Personal Jesus (Drum Pattern No. 132).pdf>)
+**Chart.**
 
 **Correct one thing and record a second pass.** Program an eighth-triplet excerpt with the cluster voices aligned. In B place the hits slightly apart around their charted nominal position. Use the same sounds and velocities and compare at a slower tempo first.
 
@@ -256,9 +238,7 @@ Play the fragment back by voice or pads, then program a first take with the char
 
 ## 55. Kraftwerk, “Radioactivity”
 
-[Chapter 10](../lessons/10-phrase-endings.md) · [Pikant legend](../practice/pikant-legend.md)
-
-**Pikant practice audio.** [Kraftwerk - Radioactivity](</Users/cemergin/Desktop/Pikant/Kraftwerk - Radioactivity (Drum Pattern No. 82).mp3>)
+[Chapter 10](../lessons/10-phrase-endings.md)
 
 **Listen to the recording.** [Kraftwerk - Radioactivity](https://www.youtube.com/watch?v=zae0PO87NvU)
 
@@ -269,7 +249,7 @@ Play the fragment back by voice or pads, then program a first take with the char
 <details>
 <summary>Open the chart after recording your first take</summary>
 
-**Chart.** [Pikant No. 82](</Users/cemergin/Desktop/Pikant/Kraftwerk - Radioactivity (Drum Pattern No. 82).pdf>)
+**Chart.**
 
 **Correct one thing and record a second pass.** Sequence the two low voices on separate tracks. First center them with slightly different tones. Then keep their timing and use the chart’s left/right separation as a reference for the wide mix. Add one section marker from the source study.
 
@@ -281,9 +261,7 @@ Play the fragment back by voice or pads, then program a first take with the char
 
 ## 56. Loose Ends, “Hanging on a String (Contemplating)”
 
-[Chapter 10](../lessons/10-phrase-endings.md) · [Pikant legend](../practice/pikant-legend.md)
-
-**Pikant practice audio.** [Loose Ends - Hanging On A String](</Users/cemergin/Desktop/Pikant/Loose Ends - Hanging On A String (Drum Pattern No. 154).mp3>)
+[Chapter 10](../lessons/10-phrase-endings.md)
 
 **Listen to the recording.** [Loose Ends - Hanging On A String](https://www.youtube.com/watch?v=FaQ_rK1UzGc)
 
@@ -294,7 +272,7 @@ Play the fragment back by voice or pads, then program a first take with the char
 <details>
 <summary>Open the chart after recording your first take</summary>
 
-**Chart.** [Pikant No. 154](</Users/cemergin/Desktop/Pikant/Loose Ends - Hanging On A String (Drum Pattern No. 154).pdf>)
+**Chart.**
 
 **Correct one thing and record a second pass.** Build a short tom-only introduction from a small excerpt and cue the main groove after it. In a second pass add one reversed rim or clap before an arrival. Use your own hit or synth envelope to make the reverse swell.
 
@@ -306,9 +284,7 @@ Play the fragment back by voice or pads, then program a first take with the char
 
 ## 57. Kraftwerk, “Trans-Europe Express”
 
-[Chapter 11](../lessons/11-interlocking-parts.md) · [Pikant legend](../practice/pikant-legend.md)
-
-**Pikant practice audio.** [Kraftwerk - Trans-Europe Express](</Users/cemergin/Desktop/Pikant/Kraftwerk - Trans-Europe Express (Drum Pattern No. 83).mp3>)
+[Chapter 11](../lessons/11-interlocking-parts.md)
 
 **Listen to the recording.** [Kraftwerk - Trans-Europe Express](https://www.youtube.com/watch?v=i_85fUIRlmU)
 
@@ -319,7 +295,7 @@ Play the fragment back by voice or pads, then program a first take with the char
 <details>
 <summary>Open the chart after recording your first take</summary>
 
-**Chart.** [Pikant No. 83](</Users/cemergin/Desktop/Pikant/Kraftwerk - Trans-Europe Express (Drum Pattern No. 83).pdf>)
+**Chart.**
 
 **Correct one thing and record a second pass.** Create three original noise sounds using envelopes or trimmed one-shots. Sequence a composite line first, then add the second layer over it. Record each layer solo and together before changing the overall volume.
 
@@ -331,7 +307,7 @@ Play the fragment back by voice or pads, then program a first take with the char
 
 ## 58. Aphex Twin, “Alberto Balsalm”
 
-[Chapter 11](../lessons/11-interlocking-parts.md) · [Pikant legend](../practice/pikant-legend.md)
+[Chapter 11](../lessons/11-interlocking-parts.md)
 
 **Listen to the recording.** [Aphex Twin - Alberto Balsalm](https://www.youtube.com/watch?v=ulj5UJ5GHvE)
 
@@ -342,7 +318,7 @@ Play the fragment back by voice or pads, then program a first take with the char
 <details>
 <summary>Open the chart after recording your first take</summary>
 
-**Chart.** [Pikant No. 109](</Users/cemergin/Desktop/Pikant/Aphex Twin - Alberto Balsalm (Drum Pattern No. 109).pdf>)
+**Chart.**
 
 **Correct one thing and record a second pass.** Record a short object hit and a quieter scraping sound. Make a two-bar clip with the scrape in one bar only. In B replace the kick and snare with two contrasting metal hits while preserving their slots.
 
@@ -354,9 +330,7 @@ Play the fragment back by voice or pads, then program a first take with the char
 
 ## 59. Gorillaz, “Last Living Souls”
 
-[Chapter 11](../lessons/11-interlocking-parts.md) · [Pikant legend](../practice/pikant-legend.md)
-
-**Pikant practice audio.** [Gorillaz - Last Living Souls](</Users/cemergin/Desktop/Pikant/Gorillaz - Last Living Souls (Drum Pattern No. 148).mp3>)
+[Chapter 11](../lessons/11-interlocking-parts.md)
 
 **Listen to the recording.** [Gorillaz - Last Living Souls](https://www.youtube.com/watch?v=GNJvu-DiiXc)
 
@@ -367,7 +341,7 @@ Play the fragment back by voice or pads, then program a first take with the char
 <details>
 <summary>Open the chart after recording your first take</summary>
 
-**Chart.** [Pikant No. 148](</Users/cemergin/Desktop/Pikant/Gorillaz - Last Living Souls (Drum Pattern No. 148).pdf>)
+**Chart.**
 
 **Correct one thing and record a second pass.** Build an older-sounding base and a sharper second layer. In A bring in the modern layer at a phrase boundary. In B use the same boundary plus a dotted-eighth snare throw. Try a second, higher-pitched printed repeat if the delay lacks pitch control.
 
@@ -379,9 +353,7 @@ Play the fragment back by voice or pads, then program a first take with the char
 
 ## 60. Eurythmics, “Sweet Dreams (Are Made of This)”
 
-[Chapter 11](../lessons/11-interlocking-parts.md) · [Pikant legend](../practice/pikant-legend.md)
-
-**Pikant practice audio.** [Eurythmics - Sweet Dreams](</Users/cemergin/Desktop/Pikant/Eurythmics - Sweet Dreams (Drum Pattern No. 151).mp3>)
+[Chapter 11](../lessons/11-interlocking-parts.md)
 
 **Listen to the recording.** [Eurythmics - Sweet Dreams](https://www.youtube.com/watch?v=qeMFqkcPYcg)
 
@@ -392,7 +364,7 @@ Play the fragment back by voice or pads, then program a first take with the char
 <details>
 <summary>Open the chart after recording your first take</summary>
 
-**Chart.** [Pikant No. 151](</Users/cemergin/Desktop/Pikant/Eurythmics - Sweet Dreams (Drum Pattern No. 151).pdf>)
+**Chart.**
 
 **Correct one thing and record a second pass.** Build a pitched low drum and a separate two-pitch agogo or tuned object pair. Record A with the low part throughout and B with that part removed under the two charted alternatives.
 
@@ -404,9 +376,7 @@ Play the fragment back by voice or pads, then program a first take with the char
 
 ## 61. Orbital, “Halcyon + On + On”
 
-[Chapter 12](../lessons/12-delay-and-space.md) · [Pikant legend](../practice/pikant-legend.md)
-
-**Pikant practice audio.** [Orbital - Halcyon + On + On](</Users/cemergin/Desktop/Pikant/Orbital - Halcyon + On + On (Drum Pattern No. 79).mp3>)
+[Chapter 12](../lessons/12-delay-and-space.md)
 
 **Listen to the recording.** [Orbital - Halcyon + On + On](https://www.youtube.com/watch?v=mNjmGuJY5OE)
 
@@ -417,7 +387,7 @@ Play the fragment back by voice or pads, then program a first take with the char
 <details>
 <summary>Open the chart after recording your first take</summary>
 
-**Chart.** [Pikant No. 79](</Users/cemergin/Desktop/Pikant/Orbital - Halcyon + On + On (Drum Pattern No. 79).pdf>)
+**Chart.**
 
 **Correct one thing and record a second pass.** Make a dry rim pattern and program the return as extra quieter notes. Record a separate take with an effect. Match the delay time by tapping the interval from first strike to return.
 
@@ -429,9 +399,7 @@ Play the fragment back by voice or pads, then program a first take with the char
 
 ## 62. Billy Idol, “Eyes Without a Face”
 
-[Chapter 12](../lessons/12-delay-and-space.md) · [Pikant legend](../practice/pikant-legend.md)
-
-**Pikant practice audio.** [Billy Idol - Eyes Without a Face](</Users/cemergin/Desktop/Pikant/Billy Idol - Eyes Without a Face (Drum Pattern No. 178).mp3>)
+[Chapter 12](../lessons/12-delay-and-space.md)
 
 **Listen to the recording.** [Billy Idol - Eyes Without a Face](https://www.youtube.com/watch?v=9OFpfTd0EIs)
 
@@ -442,7 +410,7 @@ Play the fragment back by voice or pads, then program a first take with the char
 <details>
 <summary>Open the chart after recording your first take</summary>
 
-**Chart.** [Pikant No. 178](</Users/cemergin/Desktop/Pikant/Billy Idol - Eyes Without a Face (Drum Pattern No. 178).pdf>)
+**Chart.**
 
 **Correct one thing and record a second pass.** Build a four-bar sketch with a stable snare. Add two dotted-eighth repeats in bars 2 and 4 using an automated send, a separate wet sample, or explicit quieter hits. Record all four bars with the effect on every bar as the comparison.
 
@@ -454,9 +422,7 @@ Play the fragment back by voice or pads, then program a first take with the char
 
 ## 63. Clams Casino featuring Imogen Heap, “I’m God”
 
-[Chapter 12](../lessons/12-delay-and-space.md) · [Pikant legend](../practice/pikant-legend.md)
-
-**Pikant practice audio.** [Clams Casino ft. Imogen Heap - I'm God](</Users/cemergin/Desktop/Pikant/Clams Casino ft. Imogen Heap - I'm God (Drum Pattern No. 171).mp3>)
+[Chapter 12](../lessons/12-delay-and-space.md)
 
 **Listen to the recording.** [Clams Casino ft. Imogen Heap - I'm God](https://www.youtube.com/watch?v=MX_FtrOqDBU)
 
@@ -467,7 +433,7 @@ Play the fragment back by voice or pads, then program a first take with the char
 <details>
 <summary>Open the chart after recording your first take</summary>
 
-**Chart.** [Pikant No. 171](</Users/cemergin/Desktop/Pikant/Clams Casino ft. Imogen Heap - I'm God (Drum Pattern No. 171).pdf>)
+**Chart.**
 
 **Correct one thing and record a second pass.** Program a single cymbal and eight decreasing quarter-note repeats over at least three bars. In a copy use a delay or bounce a wet tail and match the number of audible repeats. Keep the first dry hit the same level.
 
@@ -479,7 +445,7 @@ Play the fragment back by voice or pads, then program a first take with the char
 
 ## 64. Berlin, “Take My Breath Away”
 
-[Chapter 12](../lessons/12-delay-and-space.md) · [Pikant legend](../practice/pikant-legend.md)
+[Chapter 12](../lessons/12-delay-and-space.md)
 
 **Listen to the recording.** [Berlin - Take My Breath Away](https://www.youtube.com/watch?v=Bx51eegLTY8)
 
@@ -490,7 +456,7 @@ Play the fragment back by voice or pads, then program a first take with the char
 <details>
 <summary>Open the chart after recording your first take</summary>
 
-**Chart.** [Pikant No. 89](</Users/cemergin/Desktop/Pikant/Berlin - Take My Breath Away (Drum Pattern No. 89).pdf>)
+**Chart.**
 
 **Correct one thing and record a second pass.** Build a dry two-bar excerpt. In one copy layer a click with one conga and in another add the snare or clave reverb from the chart. Make a dry recording at the same perceived level for comparison.
 

@@ -1,13 +1,13 @@
 # Practice setup
 
-Open the [Pikant legend guide](pikant-legend.md) before using a song chart. Keep one untouched practice pattern and record your comparisons in a copy.
+Keep one untouched practice pattern and record your comparisons in a copy.
 
 ## Read the workbook’s practice grids
 
 - Numbers are one-based positions in the whole loop. On a 16-button page, global step 17 is button 1 on page 2.
 - A plain number is a normal hit, `!` is an accent and `g` is a ghost. Start near velocities 78, 108 and 35 respectively, then adjust to the sound and playback level. A blank position is silent.
 - The recipe always states the quarter-note tempo and length of one grid step. At 120 BPM a sixteenth is 125 ms, a thirty-second is 62.5 ms, and an eighth-note triplet is about 166.7 ms.
-- The exercises are original practice patterns. The linked Pikant chart supplies the transcribed or adapted recording study. Keep your own pattern, the chart version, and the recording version in your notes.
+- The exercises are original practice patterns. The study notes supply the rhythmic breakdown for the recording. Keep your own pattern, the chart version, and the recording version in your notes.
 
 ## Set up the three machines
 

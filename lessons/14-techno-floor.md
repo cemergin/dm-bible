@@ -4,12 +4,12 @@
 
 ## Listen and transcribe
 
-- **Brazilian baião.** Follow the low and high percussion roles in a baião demonstration, then rehearse `baiao`. Listen to Luiz Gonzaga’s “Baião” for the recorded song context. Practice each role under the same beat with a partner part muted. [Luiz Gonzaga recording credits](https://discografiabrasileira.com.br/fonograma/77212/baiao) · [UFRJ baião teaching material](https://promus.musica.ufrj.br/wp-content/uploads/2022/08/PRODUTO-PEDAGOGICO-PARA-SITE-ANA-PAULA-NOGUEIRA.pdf#page=14) · [BeatForge Brazil studies and listening leads](/Users/cemergin/lab/beatforge/docs/topics/rhythm-traditions/brazilian.md) · [BeatForge baião sketch](/Users/cemergin/lab/beatforge/app/src/patterns/seed/brazil.json)
-- **Jeff Mills, “The Bells.”** Recreate the kick-and-hat foundation, compare two open-hat decay lengths, and listen for the low tom beneath the synth. [Pikant chart](</Users/cemergin/Desktop/Pikant/Jeff Mills - The Bells (Drum Pattern).pdf>) · [Axis Records release](https://www.axisrecords.com/product/sight-sound-and-space-digital-selection-thebells/)
+- **Brazilian baião.** Follow the low and high percussion roles in a baião demonstration, then rehearse `baiao`. Listen to Luiz Gonzaga’s “Baião” for the recorded song context. Practice each role under the same beat with a partner part muted. [Luiz Gonzaga recording credits](https://discografiabrasileira.com.br/fonograma/77212/baiao) · [UFRJ baião teaching material](https://promus.musica.ufrj.br/wp-content/uploads/2022/08/PRODUTO-PEDAGOGICO-PARA-SITE-ANA-PAULA-NOGUEIRA.pdf#page=14) · [BeatForge Brazil studies and listening leads](https://github.com/cemergin/beatforge/blob/main/docs/topics/rhythm-traditions/brazilian.md) · [BeatForge baião sketch](https://github.com/cemergin/beatforge/blob/main/app/src/patterns/seed/brazil.json)
+- **Jeff Mills, “The Bells.”** Recreate the kick-and-hat foundation, compare two open-hat decay lengths, and listen for the low tom beneath the synth. [Axis Records release](https://www.axisrecords.com/product/sight-sound-and-space-digital-selection-thebells/)
 
-In the baião teaching example follow the low and high percussion roles, then listen for how those layers support Luiz Gonzaga’s song. In “The Bells,” tap the quarter-note floor through the bright hat and synth. Use the Pikant chart to isolate the open-hat tail and the low tom you can hear when focusing beneath the synth.
+In the baião teaching example follow the low and high percussion roles, then listen for how those layers support Luiz Gonzaga’s song. In “The Bells,” tap the quarter-note floor through the bright hat and synth. Use the study notes to isolate the open-hat tail and the low tom you can hear when focusing beneath the synth.
 
-Use the [Pikant legend](../practice/pikant-legend.md) to read the source chart. Write a short first pass before opening it. Note the part, first hit you could follow, and any symbol that changes your interpretation.
+Write a short first pass by ear before checking the worked grid. Note the part, the first hit you could follow, and any detail that changes your interpretation.
 
 ## Program the practice loop
 

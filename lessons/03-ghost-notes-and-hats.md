@@ -4,12 +4,12 @@
 
 ## Listen and transcribe
 
-- **Brazilian samba batucada.** Use the `samba-batucada` sketch to isolate a low pulse and a repeating top part. Listen and step to the samba lesson before comparing layers. [Folkways samba lesson](https://folkways.si.edu/danca-movement-brazil/samba/music/tools-for-teaching/smithsonian) · [BeatForge Brazil studies](/Users/cemergin/lab/beatforge/app/src/patterns/seed/brazil.json)
-- **James Brown, “Funky Drummer,” played by Clyde Stubblefield.** Transcribe the backbeat first, then the ghost notes, hat closures, and fourth-bar roll and flam. [Pikant No. 71](</Users/cemergin/Desktop/Pikant/James Brown - Funky Drummer (Drum Pattern No. 71).pdf>) · [Alexander Stewart’s study](https://www.cambridge.org/core/journals/popular-music/article/abs/funky-drummer-new-orleans-james-brown-and-the-rhythmic-transformation-of-american-popular-music/685D54D222D418594D0772DD1AF825C6)
+- **Brazilian samba batucada.** Use the `samba-batucada` sketch to isolate a low pulse and a repeating top part. Listen and step to the samba lesson before comparing layers. [Folkways samba lesson](https://folkways.si.edu/danca-movement-brazil/samba/music/tools-for-teaching/smithsonian) · [BeatForge Brazil studies](https://github.com/cemergin/beatforge/blob/main/app/src/patterns/seed/brazil.json)
+- **James Brown, “Funky Drummer,” played by Clyde Stubblefield.** Transcribe the backbeat first, then the ghost notes, hat closures, and fourth-bar roll and flam. [Alexander Stewart’s study](https://www.cambridge.org/core/journals/popular-music/article/abs/funky-drummer-new-orleans-james-brown-and-the-rhythmic-transformation-of-american-popular-music/685D54D222D418594D0772DD1AF825C6)
 
 In the samba lesson, step the low pulse and imitate one quieter repeating part. For “Funky Drummer,” find the snare backbeat before listening for the tiny notes around it. Compare the first three bars with the fourth in No. 71. Mark candidate ghost notes, hat closures, and the closing roll or flam separately.
 
-Use the [Pikant legend](../practice/pikant-legend.md) to read the source chart. Write a short first pass before opening it. Note the part, first hit you could follow, and any symbol that changes your interpretation.
+Write a short first pass by ear before checking the worked grid. Note the part, the first hit you could follow, and any detail that changes your interpretation.
 
 ## Program the practice loop
 

@@ -4,14 +4,14 @@
 
 ## Listen and transcribe
 
-- **East Thracian karşılama.** Step the `2+2+2+3` grouping and check where accents fall in “Bakkallar Satıyor Karaca Üzüm.” Rehearse `karsilama`. [Elvan Erbaşı performance](https://www.youtube.com/watch?v=33I_o6rqG0Y) · [Canan Aykent’s transcriptions](https://erdem.gov.tr/eng/full-text-pdf/1030/tur#page=12) · [BeatForge Anatolian studies](/Users/cemergin/lab/beatforge/app/src/patterns/seed/turkey-ottoman.json)
-- **Tool, “Rosetta Stoned,”** excerpt around 7:03. Study Pikant’s 48-step reduction as a second loop-length problem. Its parts can cycle independently or be written across a shared 48-step pattern. [Pikant No. 118](</Users/cemergin/Desktop/Pikant/Tool - Rosetta Stoned (Drum Pattern No. 118).pdf>)
+- **East Thracian karşılama.** Step the `2+2+2+3` grouping and check where accents fall in “Bakkallar Satıyor Karaca Üzüm.” Rehearse `karsilama`. [Elvan Erbaşı performance](https://www.youtube.com/watch?v=33I_o6rqG0Y) · [Canan Aykent’s transcriptions](https://erdem.gov.tr/eng/full-text-pdf/1030/tur#page=12) · [BeatForge Anatolian studies](https://github.com/cemergin/beatforge/blob/main/app/src/patterns/seed/turkey-ottoman.json)
+- **Tool, “Rosetta Stoned,”** excerpt around 7:03. Study the study’s 48-step reduction as a second loop-length problem. Its parts can cycle independently or be written across a shared 48-step pattern.
 
 Listen to Elvan Erbaşı’s performance and check the documented Thracian grouping in Aykent’s transcriptions. Rather than forcing a Western quarter-note click across the barline, feel the isochronous eighth-note unit as short (`2`, *kısa*) and long (`3`, *uzun*) cells using Ottoman *usûl* recitation: **`Düm · Tek · Düm · Tek · Kâ`** (with *usûl vurma* knee-tapping: right knee on *Düm* and *Tek*, left knee on *Kâ*). Open `karsilama` in the drum machine to see and recite the BeatForge syllable lane directly above the grid.
 
 **Aksak progression & *mertebe* warm-up:** Before tackling 9/8, feel the *kısa–uzun* ladder across BeatForge seeds: `turk-aksagi` (`5/8`, `2+3`) → `horon` / `devri-hindi` (`7/8`, `2+2+3` vs. `3+2+2`) → `karsilama` (`9/8`, fast dance *mertebe*) → `aksak` (medium *şarkı* *mertebe*) → `zeybek` (slow *mertebe* where each beat blooms to host *velvele* ornament) → `curcuna` (`10/8`). Study the Tool excerpt at about 7:03 as an optional polymetric bridge (also explored in [Chapter 19](19-polymeter-and-euclidean-cycles.md)).
 
-Use the [Pikant legend](../practice/pikant-legend.md) to read the source chart. Write a short first pass before opening it. Note the part, first hit you could follow, and any symbol that changes your interpretation.
+Write a short first pass by ear before checking the worked grid. Note the part, the first hit you could follow, and any detail that changes your interpretation.
 
 ## Program the practice loop
 

@@ -4,12 +4,12 @@
 
 ## Listen and transcribe
 
-- **Afro-Cuban compound-time bell practice.** Play a bell part from the Cuban lesson in *Braiding Rhythms*, with a separate foot pulse. Use `bembe` as another compound-time practice loop. [Folkways lessons](https://folkways.si.edu/braiding-rhythms-the-role-of-bell-patterns-in-west-african-and-afro-caribbean-music/tools-for-teaching/smithsonian) · [BeatForge Cuba studies](/Users/cemergin/lab/beatforge/app/src/patterns/seed/cuba-afrocaribbean.json)
-- **Bernard Purdie, “The Purdie Shuffle,”** followed by **Daft Punk, “Revolution 909.”** Find which Purdie ghost notes require the full triplet grid. Then hear how the 909 study uses shuffle and accents. [Pikant No. 114](</Users/cemergin/Desktop/Pikant/Bernard Purdie - The Purdie Shuffle (Drum Pattern No. 114).pdf>) · [Pikant No. 7](</Users/cemergin/Desktop/Pikant/Daft Punk - Revolution 909 (Drum Pattern No. 7).pdf>)
+- **Afro-Cuban compound-time bell practice.** Play a bell part from the Cuban lesson in *Braiding Rhythms*, with a separate foot pulse. Use `bembe` as another compound-time practice loop. [Folkways lessons](https://folkways.si.edu/braiding-rhythms-the-role-of-bell-patterns-in-west-african-and-afro-caribbean-music/tools-for-teaching/smithsonian) · [BeatForge Cuba studies](https://github.com/cemergin/beatforge/blob/main/app/src/patterns/seed/cuba-afrocaribbean.json)
+- **Bernard Purdie, “The Purdie Shuffle,”** followed by **Daft Punk, “Revolution 909.”** Find which Purdie ghost notes require the full triplet grid. Then hear how the 909 study uses shuffle and accents.
 
 Maintain quarters while clapping the selected compound-time bell part. In the Purdie example, listen for the missing middle positions when you reduce the phrase to a shuffle. Compare the earlier and later variations in No. 114, then hear the lopsided hi-hat spacing in “Revolution 909.” Count “one-trip-let” while stepping.
 
-Use the [Pikant legend](../practice/pikant-legend.md) to read the source chart. Write a short first pass before opening it. Note the part, first hit you could follow, and any symbol that changes your interpretation.
+Write a short first pass by ear before checking the worked grid. Note the part, the first hit you could follow, and any detail that changes your interpretation.
 
 ## Program the practice loop
 
