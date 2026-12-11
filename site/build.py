@@ -116,7 +116,7 @@ LAB_SAMPLE_KITS = {
     "54": "depeche", "57": "kraft", "60": "sweet",
     "83": "rd8", "84": "dafx", "86": "rd8",
 }
-LAB_DEFAULT_SWING = {"85": 0.66, "98": 0.56, "103": 0.57}
+LAB_DEFAULT_SWING = {"85": 0.66, "98": 0.56, "103": 0.57, "108": 0.55, "110": 0.60}
 LAB_DEFAULT_CHANCE = {"104": 0.55}
 
 
@@ -353,7 +353,7 @@ def build():
         number, title = LESSON.search(text).groups()
         key = f"lesson-{int(number):02}"
         routes[path] = key
-        lessons.append((key, title, path, text, (int(number) - 1) // 4 + 1))
+        lessons.append((key, title, path, text, min(len(VOLUMES), (int(number) - 1) // 4 + 1)))
     index_path = ROOT / "labs/README.md"
     routes[index_path] = "labs"
     for v, path in enumerate(sorted((ROOT / "labs").glob("volume-*.md")), 1):

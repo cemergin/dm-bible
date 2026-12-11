@@ -1,6 +1,6 @@
 # Volume 6 classic groove labs
 
-[Workbook home](../README.md) · [All 104 labs](README.md) · [Listen and rebuild routine](../practice/listen-and-rebuild.md)
+[Workbook home](../README.md) · [All 110 labs](README.md) · [Listen and rebuild routine](../practice/listen-and-rebuild.md)
 
 Interlocking Latin and Afro-Caribbean ensembles, foundational breakbeats, and modern club/generative architecture. Pick two studies for the volume assignment. Echo one voice by ear, rebuild it from memory, then use Mute/Solo and Load A/B to hear how separate layers merge into one composite groove.
 
@@ -323,5 +323,143 @@ Play the fragment back by voice or pads, then program a first take before openin
 **Correct one thing and record a second pass.** Recreate this on Digitakt II or Syntakt with `PROB` (`35–60%`) on the ghost trigs and a Random `HOLD` LFO on filter cutoff, then resample 8 bars on Digitakt II (or record Syntakt’s audio output into a DAW/recorder) and keep your favorite 2-bar accident.
 
 **Check your result.** Keep the quarter-note **Click** running across 4 bars while ghosts randomize—the core Kick/Snare anchor should never lose the barline.
+
+</details>
+
+<a id="lab-105"></a>
+
+## 105. Sleng Teng Riddim (1985 Digital Dancehall)
+
+[Chapter 25](../lessons/25-jamaican-riddims.md)
+
+**Listen to the recording.** [Wayne Smith — Under Mi Sleng Teng (King Jammy, 1985)](https://www.youtube.com/results?search_query=Wayne+Smith+Under+Mi+Sleng+Teng)
+
+**Listen and echo.** Feel the stark, hypnotic Casio MT-40 digital pocket—leaving wide space between the kick and crisp backbeat snare.
+
+Play the fragment back by voice or pads, then program a first take before opening the study notes.
+
+<details>
+<summary>Open the study notes after recording your first take</summary>
+
+**Source study.** At 92 BPM, Load A lays down the bare digital skeleton (`K=1!, 9!`, `S=5!, 13!`, straight 8th hats). Load B adds the syncopated dancehall kick pickup and sharp rim/tom bounce (`K=1!, 7, 9!, 15g`, `R=4g, 12g`).
+
+**Correct one thing and record a second pass.** Keep the sounds dry, short, and unapologetically synthetic—avoid over-swinging so the machine stiffness drives the bounce.
+
+**Check your result.** Mute the hats for one bar and verify the sparse kick-snare dialogue holds rock steady at 92 BPM.
+
+</details>
+
+<a id="lab-106"></a>
+
+## 106. Dem Bow Riddim (1990 Steely & Clevie)
+
+[Chapter 25](../lessons/25-jamaican-riddims.md)
+
+**Listen to the recording.** [Shabba Ranks — Dem Bow (1990)](https://www.youtube.com/results?search_query=Shabba+Ranks+Dem+Bow+1990)
+
+**Listen and echo.** Clap the relentless 3+3+2 snare knock against a steady four-on-the-floor foot pulse.
+
+Play the fragment back by voice or pads, then program a first take before opening the study notes.
+
+<details>
+<summary>Open the study notes after recording your first take</summary>
+
+**Source study.** At 96 BPM, Load A builds the classic *Dem Bow* kick (`1!, 5, 9!, 13`) and syncopated snare (`4!, 7, 12!, 15`). Load B adds the crisp rim/timbale counter-hits and driving offbeat shaker that propelled dancehall into global reggaetón.
+
+**Correct one thing and record a second pass.** Mute the Kick for two bars and keep tapping quarter notes without letting step `4` pull your foot off beat 1.
+
+**Check your result.** When the Kick returns on step `1`, does the snare on `4, 7, 12, 15` feel like forward propulsion rather than a new downbeat?
+
+</details>
+
+<a id="lab-107"></a>
+
+## 107. Diwali Riddim (Lenky Marsden Syncopated Clap)
+
+[Chapter 25](../lessons/25-jamaican-riddims.md)
+
+**Listen to the recording.** [Sean Paul — Get Busy / Diwali Riddim](https://www.youtube.com/results?search_query=Diwali+Riddim+instrumental+Lenky+Marsden)
+
+**Listen and echo.** Clap the five offbeat Punjabi-inspired handclaps while keeping a steady quarter-note walk—notice that not a single clap lands on beats 1, 2, 3, or 4.
+
+Play the fragment back by voice or pads, then program a first take before opening the study notes.
+
+<details>
+<summary>Open the study notes after recording your first take</summary>
+
+**Source study.** At 100 BPM, Load A plays the dry dancehall bed (`K=1!, 7, 9!, 15`, `S=5!, 13!`, 8th-note hats). Load B drops in the unmistakable *Diwali* handclap (`C=3!, 6!, 10!, 12!, 15!`).
+
+**Correct one thing and record a second pass.** Solo the Clap on Load B for two bars while tapping quarter notes, then unmute Kick and Snare cleanly on beat 1.
+
+**Check your result.** Enable the quarter-note **Click** and confirm all five claps weave around the click without ever landing on it.
+
+</details>
+
+<a id="lab-108"></a>
+
+## 108. Bam Bam Riddim (1992 Sly & Robbie — “Murder She Wrote”)
+
+[Chapter 25](../lessons/25-jamaican-riddims.md)
+
+**Listen to the recording.** [Chaka Demus & Pliers — Murder She Wrote (Bam Bam Riddim)](https://www.youtube.com/results?search_query=Chaka+Demus+Pliers+Murder+She+Wrote)
+
+**Listen and echo.** Listen for the heavy, languid space in the first half of the bar and the rolling kick push leading into beat 4.
+
+Play the fragment back by voice or pads, then program a first take before opening the study notes.
+
+<details>
+<summary>Open the study notes after recording your first take</summary>
+
+**Source study.** At 92 BPM, Load A sets the deep, spacious foundation (`K=1!, 9!, 12`, `S=5!, 13!`, steady hats). Load B adds the subtle dub rim/shaker accents (`R=4g, 11, 16g`, `Q=3, 7, 11, 15`) that give Sly & Robbie’s production its organic swing.
+
+**Correct one thing and record a second pass.** Push the Swing slider gently to `54–56%` and keep the kick decay deep and unhurried.
+
+**Check your result.** Does the step-`12` kick push smoothly into the beat-4 snare (`13`) without rushing the barline?
+
+</details>
+
+<a id="lab-109"></a>
+
+## 109. Bookshelf Riddim (1998 Tony “CD” Kelly)
+
+[Chapter 25](../lessons/25-jamaican-riddims.md)
+
+**Listen to the recording.** [Sean Paul / Beenie Man — Bookshelf Riddim](https://www.youtube.com/results?search_query=Bookshelf+Riddim+instrumental+Tony+Kelly)
+
+**Listen and echo.** Focus on the tight, metallic rimshot stabs clustering right before and after beats 2 and 4 over a punchy kick.
+
+Play the fragment back by voice or pads, then program a first take before opening the study notes.
+
+<details>
+<summary>Open the study notes after recording your first take</summary>
+
+**Source study.** At 98 BPM, Load A plays the tight four-on-the-floor kick (`1!, 5, 9!, 13`) and clean backbeat (`5!, 13!`). Load B adds the signature staccato *Bookshelf* rim clusters (`R=4g, 5!, 8g, 12g, 13!, 16g`) and crisp hat skips.
+
+**Correct one thing and record a second pass.** Keep the ghost rims (`4g, 8g, 12g, 16g`) noticeably quieter than the accented backbeat (`5!, 13!`) so the groove bounces rather than clutters.
+
+**Check your result.** Mute the Kick for one bar—the rimshot clusters alone should still outline the crisp 98 BPM dancehall pocket.
+
+</details>
+
+<a id="lab-110"></a>
+
+## 110. One-Drop & Stalag 17 (Roots & Dub Foundation)
+
+[Chapter 25](../lessons/25-jamaican-riddims.md)
+
+**Listen to the recording.** [Winston Riley — Stalag 17 / Sister Nancy — Bam Bam](https://www.youtube.com/results?search_query=Stalag+17+riddim+Winston+Riley)
+
+**Listen and echo.** Feel the weight of an **empty beat 1**: kick and rimshot drop out of the downbeat and land heavily together on beat 3.
+
+Play the fragment back by voice or pads, then program a first take before opening the study notes.
+
+<details>
+<summary>Open the study notes after recording your first take</summary>
+
+**Source study.** At 78 BPM, Load A plays a classic **One-Drop** (`K=9!`, `R=9!`, shuffled 8th-note hats and subtle offbeat skank—leaving beat 1 completely open). Load B shifts into a driving **Steppers** feel (`K=1!, 5, 9!, 13`) while keeping the exact same beat-3 rimshot anchor.
+
+**Correct one thing and record a second pass.** Switch live between Load A (One-Drop) and Load B (Steppers) while keeping `60%` swing so you feel how dropping beat 1 flips the entire gravitational center of reggae.
+
+**Check your result.** On Load A, clap beat 1 in silence—it should feel wide open and magnetic, launching cleanly into the heavy beat-3 drop.
 
 </details>

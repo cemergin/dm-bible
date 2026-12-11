@@ -2,7 +2,7 @@
 
 [Workbook home](../README.md) · [Listen and rebuild routine](../practice/listen-and-rebuild.md)
 
-The 104 studies sit alongside the 24 BeatForge and classic groove chapters. For each session, choose a short recording excerpt and take one voice through a full cycle of listening, imitation, reproduction, and recall.
+The 110 studies sit alongside the 25 BeatForge and classic groove chapters. For each session, choose a short recording excerpt and take one voice through a full cycle of listening, imitation, reproduction, and recall.
 
 ## Volume 1 · Pulse, phrasing, and dynamics
 
@@ -137,3 +137,9 @@ The 104 studies sit alongside the 24 BeatForge and classic groove chapters. For 
 | [102. Broken UK Techno](volume-6.md#lab-102) | [24](../lessons/24-broken-techno-big-beat-and-generative-drums.md) | Removing the 4/4 floor for industrial tension |
 | [103. Big Beat & Electro Hybrid](volume-6.md#lab-103) | [24](../lessons/24-broken-techno-big-beat-and-generative-drums.md) | Dry 808 electro vs. stomping layered big beat |
 | [104. Generative Probabilistic IDM](volume-6.md#lab-104) | [24](../lessons/24-broken-techno-big-beat-and-generative-drums.md) | Ned Rush probabilistic ghost & fill mutation |
+| [105. Sleng Teng Riddim (1985)](volume-6.md#lab-105) | [25](../lessons/25-jamaican-riddims.md) | Stark digital dancehall Casio MT-40 space |
+| [106. Dem Bow Riddim (1990)](volume-6.md#lab-106) | [25](../lessons/25-jamaican-riddims.md) | Steely & Clevie 3+3+2 snare knock |
+| [107. Diwali Riddim (Lenky Marsden)](volume-6.md#lab-107) | [25](../lessons/25-jamaican-riddims.md) | Five offbeat claps weaving around beats 1–4 |
+| [108. Bam Bam Riddim (1992)](volume-6.md#lab-108) | [25](../lessons/25-jamaican-riddims.md) | Spacious Sly & Robbie pocket and beat-4 kick push |
+| [109. Bookshelf Riddim (1998)](volume-6.md#lab-109) | [25](../lessons/25-jamaican-riddims.md) | Staccato ghost rim clusters around beats 2 & 4 |
+| [110. One-Drop & Stalag 17](volume-6.md#lab-110) | [25](../lessons/25-jamaican-riddims.md) | Empty beat 1 vs. four-on-the-floor Steppers |

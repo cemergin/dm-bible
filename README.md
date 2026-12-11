@@ -1,6 +1,6 @@
 # DM Bible
 
-A drum-machine workbook for Digitakt II, Syntakt, and Ableton Move, with 24 lessons and [104 groove labs](labs/README.md). Each lesson pairs a BeatForge rhythm tradition with a classic groove, then gives you an original practice grid, three hardware routes, a listening check, and a variation to write.
+A drum-machine workbook for Digitakt II, Syntakt, and Ableton Move, with 25 lessons and [110 groove labs](labs/README.md). Each lesson pairs a BeatForge rhythm tradition with a classic groove, then gives you an original practice grid, three hardware routes, a listening check, and a variation to write.
 
 ## Open the local workbook
 
@@ -80,5 +80,6 @@ Read the [curriculum and volume assignments](CURRICULUM.md) for the complete rou
 22. [Stack Salsa and Cha-Cha-Chá around an open beat 1](lessons/22-salsa-and-cha-cha-cha.md)
 23. [Explore Tango, Milonga, and Afro-Caribbean ensembles](lessons/23-tango-and-afro-caribbean-ensembles.md)
 24. [Program broken techno, big beat, and generative probability](lessons/24-broken-techno-big-beat-and-generative-drums.md)
+25. [Recreate classic Jamaican riddims from Sleng Teng to Diwali](lessons/25-jamaican-riddims.md)
 
-[14 classic groove labs](labs/volume-6.md)
+[20 classic groove labs](labs/volume-6.md)
